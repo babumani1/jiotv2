@@ -1,5 +1,565 @@
 [
   {
+    "name": "q_90",
+    "logo": "https://img10.hotstar.com/image/upload/f_auto,q_90,w_640/sources/r1/cms/prod/2305/1788708712305-h",
+    "group": "⛨ 𝔼𝕩𝕥𝕣𝕒 | BIGG BOSS 24/7",
+    "link": "https://proxy.lrl45.workers.dev/?url=https%3A%2F%2Flive09p.hotstar.com%2Fmp2%2Fincagbsgallow-biggboss-hin-2026%2F93e0d4ee03b34575bbf8f8a55824de63%2Findex_6.m3u8%3F%26hdntl%3Dexp%3D1796093460~acl%3D%252f*~id%3Dc9efaaaf893cdbb571bf14d1af04f9c4~data%3Dhdntl~hmac%3D4e9869d25af6e09441c0cbc383dd35e91f0c5ebe449b661e3c788c77994a4870",
+    "status": "offline"
+  },
+  {
+    "name": "Bigg Boss Telugu: 24 HRS Channel",
+    "logo": "https://img10.hotstar.com/image/upload/f_auto/sources/r1/cms/prod/835/1788705250835-h",
+    "group": "⛨ 𝔼𝕩𝕥𝕣𝕒 | BIGG BOSS 24/7",
+    "link": "https://proxy.lrl45.workers.dev/?url=https%3A%2F%2Flive09p.hotstar.com%2Fmp2%2Fincagbsgallow-biggboss-tel-2026%2Ff129670ca03b4bb988c841f9bbdce777%2Findex_6.m3u8%3F%26hdntl%3Dexp%3D1796093460~acl%3D%252f*~id%3Dc9efaaaf893cdbb571bf14d1af04f9c4~data%3Dhdntl~hmac%3D4e9869d25af6e09441c0cbc383dd35e91f0c5ebe449b661e3c788c77994a4870",
+    "status": "offline"
+  },
+  {
+    "name": "Bigg Boss Tamil: 24 HRS Channel",
+    "logo": "https://img10.hotstar.com/image/upload/f_auto/sources/r1/cms/prod/3164/1788686783164-h",
+    "group": "⛨ 𝔼𝕩𝕥𝕣𝕒 | BIGG BOSS 24/7",
+    "link": "https://proxy.lrl45.workers.dev/?url=https%3A%2F%2Flive09p.hotstar.com%2Fmp2%2Fincagbsgallow-biggboss-tam-2026%2F0e8f0050df134b708ab297477fbf0e86%2Findex_6.m3u8%3F%26hdntl%3Dexp%3D1796093460~acl%3D%252f*~id%3Dc9efaaaf893cdbb571bf14d1af04f9c4~data%3Dhdntl~hmac%3D4e9869d25af6e09441c0cbc383dd35e91f0c5ebe449b661e3c788c77994a4870",
+    "status": "offline"
+  },
+  {
+    "name": "Bigg Boss Malayalam: 24 HRS Channel",
+    "logo": "https://img10.hotstar.com/image/upload/f_auto/sources/r1/cms/prod/6575/1788707966575-h",
+    "group": "⛨ 𝔼𝕩𝕥𝕣𝕒 | BIGG BOSS 24/7",
+    "link": "https://proxy.lrl45.workers.dev/?url=https%3A%2F%2Flive09p.hotstar.com%2Fmp2%2Fincagbsgallow-biggboss-mal-2026%2F28fdd2300bf04a60ac3c3318ff009886%2Findex_6.m3u8%3F%26hdntl%3Dexp%3D1796093460~acl%3D%252f*~id%3Dc9efaaaf893cdbb571bf14d1af04f9c4~data%3Dhdntl~hmac%3D4e9869d25af6e09441c0cbc383dd35e91f0c5ebe449b661e3c788c77994a4870",
+    "status": "offline"
+  },
+  {
+    "name": "Bigg Boss Kannada: 24 HRS Channel",
+    "logo": "https://img10.hotstar.com/image/upload/f_auto/sources/r1/cms/prod/6673/1788706616673-h",
+    "group": "⛨ 𝔼𝕩𝕥𝕣𝕒 | BIGG BOSS 24/7",
+    "link": "https://proxy.lrl45.workers.dev/?url=https%3A%2F%2Flive09p.hotstar.com%2Fmp1%2Fincagbsgallow-biggboss-kan-2026%2F511768cd9dab414aa551e9d15da2202b%2Findex_6.m3u8%3F%26hdntl%3Dexp%3D1796093460~acl%3D%252f*~id%3Dc9efaaaf893cdbb571bf14d1af04f9c4~data%3Dhdntl~hmac%3D4e9869d25af6e09441c0cbc383dd35e91f0c5ebe449b661e3c788c77994a4870",
+    "status": "offline"
+  },
+  {
+    "name": "Bigg Boss Bengali: 24 HRS Channel",
+    "logo": "https://img10.hotstar.com/image/upload/f_auto/sources/r1/cms/prod/7635/1788653107635-h",
+    "group": "⛨ 𝔼𝕩𝕥𝕣𝕒 | BIGG BOSS 24/7",
+    "link": "https://proxy.lrl45.workers.dev/?url=https%3A%2F%2Flive09p.hotstar.com%2Fmp1%2Fincagbsgallow-biggboss-ben-2026%2Fd8b1f4b4b6ad493d845fb9669712ee6e%2Findex_6.m3u8%3F%26hdntl%3Dexp%3D1796093460~acl%3D%252f*~id%3Dc9efaaaf893cdbb571bf14d1af04f9c4~data%3Dhdntl~hmac%3D4e9869d25af6e09441c0cbc383dd35e91f0c5ebe449b661e3c788c77994a4870",
+    "status": "offline"
+  },
+  {
+    "name": "fl_lossy",
+    "logo": "https://mediaready.videoready.tv/tatasky-epg/image/fetch/f_auto,fl_lossy,q_auto,h_250,w_250/https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/imageContent-8301-j7hc0820-v1/imageContent-8301-j7hc0820-m1.png",
+    "group": "⛨ 𝔼𝕩𝕥𝕣𝕒 | BIGG BOSS 24/7",
+    "link": "https://proxy.lrl45.workers.dev/?url=https%3A%2F%2Fjcevents.hotstar.com%2Fbpk-tv%2Ff0e3e64ae415771d8e460317ce97aa5e%2FFallback%2Ff0e3e64ae415771d8e460317ce97aa5e.m3u8%3Fhdntl%3Dexp%3D1796093460~acl%3D%252f*~id%3Dc9efaaaf893cdbb571bf14d1af04f9c4~data%3Dhdntl~hmac%3D4e9869d25af6e09441c0cbc383dd35e91f0c5ebe449b661e3c788c77994a4870",
+    "status": "offline"
+  },
+  {
+    "name": "fl_lossy",
+    "logo": "https://mediaready.videoready.tv/tatasky-epg/image/fetch/f_auto,fl_lossy,q_auto,h_250,w_250/https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/imageContent-8301-j7hc0820-v1/imageContent-8301-j7hc0820-m1.png",
+    "group": "⛨ 𝔼𝕩𝕥𝕣𝕒 | BIGG BOSS 24/7",
+    "link": "https://proxy.lrl45.workers.dev/?url=https%3A%2F%2Fjcevents.hotstar.com%2Fbpk-tv%2F2c7182c8e6a22cfa6ebc02bbc9ed6dd0%2FFallback%2F2c7182c8e6a22cfa6ebc02bbc9ed6dd0.m3u8%3Fhdntl%3Dexp%3D1796093460~acl%3D%252f*~id%3Dc9efaaaf893cdbb571bf14d1af04f9c4~data%3Dhdntl~hmac%3D4e9869d25af6e09441c0cbc383dd35e91f0c5ebe449b661e3c788c77994a4870",
+    "status": "offline"
+  },
+  {
+    "name": "fl_lossy",
+    "logo": "https://mediaready.videoready.tv/tatasky-epg/image/fetch/f_auto,fl_lossy,q_auto,h_250,w_250/https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/imageContent-8301-j7hc0820-v1/imageContent-8301-j7hc0820-m1.png",
+    "group": "⛨ 𝔼𝕩𝕥𝕣𝕒 | BIGG BOSS 24/7",
+    "link": "https://proxy.lrl45.workers.dev/?url=https%3A%2F%2Fjcevents.hotstar.com%2Fbpk-tv%2F4db6f833701e78ae4443cb268020f03b%2FFallback%2F4db6f833701e78ae4443cb268020f03b.m3u8%3Fhdntl%3Dexp%3D1796093460~acl%3D%252f*~id%3Dc9efaaaf893cdbb571bf14d1af04f9c4~data%3Dhdntl~hmac%3D4e9869d25af6e09441c0cbc383dd35e91f0c5ebe449b661e3c788c77994a4870",
+    "status": "offline"
+  },
+  {
+    "name": "fl_lossy",
+    "logo": "https://mediaready.videoready.tv/tatasky-epg/image/fetch/f_auto,fl_lossy,q_auto,h_250,w_250/https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/imageContent-8301-j7hc0820-v1/imageContent-8301-j7hc0820-m1.png",
+    "group": "⛨ 𝔼𝕩𝕥𝕣𝕒 | BIGG BOSS 24/7",
+    "link": "https://proxy.lrl45.workers.dev/?url=https%3A%2F%2Fjcevents.hotstar.com%2Fbpk-tv%2F034d1fb94cae87294a06f4dc266084b9%2FFallback%2F034d1fb94cae87294a06f4dc266084b9.m3u8%3Fhdntl%3Dexp%3D1796093460~acl%3D%252f*~id%3Dc9efaaaf893cdbb571bf14d1af04f9c4~data%3Dhdntl~hmac%3D4e9869d25af6e09441c0cbc383dd35e91f0c5ebe449b661e3c788c77994a4870",
+    "status": "offline"
+  },
+  {
+    "name": "q_90",
+    "logo": "https://img10.hotstar.com/image/upload/f_auto,q_90,w_384/sources/r1/cms/prod/1199/1752742701199-h",
+    "group": "⛨ 𝔼𝕩𝕥𝕣𝕒 | Jio Cinema",
+    "link": "https://proxy.lrl45.workers.dev/?url=https%3A%2F%2Flivetv.hotstar.com%2Fout%2Fv1%2Fllg-tv-mum%2F1540066005_tamil_7d12a83c%2Fgec-india_hls_unencrypted%2Fmaster-ap-1080-4.m3u8",
+    "status": "offline"
+  },
+  {
+    "name": "q_90",
+    "logo": "https://img10.hotstar.com/image/upload/f_auto,q_90,w_256/sources/r1/cms/prod/7405/1752743467405-h",
+    "group": "⛨ 𝔼𝕩𝕥𝕣𝕒 | Jio Cinema",
+    "link": "https://proxy.lrl45.workers.dev/?url=https%3A%2F%2Flivetv.hotstar.com%2Fout%2Fv1%2Fllg-tv-mum%2F1540065993_tamil_0fe06fa1%2Fgec-india_hls_unencrypted%2Fmaster-ap-1080-4.m3u8",
+    "status": "offline"
+  },
+  {
+    "name": "q_90",
+    "logo": "https://img10.hotstar.com/image/upload/f_auto,q_90,w_256/sources/r1/cms/prod/4044/1752743564044-h",
+    "group": "⛨ 𝔼𝕩𝕥𝕣𝕒 | Jio Cinema",
+    "link": "https://proxy.lrl45.workers.dev/?url=https%3A%2F%2Flivetv.hotstar.com%2Fout%2Fv1%2Fllg-tv-mum%2F1540066002_tamil_de83b1db%2Fgec-india_hls_unencrypted%2Fmaster-ap-1080-4.m3u8",
+    "status": "offline"
+  },
+  {
+    "name": "q_90",
+    "logo": "https://img10.hotstar.com/image/upload/f_auto,q_90,w_256/sources/r1/cms/prod/8708/1752743198708-h",
+    "group": "⛨ 𝔼𝕩𝕥𝕣𝕒 | Jio Cinema",
+    "link": "https://proxy.lrl45.workers.dev/?url=https%3A%2F%2Flivetv.hotstar.com%2Fout%2Fv1%2Fllg-tv-mum%2F1540065999_tamil_9be72647%2Fgec-india_hls_unencrypted%2Fmaster-ap-1080-4.m3u8",
+    "status": "offline"
+  },
+  {
+    "name": "q_90",
+    "logo": "https://img10.hotstar.com/image/upload/f_auto,q_90,w_256/sources/r1/cms/prod/3380/1752743343380-h",
+    "group": "⛨ 𝔼𝕩𝕥𝕣𝕒 | Jio Cinema",
+    "link": "https://proxy.lrl45.workers.dev/?url=https%3A%2F%2Flivetv.hotstar.com%2Fout%2Fv1%2Fllg-tv-mum%2F1540065996_tamil_e5e5a418%2Fgec-india_hls_unencrypted%2Fmaster-ap-1080-4.m3u8",
+    "status": "offline"
+  },
+  {
+    "name": "q_90",
+    "logo": "https://img10.hotstar.com/image/upload/f_auto,q_90,w_384/sources/r1/cms/prod/2214/1750777602214-h",
+    "group": "⛨ 𝔼𝕩𝕥𝕣𝕒 | Jio Cinema",
+    "link": "https://proxy.lrl45.workers.dev/?url=https%3A%2F%2Flivetv.hotstar.com%2Fout%2Fv1%2Fllg-tv-mum%2F1540065990_hindi_38333ea5%2Fgec-india_hls_unencrypted%2Fmaster-ap-1080-4.m3u8",
+    "status": "offline"
+  },
+  {
+    "name": "q_90",
+    "logo": "https://img10.hotstar.com/image/upload/f_auto,q_90,w_384/sources/r1/cms/prod/5745/1750779565745-h",
+    "group": "⛨ 𝔼𝕩𝕥𝕣𝕒 | Jio Cinema",
+    "link": "https://proxy.lrl45.workers.dev/?url=https%3A%2F%2Flivetv.hotstar.com%2Fout%2Fv1%2Fllg-tv-mum%2F1540065984_hindi_786cf674%2Fgec-india_hls_unencrypted%2Fmaster-ap-1080-4.m3u8",
+    "status": "offline"
+  },
+  {
+    "name": "q_90",
+    "logo": "https://img10.hotstar.com/image/upload/f_auto,q_90,w_384/sources/r1/cms/prod/3639/1756796893639-h",
+    "group": "⛨ 𝔼𝕩𝕥𝕣𝕒 | Jio Cinema",
+    "link": "https://proxy.lrl45.workers.dev/?url=https%3A%2F%2Flivetv.hotstar.com%2Fmp2%2Fgec-india%2F60b51adb7eae4ae492e6ba6c156a1efe%2Findex_7.m3u8",
+    "status": "offline"
+  },
+  {
+    "name": "q_90",
+    "logo": "https://img10.hotstar.com/image/upload/f_auto,q_90,w_1920/sources/r1/cms/prod/7430/567430-h",
+    "group": "⛨ 𝔼𝕩𝕥𝕣𝕒 | Jio Cinema",
+    "link": "https://dash.vodep39240327.workers.dev/?url=https://livetv.hotstar.com/mp1/gec-india-1540065782/fce958099ca84fc3b980e651a4a668a8/index.mpd?name=q_90&keyId=fe7718fbb3fb4ba78c07cc0f578744e6&key=624e24b1843b459fab0a949609416f0d",
+    "status": "offline"
+  },
+  {
+    "name": "q_90",
+    "logo": "https://img10.hotstar.com/image/upload/f_auto,q_90,w_1920/sources/r1/cms/prod/7432/567432-h",
+    "group": "⛨ 𝔼𝕩𝕥𝕣𝕒 | Jio Cinema",
+    "link": "https://dash.vodep39240327.workers.dev/?url=https://livetv.hotstar.com/mp2/gec-india-1540065785/a00717b1324f45eb814eec9e48a12db8/index.mpd?name=q_90&keyId=fe7718fbb3fb4ba78c07cc0f578744e6&key=624e24b1843b459fab0a949609416f0d",
+    "status": "offline"
+  },
+  {
+    "name": "q_90",
+    "logo": "https://img10.hotstar.com/image/upload/f_auto,q_90,w_1920/sources/r1/cms/prod/7433/567433-h",
+    "group": "⛨ 𝔼𝕩𝕥𝕣𝕒 | Jio Cinema",
+    "link": "https://dash.vodep39240327.workers.dev/?url=https://livetv.hotstar.com/mp1/gec-india-1540065788/fa6a4f0005ef4f90ab24484d165b0aaf/index.mpd?name=q_90&keyId=fe7718fbb3fb4ba78c07cc0f578744e6&key=624e24b1843b459fab0a949609416f0d",
+    "status": "offline"
+  },
+  {
+    "name": "q_90",
+    "logo": "https://img10.hotstar.com/image/upload/f_auto,q_90,w_1920/sources/r1/cms/prod/7435/567435-h",
+    "group": "⛨ 𝔼𝕩𝕥𝕣𝕒 | Jio Cinema",
+    "link": "https://dash.vodep39240327.workers.dev/?url=https://livetv-push.hotstar.com/dash/live/2002470-b/ssselecthd1wv/master.mpd?name=q_90&keyId=fe7718fbb3fb4ba78c07cc0f578744e6&key=624e24b1843b459fab0a949609416f0d",
+    "status": "offline"
+  },
+  {
+    "name": "q_90",
+    "logo": "https://img10.hotstar.com/image/upload/f_auto,q_90,w_1920/sources/r1/cms/prod/7437/567437-h",
+    "group": "⛨ 𝔼𝕩𝕥𝕣𝕒 | Jio Cinema",
+    "link": "https://dash.vodep39240327.workers.dev/?url=https://livetv-push.hotstar.com/dash/live/2002471-b/ssselecthd2wv/master.mpd?name=q_90&keyId=fe7718fbb3fb4ba78c07cc0f578744e6&key=624e24b1843b459fab0a949609416f0d",
+    "status": "offline"
+  },
+  {
+    "name": "Star Sports 2 Hindi HD",
+    "logo": "https://dvdh7g0f0hwck.cloudfront.net/assets/images/channel/StarSports2HindiHD_Transparent_c72d6289-27aa-422d-8420-40135329a5b6.png",
+    "group": "⛨ 𝔼𝕩𝕥𝕣𝕒 | Jio Cinema",
+    "link": "https://proxy.lrl45.workers.dev/?url=https%3A%2F%2Fjcevents.hotstar.com%2Fbpk-tv%2Ff0e3e64ae415771d8e460317ce97aa5e%2FFallback%2Ff0e3e64ae415771d8e460317ce97aa5e.m3u8",
+    "status": "offline"
+  },
+  {
+    "name": "Star Sports 2 Hindi",
+    "logo": "https://dvdh7g0f0hwck.cloudfront.net/assets/images/channel/StarSports2Hindi_Transparent_e2c035d5-8451-4c1e-930f-4cb4449d1901.png",
+    "group": "⛨ 𝔼𝕩𝕥𝕣𝕒 | Jio Cinema",
+    "link": "https://proxy.lrl45.workers.dev/?url=https%3A%2F%2Fjcevents.hotstar.com%2Fbpk-tv%2F2c7182c8e6a22cfa6ebc02bbc9ed6dd0%2FFallback%2F2c7182c8e6a22cfa6ebc02bbc9ed6dd0.m3u8",
+    "status": "offline"
+  },
+  {
+    "name": "Star Sports 2 Telugu",
+    "logo": "https://dvdh7g0f0hwck.cloudfront.net/assets/images/channel/StarSports2Telugu_Transparent_5f794134-ddc1-457f-af2d-d4101d9f6711.png",
+    "group": "⛨ 𝔼𝕩𝕥𝕣𝕒 | Jio Cinema",
+    "link": "https://proxy.lrl45.workers.dev/?url=https%3A%2F%2Fjcevents.hotstar.com%2Fbpk-tv%2F034d1fb94cae87294a06f4dc266084b9%2FFallback%2F034d1fb94cae87294a06f4dc266084b9.m3u8",
+    "status": "offline"
+  },
+  {
+    "name": "Star Sports 2 Tamil",
+    "logo": "https://dvdh7g0f0hwck.cloudfront.net/assets/images/channel/StarSports2Tamil_Transparent_495e7bfa-b0b9-4055-a22e-56f3507ca469.png",
+    "group": "⛨ 𝔼𝕩𝕥𝕣𝕒 | Jio Cinema",
+    "link": "https://proxy.lrl45.workers.dev/?url=https%3A%2F%2Fjcevents.hotstar.com%2Fbpk-tv%2F4db6f833701e78ae4443cb268020f03b%2FFallback%2F4db6f833701e78ae4443cb268020f03b.m3u8",
+    "status": "offline"
+  },
+  {
+    "name": "w_1090",
+    "logo": "https://v3img.voot.com/resizeMedium,w_1090,h_613/v3Storage/assets/colors-hindi--16x9-1714557869344.jpg",
+    "group": "⛨ 𝔼𝕩𝕥𝕣𝕒 | Jio Cinema",
+    "link": "https://proxy.lrl45.workers.dev/?url=https%3A%2F%2Fjcevents.hotstar.com%2Fbpk-tv%2FJC_ColorsHD%2FJCHLS%2FJC_ColorsHD.m3u8",
+    "status": "offline"
+  },
+  {
+    "name": "w_450",
+    "logo": "https://v3img.voot.com/resizeMedium,w_450,h_253/v3Storage/assets/collors-rishtey-live-channels-16x9-3-1642676080416-1674198105431-1697532377978.jpg",
+    "group": "⛨ 𝔼𝕩𝕥𝕣𝕒 | Jio Cinema",
+    "link": "https://proxy.lrl45.workers.dev/?url=https%3A%2F%2Fjcevents.hotstar.com%2Fbpk-tv%2FJC_ColorsRishtey%2FJCHLS%2FJC_ColorsRishtey.m3u8",
+    "status": "offline"
+  },
+  {
+    "name": "w_450",
+    "logo": "https://v3img.voot.com/resizeMedium,w_450,h_253/v3Storage/assets/colors-bangla-new-16x9-4-1649659533344.jpg",
+    "group": "⛨ 𝔼𝕩𝕥𝕣𝕒 | Jio Cinema",
+    "link": "https://proxy.lrl45.workers.dev/?url=https%3A%2F%2Fjcevents.hotstar.com%2Fbpk-tv%2FJC_ColorsBanglaHD%2FJCHLS%2FJC_ColorsBanglaHD.m3u8",
+    "status": "offline"
+  },
+  {
+    "name": "w_450",
+    "logo": "https://v3img.voot.com/resizeMedium,w_450,h_253/v3Storage/assets/colors-kannada-16x9-1677754085834.jpg",
+    "group": "⛨ 𝔼𝕩𝕥𝕣𝕒 | Jio Cinema",
+    "link": "https://proxy.lrl45.workers.dev/?url=https%3A%2F%2Fjcevents.hotstar.com%2Fbpk-tv%2FJC_ColorsKannadaHD%2FJCHLS%2FJC_ColorsKannadaHD.m3u8",
+    "status": "offline"
+  },
+  {
+    "name": "w_450",
+    "logo": "https://v3img.voot.com/resizeMedium,w_450,h_253/v3Storage/assets/colors-marathi-live-channels-16x9-4-6-apr-1649257093359.jpg",
+    "group": "⛨ 𝔼𝕩𝕥𝕣𝕒 | Jio Cinema",
+    "link": "https://proxy.lrl45.workers.dev/?url=https%3A%2F%2Fjcevents.hotstar.com%2Fbpk-tv%2FJC_ColorsMarathiHD%2FJCHLS%2FJC_ColorsMarathiHD.m3u8",
+    "status": "offline"
+  },
+  {
+    "name": "w_450",
+    "logo": "https://v3img.voot.com/resizeMedium,w_450,h_253/v3Storage/assets/colors-gujarati-16x9-1713269620328.jpg",
+    "group": "⛨ 𝔼𝕩𝕥𝕣𝕒 | Jio Cinema",
+    "link": "https://proxy.lrl45.workers.dev/?url=https%3A%2F%2Fjcevents.hotstar.com%2Fbpk-tv%2FJC_ColorsGujarati%2FJCHLS%2FJC_ColorsGujarati.m3u8",
+    "status": "offline"
+  },
+  {
+    "name": "w_450",
+    "logo": "https://v3img.voot.com/resizeMedium,w_450,h_253/v3Storage/assets/ct-1644165913136.jpg",
+    "group": "⛨ 𝔼𝕩𝕥𝕣𝕒 | Jio Cinema",
+    "link": "https://proxy.lrl45.workers.dev/?url=https%3A%2F%2Fjcevents.hotstar.com%2Fbpk-tv%2FJC_ColorsTamilHD%2FJCHLS%2FJC_ColorsTamilHD.m3u8",
+    "status": "offline"
+  },
+  {
+    "name": "w_450",
+    "logo": "https://v3img.voot.com/resizeMedium,w_450,h_253/v3Storage/assets/colors-infinity-live-channels-16x9-1642496946057.jpg",
+    "group": "⛨ 𝔼𝕩𝕥𝕣𝕒 | Jio Cinema",
+    "link": "https://proxy.lrl45.workers.dev/?url=https%3A%2F%2Fjcevents.hotstar.com%2Fbpk-tv%2FJC_ColorsInfinityHD%2FJCHLS%2FJC_ColorsInfinityHD.m3u8",
+    "status": "offline"
+  },
+  {
+    "name": "w_450",
+    "logo": "https://v3img.voot.com/resizeMedium,w_450,h_253/v3Storage/assets/colors-super-live-channels-16x9-4-1642744939924.jpg",
+    "group": "⛨ 𝔼𝕩𝕥𝕣𝕒 | Jio Cinema",
+    "link": "https://proxy.lrl45.workers.dev/?url=https%3A%2F%2Fjcevents.hotstar.com%2Fbpk-tv%2FJC_ColorsSuperKannada%2FJCHLS%2FJC_ColorsSuperKannada.m3u8",
+    "status": "offline"
+  },
+  {
+    "name": "w_450",
+    "logo": "https://v3img.voot.com/resizeMedium,w_450,h_253/v3Storage/assets/Live-Tv-Channels-colors-cineplex-1607514413063.jpg",
+    "group": "⛨ 𝔼𝕩𝕥𝕣𝕒 | Jio Cinema",
+    "link": "https://proxy.lrl45.workers.dev/?url=https%3A%2F%2Fjcevents.hotstar.com%2Fbpk-tv%2FJC_ColorsCineplexHD%2FJCHLS%2FJC_ColorsCineplexHD.m3u8",
+    "status": "offline"
+  },
+  {
+    "name": "w_960",
+    "logo": "https://v3img.voot.com/resizeMedium,w_960,h_540/v3Storage/assets/colors-cineplex-superhit%2016x9-1648793655358.jpg",
+    "group": "⛨ 𝔼𝕩𝕥𝕣𝕒 | Jio Cinema",
+    "link": "https://proxy.lrl45.workers.dev/?url=https%3A%2F%2Fjcevents.hotstar.com%2Fbpk-tv%2FJC_ColorsCineplexSuperhit%2FJCHLS%2FJC_ColorsCineplexSuperhit.m3u8",
+    "status": "offline"
+  },
+  {
+    "name": "w_450",
+    "logo": "https://v3img.voot.com/resizeMedium,w_450,h_253/v3Storage/assets/cineplex-1713963820848.jpeg",
+    "group": "⛨ 𝔼𝕩𝕥𝕣𝕒 | Jio Cinema",
+    "link": "https://proxy.lrl45.workers.dev/?url=https%3A%2F%2Fjcevents.hotstar.com%2Fbpk-tv%2FJC_ColorsCineplexBollywood%2FJCHLS%2FJC_ColorsCineplexBollywood.m3u8",
+    "status": "offline"
+  },
+  {
+    "name": "w_450",
+    "logo": "https://v3img.voot.com/resizeMedium,w_450,h_253/v3Storage/assets/colors-kannada-cinema-16x9-1713963481807.jpg",
+    "group": "⛨ 𝔼𝕩𝕥𝕣𝕒 | Jio Cinema",
+    "link": "https://proxy.lrl45.workers.dev/?url=https%3A%2F%2Fjcevents.hotstar.com%2Fbpk-tv%2FJC_ColorsKannadaCinema%2FJCHLS%2FJC_ColorsKannadaCinema.m3u8",
+    "status": "offline"
+  },
+  {
+    "name": "w_450",
+    "logo": "https://v3img.voot.com/resizeMedium,w_450,h_253/v3Storage/assets/mtv-16x9-1714316345624.jpg",
+    "group": "⛨ 𝔼𝕩𝕥𝕣𝕒 | Jio Cinema",
+    "link": "https://proxy.lrl45.workers.dev/?url=https%3A%2F%2Fjcevents.hotstar.com%2Fbpk-tv%2FJC_MTVHD%2FJCHLS%2FJC_MTVHD.m3u8",
+    "status": "offline"
+  },
+  {
+    "name": "w_450",
+    "logo": "https://v3img.voot.com/resizeMedium,w_450,h_253/v3Storage/assets//16x9-1719554242246.jpg",
+    "group": "⛨ 𝔼𝕩𝕥𝕣𝕒 | Jio Cinema",
+    "link": "https://proxy.lrl45.workers.dev/?url=https%3A%2F%2Fjcevents.hotstar.com%2Fbpk-tv%2FJC_NickSD%2FJCHLS%2FJC_NickSD.m3u8",
+    "status": "offline"
+  },
+  {
+    "name": "w_450",
+    "logo": "https://v3img.voot.com/resizeMedium,w_450,h_253/v3Storage/assets/sonic-16x9-2-1626707025539.jpg",
+    "group": "⛨ 𝔼𝕩𝕥𝕣𝕒 | Jio Cinema",
+    "link": "https://proxy.lrl45.workers.dev/?url=https%3A%2F%2Fjcevents.hotstar.com%2Fbpk-tv%2FJC_SonicNick%2FJCHLS%2FJC_SonicNick.m3u8",
+    "status": "offline"
+  },
+  {
+    "name": "w_1090",
+    "logo": "https://v3img.voot.com/resizeMedium,w_1090,h_613/v3Storage/assets/nick-hd-plus-live-channels-16x9-4-1642585145139.jpg",
+    "group": "⛨ 𝔼𝕩𝕥𝕣𝕒 | Jio Cinema",
+    "link": "https://proxy.lrl45.workers.dev/?url=https%3A%2F%2Fjcevents.hotstar.com%2Fbpk-tv%2FJC_NickHD%2FJCHLS%2FJC_NickHD.m3u8",
+    "status": "offline"
+  },
+  {
+    "name": "w_450",
+    "logo": "https://v3img.voot.com/resizeMedium,w_450,h_253/v3Storage/assets/nick-jr-16x9-2-1626708077243.jpg",
+    "group": "⛨ 𝔼𝕩𝕥𝕣𝕒 | Jio Cinema",
+    "link": "https://proxy.lrl45.workers.dev/?url=https%3A%2F%2Fjcevents.hotstar.com%2Fbpk-tv%2FJC_NickJr%2FJCHLS%2FJC_NickJr.m3u8",
+    "status": "offline"
+  },
+  {
+    "name": "w_1090",
+    "logo": "https://v3img.voot.com/resizeMedium,w_1090,h_613/v3Storage/assets/cnbc-awaaz-16x9-1702387934761.jpg",
+    "group": "⛨ 𝔼𝕩𝕥𝕣𝕒 | Jio Cinema",
+    "link": "https://proxy.lrl45.workers.dev/?url=https%3A%2F%2Fjcevents.hotstar.com%2Fbpk-tv%2FCNBC_Awaaz_voot_MOB%2FFallback%2FCNBC_Awaaz_voot_MOB.m3u8",
+    "status": "offline"
+  },
+  {
+    "name": "w_1090",
+    "logo": "https://v3img.voot.com/resizeMedium,w_1090,h_613/v3Storage/assets/whatsapp16x9-1693491956187.jpg",
+    "group": "⛨ 𝔼𝕩𝕥𝕣𝕒 | Jio Cinema",
+    "link": "https://proxy.lrl45.workers.dev/?url=https%3A%2F%2Fjcevents.hotstar.com%2Fbpk-tv%2FCNBC_Bazaar_voot_MOB%2FFallback%2FCNBC_Bazaar_voot_MOB.m3u8",
+    "status": "offline"
+  },
+  {
+    "name": "w_1090",
+    "logo": "https://v3img.voot.com/resizeMedium,w_1090,h_613/v3Storage/assets/cnbc18-shereen-bhan-16x9-2-1693479472079.jpg",
+    "group": "⛨ 𝔼𝕩𝕥𝕣𝕒 | Jio Cinema",
+    "link": "https://proxy.lrl45.workers.dev/?url=https%3A%2F%2Fjcevents.hotstar.com%2Fbpk-tv%2FCNBC_TV18_voot_MOB%2FFallback%2FCNBC_TV18_voot_MOB.m3u8",
+    "status": "offline"
+  },
+  {
+    "name": "News18 India",
+    "logo": "http://jiotv.catchup.cdn.jio.com/dare_images/images/IBN_7.png",
+    "group": "⛨ 𝔼𝕩𝕥𝕣𝕒 | Jio Cinema",
+    "link": "https://proxy.lrl45.workers.dev/?url=https%3A%2F%2Fjcevents.hotstar.com%2Fbpk-tv%2FNews18_India_voot_MOB%2FFallback%2FNews18_India_voot_MOB.m3u8",
+    "status": "offline"
+  },
+  {
+    "name": "CNN News18",
+    "logo": "http://jiotv.catchup.cdn.jio.com/dare_images/images/CNN_NEWS_18.png",
+    "group": "⛨ 𝔼𝕩𝕥𝕣𝕒 | Jio Cinema",
+    "link": "https://proxy.lrl45.workers.dev/?url=https%3A%2F%2Fjcevents.hotstar.com%2Fbpk-tv%2FCNN_News18_voot_MOB%2FFallback%2FCNN_News18_voot_MOB.m3u8",
+    "status": "offline"
+  },
+  {
+    "name": "News18 Tamil Nadu",
+    "logo": "http://jiotv.catchup.cdn.jio.com/dare_images/images/News_18_Tamilnadu.png",
+    "group": "⛨ 𝔼𝕩𝕥𝕣𝕒 | Jio Cinema",
+    "link": "https://proxy.lrl45.workers.dev/?url=https%3A%2F%2Fjcevents.hotstar.com%2Fbpk-tv%2FNews18_Tamil_Nadu_voot_MOB%2FFallback%2FNews18_Tamil_Nadu_voot_MOB.m3u8",
+    "status": "offline"
+  },
+  {
+    "name": "News18 Lokmat",
+    "logo": "http://jiotv.catchup.cdn.jio.com/dare_images/images/IBN_Lokmat.png",
+    "group": "⛨ 𝔼𝕩𝕥𝕣𝕒 | Jio Cinema",
+    "link": "https://proxy.lrl45.workers.dev/?url=https%3A%2F%2Fjcevents.hotstar.com%2Fbpk-tv%2FNews18_Lokmat_voot_MOB%2FFallback%2FNews18_Lokmat_voot_MOB.m3u8",
+    "status": "offline"
+  },
+  {
+    "name": "News18 Bangla",
+    "logo": "http://jiotv.catchup.cdn.jio.com/dare_images/images/ETV_Bangla_News.png",
+    "group": "⛨ 𝔼𝕩𝕥𝕣𝕒 | Jio Cinema",
+    "link": "https://proxy.lrl45.workers.dev/?url=https%3A%2F%2Fjcevents.hotstar.com%2Fbpk-tv%2FNews18_Bangla_voot_MOB%2FFallback%2FNews18_Bangla_voot_MOB.m3u8",
+    "status": "offline"
+  },
+  {
+    "name": "News18 Kannada",
+    "logo": "http://jiotv.catchup.cdn.jio.com/dare_images/images/ETV_Kannada_News.png",
+    "group": "⛨ 𝔼𝕩𝕥𝕣𝕒 | Jio Cinema",
+    "link": "https://proxy.lrl45.workers.dev/?url=https%3A%2F%2Fjcevents.hotstar.com%2Fbpk-tv%2FNews18_Kannada_voot_MOB%2FFallback%2FNews18_Kannada_voot_MOB.m3u8",
+    "status": "offline"
+  },
+  {
+    "name": "News18 Gujarati",
+    "logo": "http://jiotv.catchup.cdn.jio.com/dare_images/images/ETV_News_Gujarati.png",
+    "group": "⛨ 𝔼𝕩𝕥𝕣𝕒 | Jio Cinema",
+    "link": "https://proxy.lrl45.workers.dev/?url=https%3A%2F%2Fjcevents.hotstar.com%2Fbpk-tv%2FNews18_Gujarati_voot_MOB%2FFallback%2FNews18_Gujarati_voot_MOB.m3u8",
+    "status": "offline"
+  },
+  {
+    "name": "News18 Punjab Haryana",
+    "logo": "http://jiotv.catchup.cdn.jio.com/dare_images/images/ETV_Haryana_and_HP_News.png",
+    "group": "⛨ 𝔼𝕩𝕥𝕣𝕒 | Jio Cinema",
+    "link": "https://proxy.lrl45.workers.dev/?url=https%3A%2F%2Fjcevents.hotstar.com%2Fbpk-tv%2FNews18_Punjab_Haryana_HP_voot_MOB%2FFallback%2FNews18_Punjab_Haryana_HP_voot_MOB.m3u8",
+    "status": "offline"
+  },
+  {
+    "name": "News18 Odia",
+    "logo": "http://jiotv.catchup.cdn.jio.com/dare_images/images/ETV_News_Oriya.png",
+    "group": "⛨ 𝔼𝕩𝕥𝕣𝕒 | Jio Cinema",
+    "link": "https://proxy.lrl45.workers.dev/?url=https%3A%2F%2Fjcevents.hotstar.com%2Fbpk-tv%2FNews18_Odia_voot_MOB%2FFallback%2FNews18_Odia_voot_MOB.m3u8",
+    "status": "offline"
+  },
+  {
+    "name": "News18 Assam North East",
+    "logo": "http://jiotv.catchup.cdn.jio.com/dare_images/images/News_18_Assam.png",
+    "group": "⛨ 𝔼𝕩𝕥𝕣𝕒 | Jio Cinema",
+    "link": "https://proxy.lrl45.workers.dev/?url=https%3A%2F%2Fjcevents.hotstar.com%2Fbpk-tv%2FNews18_Assam_North_East_voot_MOB%2FFallback%2FNews18_Assam_North_East_voot_MOB.m3u8",
+    "status": "offline"
+  },
+  {
+    "name": "News18 Kerala",
+    "logo": "http://jiotv.catchup.cdn.jio.com/dare_images/images/News_18_Kerala.png",
+    "group": "⛨ 𝔼𝕩𝕥𝕣𝕒 | Jio Cinema",
+    "link": "https://proxy.lrl45.workers.dev/?url=https%3A%2F%2Fjcevents.hotstar.com%2Fbpk-tv%2FNews18_Kerala_voot_MOB%2FFallback%2FNews18_Kerala_voot_MOB.m3u8",
+    "status": "offline"
+  },
+  {
+    "name": "News18 Rajasthan",
+    "logo": "http://jiotv.catchup.cdn.jio.com/dare_images/images/ETV_RAJASTHAN.png",
+    "group": "⛨ 𝔼𝕩𝕥𝕣𝕒 | Jio Cinema",
+    "link": "https://proxy.lrl45.workers.dev/?url=https%3A%2F%2Fjcevents.hotstar.com%2Fbpk-tv%2FNews18_Rajasthan_voot_MOB%2FFallback%2FNews18_Rajasthan_voot_MOB.m3u8",
+    "status": "offline"
+  },
+  {
+    "name": "News18 Bihar Jharkhand",
+    "logo": "http://jiotv.catchup.cdn.jio.com/dare_images/images/ETV_BIHAR.png",
+    "group": "⛨ 𝔼𝕩𝕥𝕣𝕒 | Jio Cinema",
+    "link": "https://proxy.lrl45.workers.dev/?url=https%3A%2F%2Fjcevents.hotstar.com%2Fbpk-tv%2FNews18_Bihar_Jharkhand_voot_MOB%2FFallback%2FNews18_Bihar_Jharkhand_voot_MOB.m3u8",
+    "status": "offline"
+  },
+  {
+    "name": "News18 MP Chhattisgarh",
+    "logo": "http://jiotv.catchup.cdn.jio.com/dare_images/images/ETV_MP.png",
+    "group": "⛨ 𝔼𝕩𝕥𝕣𝕒 | Jio Cinema",
+    "link": "https://proxy.lrl45.workers.dev/?url=https%3A%2F%2Fjcevents.hotstar.com%2Fbpk-tv%2FNews18_MP_Chhattisgarh_voot_MOB%2FFallback%2FNews18_MP_Chhattisgarh_voot_MOB.m3u8",
+    "status": "offline"
+  },
+  {
+    "name": "News18 UP Uttarakhand",
+    "logo": "http://jiotv.catchup.cdn.jio.com/dare_images/images/ETV_UP.png",
+    "group": "⛨ 𝔼𝕩𝕥𝕣𝕒 | Jio Cinema",
+    "link": "https://proxy.lrl45.workers.dev/?url=https%3A%2F%2Fjcevents.hotstar.com%2Fbpk-tv%2FNews18_UP_Uttarakhand_voot_MOB%2FFallback%2FNews18_UP_Uttarakhand_voot_MOB.m3u8",
+    "status": "offline"
+  },
+  {
+    "name": "News18 JKLH",
+    "logo": "http://jiotv.catchup.cdn.jio.com/dare_images/images/ETV_Urdu.png",
+    "group": "⛨ 𝔼𝕩𝕥𝕣𝕒 | Jio Cinema",
+    "link": "https://proxy.lrl45.workers.dev/?url=https%3A%2F%2Fjcevents.hotstar.com%2Fbpk-tv%2FNews18_Urdu_voot_MOB%2FFallback%2FNews18_Urdu_voot_MOB.m3u8",
+    "status": "offline"
+  },
+  {
+    "name": "q_90",
+    "logo": "https://img10.hotstar.com/image/upload/f_auto,q_90,w_1920/sources/r1/cms/prod/7429/567429-h",
+    "group": "⛨ 𝔼𝕩𝕥𝕣𝕒 | Jio Cinema",
+    "link": "https://dash.vodep39240327.workers.dev/?url=https://livetv.hotstar.com/mp1/gec-india-1540057075/57ae0b6fa2b64281984574d406f9a696/index.mpd?name=q_90&keyId=786fe347f558460398b9e42e1db50000&key=d630fb6469c3457e9d7c4bb863e1fef1",
+    "status": "offline"
+  },
+  {
+    "name": "q_90",
+    "logo": "https://img10.hotstar.com/image/upload/f_auto,q_90,w_1920/sources/r1/cms/prod/7424/567424-h",
+    "group": "⛨ 𝔼𝕩𝕥𝕣𝕒 | Jio Cinema",
+    "link": "https://dash.vodep39240327.workers.dev/?url=https://livetv.hotstar.com/mp1/gec-india-1540057042/65edc0359d4b49f7a42d06d4dfe8457b/index.mpd?name=q_90&keyId=5f1a41f1f8c04e209dfcdfff2fdc0000&key=e0a5f3aa6afe414b902d6b729dd9b11b",
+    "status": "offline"
+  },
+  {
+    "name": "q_90",
+    "logo": "https://img10.hotstar.com/image/upload/f_auto,q_90,w_1920/sources/r1/cms/prod/5868/595868-h",
+    "group": "⛨ 𝔼𝕩𝕥𝕣𝕒 | Jio Cinema",
+    "link": "https://dash.vodep39240327.workers.dev/?url=https://livetv.hotstar.com/mp2/gec-india-1540057063/03a27d0f3ce347f0a3b4af1f6e62d4cc/index.mpd?name=q_90&keyId=9d300f38d30d4829b2e525a037560000&key=706572c4aac0420f90a778e22116b320",
+    "status": "offline"
+  },
+  {
+    "name": "q_90",
+    "logo": "https://img10.hotstar.com/image/upload/f_auto,q_90,w_1920/sources/r1/cms/prod/7421/567421-h",
+    "group": "⛨ 𝔼𝕩𝕥𝕣𝕒 | Jio Cinema",
+    "link": "https://dash.vodep39240327.workers.dev/?url=https://livetv.hotstar.com/mp1/gec-india-1540057036/9b002b1b2a3748b7a80a8512aef0bb8d/index.mpd?name=q_90&keyId=18b7ece05d094614a3839978b9330000&key=267ba7674fbd4076bbf797eaa1dd16d0",
+    "status": "offline"
+  },
+  {
+    "name": "q_90",
+    "logo": "https://img10.hotstar.com/image/upload/f_auto,q_90,w_1920/sources/r1/cms/prod/7420/567420-h",
+    "group": "⛨ 𝔼𝕩𝕥𝕣𝕒 | Jio Cinema",
+    "link": "https://dash.vodep39240327.workers.dev/?url=https://livetv.hotstar.com/mp2/gec-india-1540057084/6569043a1d874fb49fc2cf2f273fe097/index.mpd?name=q_90&keyId=1dd2d0a48be14cc3a9666d861dd60000&key=24e889ab81444af0bceb8f8b9a530b18",
+    "status": "offline"
+  },
+  {
+    "name": "q_90",
+    "logo": "https://img10.hotstar.com/image/upload/f_auto,q_90,w_1920/sources/r1/cms/prod/7419/567419-h",
+    "group": "⛨ 𝔼𝕩𝕥𝕣𝕒 | Jio Cinema",
+    "link": "https://dash.vodep39240327.workers.dev/?url=https://livetv.hotstar.com/mp1/gec-india-1540057072/61b6b96b069d42f9821b6ed85b51388e/index.mpd?name=q_90&keyId=94b8e23444db4af3b81dc2840c930000&key=d7c43050ca6d4e1ab3a296c91a4bb38e",
+    "status": "offline"
+  },
+  {
+    "name": "q_90",
+    "logo": "https://img10.hotstar.com/image/upload/f_auto,q_90,w_1920/sources/r1/cms/prod/7418/567418-h",
+    "group": "⛨ 𝔼𝕩𝕥𝕣𝕒 | Jio Cinema",
+    "link": "https://dash.vodep39240327.workers.dev/?url=https://livetv.hotstar.com/mp2/gec-india-1540057087/136d113eec07474e8836d7dc3dd0533b/index.mpd?name=q_90&keyId=b13dd22b45644e798457508fcdf70000&key=2c965c36ef5242f68a878952f993a591",
+    "status": "offline"
+  },
+  {
+    "name": "q_90",
+    "logo": "https://img10.hotstar.com/image/upload/f_auto,q_90,w_1920/sources/r1/cms/prod/7415/567415-h",
+    "group": "⛨ 𝔼𝕩𝕥𝕣𝕒 | Jio Cinema",
+    "link": "https://dash.vodep39240327.workers.dev/?url=https://livetv.hotstar.com/mp1/gec-india-1540057045/a73567ab8abd4680bc8206dd0c625cb0/index.mpd?name=q_90&keyId=17a6e6ef02f74d9bbce4640371d40000&key=7a89315d2ec84875901dce2d3044556c",
+    "status": "offline"
+  },
+  {
+    "name": "q_90",
+    "logo": "https://img10.hotstar.com/image/upload/f_auto,q_90,w_1920/sources/r1/cms/prod/7409/567409-h",
+    "group": "⛨ 𝔼𝕩𝕥𝕣𝕒 | Jio Cinema",
+    "link": "https://dash.vodep39240327.workers.dev/?url=https://livetv.hotstar.com/mp1/gec-india-1540057060/15ef978ea9f449a2a8c97f7c05e618c5/index.mpd?name=q_90&keyId=652811d06b3545a3a1f20c1b03700000&key=d3db194166ee44b3b5c9c719aa9cdd63",
+    "status": "offline"
+  },
+  {
+    "name": "q_90",
+    "logo": "https://img10.hotstar.com/image/upload/f_auto,q_90,w_1920/sources/r1/cms/prod/7408/567408-h",
+    "group": "⛨ 𝔼𝕩𝕥𝕣𝕒 | Jio Cinema",
+    "link": "https://dash.vodep39240327.workers.dev/?url=https://livetv.hotstar.com/mp1/gec-india-1540057033/9680ef02a23e4d05a7d6afab10805ec4/index.mpd?name=q_90&keyId=ab4cba34a7084eddbd6edf6a16460000&key=fd1cb8f19b2e42838d4ace714427ec76",
+    "status": "offline"
+  },
+  {
+    "name": "q_90",
+    "logo": "https://img10.hotstar.com/image/upload/f_auto,q_90,w_1920/sources/r1/cms/prod/7407/567407-h",
+    "group": "⛨ 𝔼𝕩𝕥𝕣𝕒 | Jio Cinema",
+    "link": "https://dash.vodep39240327.workers.dev/?url=https://livetv.hotstar.com/mp1/gec-india-1540057078/6a9d9dbd5cd84dd3ba89856288c589b3/index.mpd?name=q_90&keyId=88f55cce9ba94df6b009f2433ef90000&key=6f33ae9e6fa24f95b82e538563b1cbaf",
+    "status": "offline"
+  },
+  {
+    "name": "q_90",
+    "logo": "https://img10.hotstar.com/image/upload/f_auto,q_90,w_1920/sources/r1/cms/prod/7406/567406-h",
+    "group": "⛨ 𝔼𝕩𝕥𝕣𝕒 | Jio Cinema",
+    "link": "https://dash.vodep39240327.workers.dev/?url=https://livetv.hotstar.com/mp2/gec-india-1540057051/aa1fac3acfc244b4bbed73575a4a42da/index.mpd?name=q_90&keyId=4271050207424ba8b3e65c602d7e0000&key=8fdd910f634b40fdb5bfde551e08fd6c",
+    "status": "offline"
+  },
+  {
+    "name": "q_90",
+    "logo": "https://img10.hotstar.com/image/upload/f_auto,q_90,w_1920/sources/r1/cms/prod/7404/567404-h",
+    "group": "⛨ 𝔼𝕩𝕥𝕣𝕒 | Jio Cinema",
+    "link": "https://dash.vodep39240327.workers.dev/?url=https://livetv.hotstar.com/mp2/gec-india-1540057027/39127b380adb405e8de434e10e20c3a6/index.mpd?name=q_90&keyId=a515368ea6bc4d76a1aebc22f4660000&key=e46451b6cdae433ab6e719f39dcc449e",
+    "status": "offline"
+  },
+  {
+    "name": "q_90",
+    "logo": "https://img10.hotstar.com/image/upload/f_auto,q_90,w_1920/sources/r1/cms/prod/7403/567403-h",
+    "group": "⛨ 𝔼𝕩𝕥𝕣𝕒 | Jio Cinema",
+    "link": "https://dash.vodep39240327.workers.dev/?url=https://livetv.hotstar.com/mp2/gec-india-1540057030/0bbcb34798fd454a81c3502fb652911e/index.mpd?name=q_90&keyId=c3c8fd55071348e9992be759ceab0000&key=b894ad9ee2ad483fb2a5b71db0434bfc",
+    "status": "offline"
+  },
+  {
+    "name": "q_90",
+    "logo": "https://img10.hotstar.com/image/upload/f_auto,q_90,w_1920/sources/r1/cms/prod/7400/567400-h",
+    "group": "⛨ 𝔼𝕩𝕥𝕣𝕒 | Jio Cinema",
+    "link": "https://dash.vodep39240327.workers.dev/?url=https://livetv.hotstar.com/mp1/gec-india-1540057039/96454b89b9cd49df822108b6975a1a60/index.mpd?name=q_90&keyId=53e552bf422a4feeb017e38ba43e0000&key=9cf91549836b4ce98e9d8137591dd38e",
+    "status": "offline"
+  },
+  {
+    "name": "q_90",
+    "logo": "https://img10.hotstar.com/image/upload/f_auto,q_90,w_1920/sources/r1/cms/prod/7399/567399-h",
+    "group": "⛨ 𝔼𝕩𝕥𝕣𝕒 | Jio Cinema",
+    "link": "https://dash.vodep39240327.workers.dev/?url=https://livetv.hotstar.com/mp2/gec-india-1540057081/5c13f17d142c4963a1c7bd54fcd421d5/index.mpd?name=q_90&keyId=ffcedf61e9544d1da7db98277a290000&key=cea7c92c93f04c6daaf31e2fda5e6809",
+    "status": "offline"
+  },
+  {
     "name": "h_396",
     "logo": "https://akamaividz2.zee5.com/image/upload/w_auto,h_396,c_scale,f_webp,q_auto:eco/resources/0-9-channel_1643519345/list/1920x1080listclean721faf534a79451fa714b25d2102de48.png",
     "group": "⛨ 𝔼𝕩𝕥𝕣𝕒  | Zee5",
@@ -14851,7 +15411,7 @@
     "logo": "https://m.media-amazon.com/images/M/MV5BNmM3ZTE4NzEtMDIyZC00ZTEyLThkMWEtNTU1YWJiMDNjYjhkXkEyXkFqcGdeQXVyNDkzNDYzMjQ@._V1_.jpg",
     "group": "VT 🎬| Tamil Movies",
     "link": "https://bq32.short.gy/667e8d182f12161d458a6b81.mkv",
-    "status": "online"
+    "status": "offline"
   },
   {
     "name": "Padikkadha Pakkangal (𝗜𝗠𝗗𝗯 8.4 2024 ‧ Horror ‧ 1h 46m Director Selvam Mathapan| Writer Selvam Mathapan| Stars Yaashika Aanand ‧ Eereen Adhikary ‧ Aadhav Balaji)",
@@ -14879,7 +15439,7 @@
     "logo": "https://m.media-amazon.com/images/M/MV5BNDk3NzMwNzUtMDMxZi00MjMwLTg4N2ItZTZhYWJlNjRmNzAxXkEyXkFqcGdeQXVyMTUzNTgzNzM0._V1_FMjpg_UX1000_.jpg",
     "group": "VT 🎬| Tamil Movies",
     "link": "https://bq32.short.gy/667aceb3c48aaa9673e63f76.mkv",
-    "status": "online"
+    "status": "offline"
   },
   {
     "name": "Adventures of Omanakuttan (𝗜𝗠𝗗𝗯 6.2 2017 ‧ Comedy ‧ 2h 46m Director Rohith V.S.| Writers Sameer Abdul ‧ Rohith V.S.| Stars Asif Ali ‧ Bhavana ‧ Siddique)",
@@ -14928,7 +15488,7 @@
     "logo": "https://m.media-amazon.com/images/M/MV5BMzVhOGJiOTktMDY3Yi00OGNhLWJlYWMtZDE4YWU3NjU2N2U5XkEyXkFqcGdeQXVyMTQ3Mzk2MDg4._V1_FMjpg_UX1000_.jpg",
     "group": "VT 🎬| Tamil Movies",
     "link": "https://bq32.short.gy/6674eae8e70dc94458919ced.mkv",
-    "status": "online"
+    "status": "offline"
   },
   {
     "name": "PT Sir (𝗜𝗠𝗗𝗯 7.6 2024 ‧ Comedy ‧ 2h 10m Director Karthik Venugopalan| Writer Karthik Venugopalan| Stars Abhinakshatra ‧ Hiphop Tamizha Adhi ‧ Agathiyan)",
@@ -14949,7 +15509,7 @@
     "logo": "https://m.media-amazon.com/images/M/MV5BY2UyMzc1NjQtNjA1OC00MTM0LWE3YzQtYjNlMDUzNmYwZjhkXkEyXkFqcGdeQXVyNjY0OTkzMjk@._V1_FMjpg_UX1000_.jpg",
     "group": "VT 🎬| Tamil Movies",
     "link": "https://bq32.short.gy/6674e5dfe70dc94458919ce8.mkv",
-    "status": "online"
+    "status": "offline"
   },
   {
     "name": "Singappenney (𝗜𝗠𝗗𝗯 5.8 2024 ‧ Drama ‧ 1h 54m Director J.S.B. Sathish Kumar| Writers J.S.B. Sathish Kumar ‧ Kabilan Vairamuthu| Stars Madhavi Latha ‧ Shilpa Manjunath ‧ M.N. Dipak Nambiar)",
@@ -14963,14 +15523,14 @@
     "logo": "https://m.media-amazon.com/images/M/MV5BODE1NTU5OWUtNDdmOC00MGFlLWFiNTItNzBiMGFiMDc0OWFiXkEyXkFqcGdeQXVyMTEwOTUyOTg5._V1_.jpg",
     "group": "VT 🎬| Tamil Movies",
     "link": "https://bq32.short.gy/6674e2bde70dc94458919cdf.mkv",
-    "status": "online"
+    "status": "offline"
   },
   {
     "name": "Ini Oru Kadhal Seivom (𝗜𝗠𝗗𝗯 0.0 2024 ‧ Romance ‧ 1h 49m Director S. Hariharan| Writer S. Hariharan| Stars Ajay Balakrishna ‧ Suveta Shrimpton ‧ Manu Parthepan)",
     "logo": "https://m.media-amazon.com/images/M/MV5BZDQ3YmQ3MWEtODdjNy00ZGNlLWFhOTItNjllMWFhZTdjNGNjXkEyXkFqcGdeQXVyMTA4MzQ4NzMw._V1_FMjpg_UX1000_.jpg",
     "group": "VT 🎬| Tamil Movies",
     "link": "https://bq32.short.gy/66711293629edc4ad25b3d0d.mkv",
-    "status": "online"
+    "status": "offline"
   },
   {
     "name": "Jigiri Dosthu (𝗜𝗠𝗗𝗯 5.8 2023 ‧ Comedy ‧ 1h 49m Director Aran V| Writer Aran V| Stars Shariq Hassan ‧ Aran V ‧ Ammu Abhirami)",
@@ -14984,14 +15544,14 @@
     "logo": "https://i.postimg.cc/g0s9cnKS/122844-1-large.jpg",
     "group": "VT 🎬| Tamil Movies",
     "link": "https://bq32.short.gy/66710ffa629edc4ad25b3d08.mkv",
-    "status": "online"
+    "status": "offline"
   },
   {
     "name": "Anniyan (𝗜𝗠𝗗𝗯 8.3 2005 ‧ Action\\Crime\\Drama ‧ 3h 1m Director S. Shankar| Writers Gopal Ram ‧ S. Shankar ‧ Sujatha| Stars Vikram ‧ Sada ‧ Prakash Raj)",
     "logo": "https://m.media-amazon.com/images/M/MV5BYjA4MjEzYzAtOGIzMy00MDMxLWE1MDgtNjRhMDM0N2M1OTkzXkEyXkFqcGdeQXVyMTA5NjIyODcx._V1_FMjpg_UX1000_.jpg",
     "group": "VT 🎬| Tamil Movies",
     "link": "https://bq32.short.gy/666fc278df07e41829885442.mkv",
-    "status": "online"
+    "status": "offline"
   },
   {
     "name": "Ramachari 2.0 (𝗜𝗠𝗗𝗯 8.4 2023 ‧ Action ‧ 2h 10m Director Thej| Writer Thej| Stars Thej ‧ Kaustuba Mani ‧ Raghavendra Rajkumar)",
@@ -15019,7 +15579,7 @@
     "logo": "https://m.media-amazon.com/images/M/MV5BOTAzNjQ5ODEtZTg5MS00NTdiLWFmZjAtNzdhNTBkMGFiMDM0XkEyXkFqcGdeQXVyMTM2MDk0Njk3._V1_.jpg",
     "group": "VT 🎬| Tamil Movies",
     "link": "https://bq32.short.gy/666c1cad38c1e84f976e9249.mkv",
-    "status": "online"
+    "status": "offline"
   },
   {
     "name": "Udumb (𝗜𝗠𝗗𝗯 3.9 2021 ‧ Thriller ‧ 1h 46m Director Kannan Thamarakkulam| Writers Aneesh Sahadevan ‧ Sreejith Sasidharan| Stars Hareesh Peradi ‧ Alencier Ley Lopez ‧ Senthil Krishna)",
@@ -15068,7 +15628,7 @@
     "logo": "https://m.media-amazon.com/images/M/MV5BNWQzZDAyMTEtMzgwNC00MzM0LTljZjItZDMxNzYzMzVhZjZlXkEyXkFqcGdeQXVyMTU1OTA0MTg0._V1_.jpg",
     "group": "VT 🎬| Tamil Movies",
     "link": "https://bq32.short.gy/66684111c95d2714f0fd104c.mkv",
-    "status": "online"
+    "status": "offline"
   },
   {
     "name": "Star (2024 ‧ Drama ‧ 2h 38m Director Elan|Writers Elan ‧ Thava Guru| Stars Preity Mukhundhan ‧ Lollu Sabha Maaran ‧ Aarti Desai)",
@@ -15089,7 +15649,7 @@
     "logo": "https://m.media-amazon.com/images/M/MV5BM2UyMWMyYTMtNTExMy00N2ZjLTk2NTctYzA1MjZlNmM2NDBiXkEyXkFqcGdeQXVyMTA4MzQ4NzMw._V1_FMjpg_UX1000_.jpg",
     "group": "VT 🎬| Tamil Movies",
     "link": "https://bq32.short.gy/6663c999c1cd1d679fb61a3b.mkv",
-    "status": "online"
+    "status": "offline"
   },
   {
     "name": "Blackout (2024 ‧ Comedy\\Thriller ‧ 2h 2m Director Devang Bhavsar|Writers Devang Bhavsar ‧ Abbas Dalal ‧ Hussain Dalal| Stars Vikrant Massey ‧ Sunil Grover ‧ Mouni Roy)",
@@ -15103,14 +15663,14 @@
     "logo": "https://m.media-amazon.com/images/M/MV5BODc0MDk3NzUtZDBiNS00ODY3LTg0ZGEtZWI0ODgxMzRlMTllXkEyXkFqcGdeQXVyMTUzNTgzNzM0._V1_.jpg",
     "group": "VT 🎬| Tamil Movies",
     "link": "https://bq32.short.gy/6663c66cc1cd1d679fb61a34.mkv",
-    "status": "online"
+    "status": "offline"
   },
   {
     "name": "Varshangalkku Shesham (2024 ‧ Comedy\\Drama ‧ 2h 46m Director Vineeth Sreenivasan| Writer Vineeth Sreenivasan| Stars Pranav Mohanlal ‧ Dhyan Sreenivasan ‧ Nivin Pauly)",
     "logo": "https://m.media-amazon.com/images/M/MV5BNjJjMmM1MGMtMzdlMi00MjYyLWFmYmEtMzYyZWQ3YjE0YWFlXkEyXkFqcGdeQXVyMTQ3Mzk2MDg4._V1_FMjpg_UX1000_.jpg",
     "group": "VT 🎬| Tamil Movies",
     "link": "https://bq32.short.gy/666112ee844b6f2c02823315.mkv",
-    "status": "online"
+    "status": "offline"
   },
   {
     "name": "Boomi Enna Suthuthey (2022 ‧ Comedy\\Fantasy ‧ 2h 15m Director Hemanth Kumar L| Writer Hemanth Kumar L| Stars Zahoor Ahmed ‧ Aruna Balraj ‧ Bhoopal)",
@@ -15124,14 +15684,14 @@
     "logo": "https://m.media-amazon.com/images/M/MV5BZDdkNGRhNDktODg4NS00YzI0LWEwZTQtZjBiNjJhYzcxY2Q3XkEyXkFqcGdeQXVyNTYxODQwOTU@._V1_FMjpg_UX1000_.jpg",
     "group": "VT 🎬| Tamil Movies",
     "link": "https://bq32.short.gy/665c4285e1ba41d74b46f3d2.mkv",
-    "status": "online"
+    "status": "offline"
   },
   {
     "name": "Oru Nodi (2024 ‧ Crime ‧ 2h 8m Director B. Manivarman| Writer| B. Manivarman| Stars M.S. Bhaskar ‧ Thaman Kumar ‧ Vela Ramamoorthy)",
     "logo": "https://m.media-amazon.com/images/M/MV5BMmRjN2E4ZGUtMzFkZC00OThjLTk4MjUtMjMyMWM1NzY5YjNiXkEyXkFqcGdeQXVyMTgwMTE0MTk1._V1_.jpg",
     "group": "VT 🎬| Tamil Movies",
     "link": "https://bq32.short.gy/66592b39f00d50d228a2b65a.mkv",
-    "status": "online"
+    "status": "offline"
   },
   {
     "name": "Tatsama Tadbhava (2023 ‧ Crime\\Thriller ‧ 2h 2m Director Vishal Atreya| Writer Vishal Atreya| Stars Prajwal Devaraj ‧ Meghana Raj ‧ Dhaivik Anil)",
@@ -15159,7 +15719,7 @@
     "logo": "https://sund-images.sunnxt.com/163351/1000x1500_Veeram_163351_eba2ad63-1062-4206-90f9-968397b7fbdf.jpg",
     "group": "VT 🎬| Tamil Movies",
     "link": "https://bq32.short.gy/66553b802f2da74d33c9350d.mkv",
-    "status": "online"
+    "status": "offline"
   },
   {
     "name": "Murudan (2024 ‧ Thriller\\horror ‧ 1h 47m)",
@@ -15215,7 +15775,7 @@
     "logo": "https://m.media-amazon.com/images/M/MV5BMjAwZGFkMTUtODA4Yi00ZTE2LWI0ZTctMTgyZTlkYzQ5MTA0XkEyXkFqcGdeQXVyODE5NzE3OTE@._V1_.jpg",
     "group": "VT 🎬| Tamil Movies",
     "link": "https://bq32.short.gy/6653e83eb96fd97485be20bf.mkv",
-    "status": "online"
+    "status": "offline"
   },
   {
     "name": "Yuva (2024 ‧ Action\\Romance ‧ 2h 33m Director Santhosh Ananddram| Writer Santhosh Ananddram| Stars Yuva Rajkumar ‧ Sapthami Gowda ‧ Achyuth Kumar)",
@@ -15243,7 +15803,7 @@
     "logo": "https://akamaividz2.zee5.com/image/upload/w_336,h_504,c_scale,f_webp,q_auto:eco/resources/0-0-1z5560068/portrait/1920x770a27495f4a1d14c4fa4a50d7144c117dc.jpg",
     "group": "VT 🎬| Tamil Movies",
     "link": "https://bq32.short.gy/6653e83db96fd97485be20b8.mkv",
-    "status": "online"
+    "status": "offline"
   },
   {
     "name": "Ooru Peru Bhairavakona (2024 ‧ Fantasy\\Thriller ‧ 2h 13m Director Vi Anand| Writer Vi Anand| Stars Rajsekhar Aningi ‧ Phani Prakash Arepaka ‧ Fm Babai)",
@@ -15257,7 +15817,7 @@
     "logo": "https://img10.hotstar.com/image/upload/f_auto,q_90,w_1080/sources/r1/cms/prod/6950/1714809206950-v",
     "group": "VT 🎬| Tamil Movies",
     "link": "https://bq32.short.gy/6653e83db96fd97485be20b9.mkv",
-    "status": "online"
+    "status": "offline"
   },
   {
     "name": "Guardian (2024 ‧ Comedy ‧ 2h Directors Sabari ‧ Guru Saravanan| Writer Guru Saravanan| Stars Suresh Menon ‧ Hansika Motwani ‧ Motta Rajendran)",
@@ -15271,7 +15831,7 @@
     "logo": "https://m.media-amazon.com/images/M/MV5BNWY0ZDU1ZDMtZWFmNy00ZTgyLWE1ZTgtMDBmNWQ1ZTZhYTBhXkEyXkFqcGdeQXVyMTY0MDk0NjE3._V1_FMjpg_UX1000_.jpg",
     "group": "VT 🎬| Tamil Movies",
     "link": "https://bq32.short.gy/6653ed99b96fd97485be20d3.mkv",
-    "status": "online"
+    "status": "offline"
   },
   {
     "name": "Niyathi (2024 ‧ Crime\\thriller ‧ 1h 53m Director Naveen Kumar| Writer Naveen Kumar| Stars Anjana Babu ‧ Govinda Murthy Desai ‧ Naveen Kumar)",
@@ -15299,7 +15859,7 @@
     "logo": "https://m.media-amazon.com/images/M/MV5BM2IzMWQxNTctM2RiOS00NDZjLTkzZDUtNTk1ZjYxYjRjOTJiXkEyXkFqcGdeQXVyMTQ3Mzk2MDg4._V1_FMjpg_UX1000_.jpg",
     "group": "VT 🎬| Tamil Movies",
     "link": "https://bq32.short.gy/6653ed98b96fd97485be20cf.mkv",
-    "status": "online"
+    "status": "offline"
   },
   {
     "name": "OMG 2 (2023 ‧ Comedy\\Drama ‧ 2h 36m Director Amit Rai| Writer Amit Rai| Stars Akshay Kumar ‧ Pankaj Tripathi ‧ Yami Gautam)",
@@ -15348,7 +15908,7 @@
     "logo": "https://m.media-amazon.com/images/M/MV5BNGQ4ZmRiY2UtNDE1NS00ZjRjLTk3NWQtMTdiZjA0YjM0M2Q3XkEyXkFqcGdeQXVyMTYyODYxOTI0._V1_.jpg",
     "group": "VT 🎬| Tamil Movies",
     "link": "https://bq32.short.gy/6653f605b96fd97485be20db.mkv",
-    "status": "online"
+    "status": "offline"
   },
   {
     "name": "Ranam Aram Thavarel (2024 ‧ Mystery\\Thriller ‧ 2h 1m Director Sherief| Writer Sherief| Stars Ananth ‧ Suresh Chakravarthi ‧ Dhayalan)",
@@ -15369,7 +15929,7 @@
     "logo": "https://image-resizer-cloud-api.akamaized.net/image/B5B46F66-AE27-425E-8A7A-20D413625239/0-2x3.jpg?width=1080&updatedTime=2024-04-18T13:52:46Z&dt=Web",
     "group": "VT 🎬| Tamil Movies",
     "link": "https://bq32.short.gy/6653f605b96fd97485be20d9.mkv",
-    "status": "online"
+    "status": "offline"
   },
   {
     "name": "Amaidhi Padai (1994 ‧ Action\\Crime\\Drama\\ ‧ 2h 52m Director Manivannan| Stars Manivannan ‧ Ranjitha ‧ Sathyaraj)",
@@ -15383,14 +15943,14 @@
     "logo": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/thumbnail/xxlarge/eagle-et00361924-1699259806.jpg",
     "group": "VT 🎬| Tamil Movies",
     "link": "https://bq32.short.gy/6653f605b96fd97485be20da.mkv",
-    "status": "online"
+    "status": "offline"
   },
   {
     "name": "Netru Indha Neram (2024 ‧ Crime ‧ 2h 20m Directors Sai Roshan KR ‧ Tamilmani. D| Writer Sai Roshan KR| Stars Nithin Aaditya ‧ Anand ‧ Aravind)",
     "logo": "https://m.media-amazon.com/images/M/MV5BZWYxODJlM2ItNDhiYi00Mjc4LWIyZjAtNmYyMjc0NThjMTQwXkEyXkFqcGdeQXVyMTUzNTgzNzM0._V1_.jpg",
     "group": "VT 🎬| Tamil Movies",
     "link": "https://bq32.short.gy/6653f605b96fd97485be20d7.mkv",
-    "status": "online"
+    "status": "offline"
   },
   {
     "name": "Radar (2023 ‧ Drama ‧ 1h 3m Director Jeeva Ravichandran| Starring Dinesh Kumar ‧ Sai Dhanya)",
@@ -15404,14 +15964,14 @@
     "logo": "https://m.media-amazon.com/images/M/MV5BYjgwNTAwMDktYTg3OC00MTRkLWFmOGYtYThhZDNiZjM5ZDYwXkEyXkFqcGdeQXVyMTQ3Mzk2MDg4._V1_.jpg",
     "group": "VT 🎬| Tamil Movies",
     "link": "https://bq32.short.gy/6653fb1cb96fd97485be20ef.mkv",
-    "status": "online"
+    "status": "offline"
   },
   {
     "name": "Nagaraja Cholan MA",
     "logo": "https://m.media-amazon.com/images/M/MV5BMzA3YWNmYjYtOTJlNC00ZmUyLThhMzQtZDllMDAxNTM3ODkzXkEyXkFqcGdeQXVyMjM5NDY4NzU@._V1_.jpg",
     "group": "VT 🎬| Tamil Movies",
     "link": "https://bq32.short.gy/6653fb1cb96fd97485be20ee.mkv",
-    "status": "online"
+    "status": "offline"
   },
   {
     "name": "Pon Ondru Kanden (2024 ‧ Comedy\\Romance ‧ 2h Director Priya| Writers Priya ‧ Reema Ravichander| Stars Aishwarya Lekshmi ‧ Vasanth Ravi ‧ Ashok Selvan)",
@@ -15439,7 +15999,7 @@
     "logo": "https://img10.hotstar.com/image/upload/f_auto,q_90,w_1080/sources/r1/cms/prod/2854/1712840152854-v",
     "group": "VT 🎬| Tamil Movies",
     "link": "https://bq32.short.gy/6653fb1cb96fd97485be20f2.mkv",
-    "status": "online"
+    "status": "offline"
   },
   {
     "name": "Gaami (2024 ‧ Adventure\\Drama\\Thriller ‧ 2h 27m Director Vidyadhar Kagita| Writers Vidyadhar Kagita ‧ Pratyush Vatyam| Stars Vishwak Sen ‧ Abhinaya ‧ Rajiv Kumar Aneja)",
@@ -15488,7 +16048,7 @@
     "logo": "https://m.media-amazon.com/images/M/MV5BYTZjYzNkMjEtMmNhYi00MmFhLWJlZTktYzMyODI0YmU4NWNhXkEyXkFqcGdeQXVyMTQ3Mzk2MDg4._V1_FMjpg_UX1000_.jpg",
     "group": "VT 🎬| Tamil Movies",
     "link": "https://bq32.short.gy/66541519b96fd97485be2187.mkv",
-    "status": "online"
+    "status": "offline"
   },
   {
     "name": "Keedam (2022 ‧ Crime\\Thriller ‧ 1h 46m Director Rahul Riji Nair| Writer Rahul Riji Nair| Stars Rajisha Vijayan ‧ Sreenivasan ‧ Vijay Babu)",
@@ -15509,7 +16069,7 @@
     "logo": "https://m.media-amazon.com/images/M/MV5BM2NiNTg1NmUtYjVkNS00NmZmLTgzY2ItMTliYzJlZGNlOTNhXkEyXkFqcGdeQXVyMTA4MzQ4NzMw._V1_.jpg",
     "group": "VT 🎬| Tamil Movies",
     "link": "https://bq32.short.gy/66541518b96fd97485be2181.mkv",
-    "status": "online"
+    "status": "offline"
   },
   {
     "name": "Hanu Man (2024 ‧ Action\\Adventure\\Fantasy ‧ 2h 38m Director Prasanth Var| Writer Prasanth Varma| Stars Teja Sajja ‧ Amritha Aiyer ‧ Varalaxmi Sarathkumar)",
@@ -15523,14 +16083,14 @@
     "logo": "https://m.media-amazon.com/images/M/MV5BOTE1YTY4MTEtMjhmMS00ZTEyLTg5ZGYtYmM1MDRiZDQxMzc0XkEyXkFqcGdeQXVyMTEzNzg0Mjkx._V1_.jpg",
     "group": "VT 🎬| Tamil Movies",
     "link": "https://bq32.short.gy/66541519b96fd97485be2189.mkv",
-    "status": "online"
+    "status": "offline"
   },
   {
     "name": "HIT: The 2nd Case (2022 ‧ Action\\Crime\\Drama ‧ 2h 30m Director Sailesh Kolanu| Writer Sailesh Kolanu| Stars Adivi Sesh ‧ Meenaakshi Chaudhary ‧ Rao Ramesh)",
     "logo": "https://m.media-amazon.com/images/M/MV5BZDQ0YjBmZTktMDBlZC00MWM1LTgwYTMtZjcyZTBlYzYwNmY1XkEyXkFqcGdeQXVyOTI3MzI4MzA@._V1_.jpg",
     "group": "VT 🎬| Tamil Movies",
     "link": "https://bq32.short.gy/66541519b96fd97485be2188.mkv",
-    "status": "online"
+    "status": "offline"
   },
   {
     "name": "Marakkuma Nenjam (2024 ‧ Drama ‧ 2h 17m Director Raako.Yoagandran| Writers Akshay Poolla ‧ Raako.Yoagandran| Stars Malina ‧ Arun Kurian ‧ Ashika Kader)",
@@ -15544,14 +16104,14 @@
     "logo": "https://m.media-amazon.com/images/M/MV5BNDczN2NkOTQtZDkzNi00N2UwLWIwMTYtMzkyOTBjZGE1MTcyXkEyXkFqcGdeQXVyMTUzNTgzNzM0._V1_FMjpg_UX1000_.jpg",
     "group": "VT 🎬| Tamil Movies",
     "link": "https://bq32.short.gy/66541d41b96fd97485be21c8.mkv",
-    "status": "online"
+    "status": "offline"
   },
   {
     "name": "Birthmark (2024 ‧ Mystery\\Thriller ‧ 1h 57m Director Vikram Shreedharan| Writers Sriram Sivaraman ‧ Vikram Shreedharan| Stars Indirajith ‧ Shabeer Kallarakkal ‧ Mirnaa)",
     "logo": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/thumbnail/xxlarge/birthmark-et00387056-1707719704.jpg",
     "group": "VT 🎬| Tamil Movies",
     "link": "https://bq32.short.gy/66541d41b96fd97485be21c9.mkv",
-    "status": "online"
+    "status": "offline"
   },
   {
     "name": "Joshua: Imai Pol Kaka (2024 ‧ Action\\Thriller ‧ 2h 10m Director Gautham Vasudev Menon| Writer Gautham Vasudev Menon| Stars Lizzie Antony ‧ Yogi Babu ‧ Divyadarshini)",
@@ -15579,7 +16139,7 @@
     "logo": "https://m.media-amazon.com/images/M/MV5BNWYxMWFmNmUtYzgzNy00NWYzLThlZDktN2I1ODAyMDhkMWI4XkEyXkFqcGdeQXVyODE5NzE3OTE@._V1_UY1080_CR13,0,720,1080_AL_.jpg",
     "group": "VT 🎬| Tamil Movies",
     "link": "https://bq32.short.gy/66541d41b96fd97485be21cc.mkv",
-    "status": "online"
+    "status": "offline"
   },
   {
     "name": "Vithaikkaran (2024 ‧ Drama\\Comedy ‧ 2h 8m Director Venki| Writer Venki| Stars John Vijay ‧ Sathish ‧ Anandraj)",
@@ -15628,7 +16188,7 @@
     "logo": "https://assets-in.bmscdn.com/iedb/movies/images/extra/vertical_logo/mobile/thumbnail/xxlarge/mission-chapter-1-et00382276-1710326350.jpg",
     "group": "VT 🎬| Tamil Movies",
     "link": "https://bq32.short.gy/66542917b96fd97485be2214.mkv",
-    "status": "online"
+    "status": "offline"
   },
   {
     "name": "To Kill a Tiger (2022 ‧ Documentary ‧ 2h 8m Director Nisha Pahuja| Writer Nisha Pahuja)",
@@ -15649,7 +16209,7 @@
     "logo": "https://m.media-amazon.com/images/M/MV5BNTEzOTVjMmYtYjMxYy00MTQ0LWIwMWYtN2E2ZGYwNTQwZTA2XkEyXkFqcGdeQXVyMTIxMTQ3MDAx._V1_FMjpg_UX1000_.jpg",
     "group": "VT 🎬| Tamil Movies",
     "link": "https://bq32.short.gy/66542917b96fd97485be2211.mkv",
-    "status": "online"
+    "status": "offline"
   },
   {
     "name": "Merry Christmas (2024Drama\\Thriller\\Mystery2h 24m Director Sriram Raghavan| Writers Frédéric Dard ‧ Sriram Raghavan ‧ Arijit Biswas| Stars Katrina Kaif ‧ Vijay Sethupathi ‧ Tinnu Anand)",
@@ -15663,14 +16223,14 @@
     "logo": "https://m.media-amazon.com/images/M/MV5BYTFlYmMyZDYtNzhkOS00Njk3LWFmMTAtN2U0NTZmYzAwNTA3XkEyXkFqcGdeQXVyMjkxNzQ1NDI@._V1_FMjpg_UX1000_.jpg",
     "group": "VT 🎬| Tamil Movies",
     "link": "https://bq32.short.gy/66542917b96fd97485be220e.mkv",
-    "status": "online"
+    "status": "offline"
   },
   {
     "name": "Devil (2024 ‧ Horror ‧ 1h 58m Director G.R. Adithya| Writer G.R. Adithya| Stars Shubasree Rayaguru ‧ Vidharth ‧ Adith Arun)",
     "logo": "https://m.media-amazon.com/images/M/MV5BOTVlNmRmODUtNTJiMS00YWViLTk4ODAtZDMzZmE1MTM2Y2FlXkEyXkFqcGdeQXVyMTUzNTgzNzM0._V1_.jpg",
     "group": "VT 🎬| Tamil Movies",
     "link": "https://bq32.short.gy/66542917b96fd97485be220b.mkv",
-    "status": "online"
+    "status": "offline"
   },
   {
     "name": "Thookudurai (2024 ‧ Comedy\\Family ‧ 2h 5m Director Dennis Manjunath| Writer Dennis Manjunath| Stars Kumki Ashwin ‧ Yogi Babu ‧ Iniya)",
@@ -15684,14 +16244,14 @@
     "logo": "https://www.businessoftollywood.com/wp-content/uploads/2024/01/GAME-ON-REL-DATE-POSTER-LOCK-scaled.jpg",
     "group": "VT 🎬| Tamil Movies",
     "link": "https://bq32.short.gy/66544145b96fd97485be2256.mkv",
-    "status": "online"
+    "status": "offline"
   },
   {
     "name": "Vadakkupatti Ramasamy (2024 ‧ Comedy\\Drama ‧ 2h 26m Director Karthik Yogi| Writer Karthik Yogi| Stars Santhanam ‧ Megha Akash ‧ Nizhalgal Ravi)",
     "logo": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/thumbnail/xxlarge/vadakkupatti-ramasamy-et00385176-1706523602.jpg",
     "group": "VT 🎬| Tamil Movies",
     "link": "https://bq32.short.gy/66544145b96fd97485be2251.mkv",
-    "status": "online"
+    "status": "offline"
   },
   {
     "name": "t_web_vl_2_5x/sources/r1/cms/prod/217/1640217-v-99dd2cb43cd4\"",
@@ -15719,7 +16279,7 @@
     "logo": "https://m.media-amazon.com/images/M/MV5BNTg3ZGVhODgtMzM5ZS00NDIxLWExNzUtNGFmMjRkNGE0MjVhXkEyXkFqcGdeQXVyMTA4NjE0NjEy._V1_.jpg",
     "group": "VT 🎬| Tamil Movies",
     "link": "https://bq32.short.gy/66544146b96fd97485be2258.mkv",
-    "status": "online"
+    "status": "offline"
   },
   {
     "name": "Queen Aamy Neermathalam Poothakaalam (2019 ‧ Romance\\Drama ‧ 2h 25m Director A.R. Amal Kannan| Writers A.R. Amal Kannan ‧ Anaz Nazeer Khan| Stars Dona Maria Anthraper ‧ Arun Chandran ‧ Sphadikam George)",
@@ -15768,7 +16328,7 @@
     "logo": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/thumbnail/xxlarge/therkathi-veeran-et00345846-1669954448.jpg",
     "group": "VT 🎬| Tamil Movies",
     "link": "https://bq32.short.gy/665452dab96fd97485be22c0.mkv",
-    "status": "online"
+    "status": "offline"
   },
   {
     "name": "Local Sarakku (2024 ‧ Comedy ‧ 2h 13m Director S.P. Rajkumar| Writer S.P. Rajkumar| Stars Imman Annachi ‧ Yogi Babu ‧ Charms)",
@@ -15803,7 +16363,7 @@
     "logo": "https://m.media-amazon.com/images/M/MV5BNzk4MWIwYTEtZmI1ZC00OWJlLTk1OTAtMWM2OTA2ZWI2MGViXkEyXkFqcGdeQXVyMTU3NDgzNzM4._V1_.jpg",
     "group": "VT 🎬| Tamil Movies",
     "link": "https://bq32.short.gy/665452dab96fd97485be22be.mkv",
-    "status": "online"
+    "status": "offline"
   },
   {
     "name": "Naadu (2023 ‧ Drama ‧ 2h 8m Director M.Saravanan| Writer M.Saravanan| Star Tharshan Thiyagarajah ‧ Mahima Nambiar ‧ Singampuli)",
@@ -15824,28 +16384,28 @@
     "logo": "https://img1.hotstarext.com/image/upload/f_auto,q_90,w_1080/sources/r1/cms/prod/5501/1665501-v-ec6be29baf7e",
     "group": "VT 🎬| Tamil Movies",
     "link": "https://bq32.short.gy/665457dab96fd97485be22f7.mkv",
-    "status": "online"
+    "status": "offline"
   },
   {
     "name": "Mahaveeran (2023 ‧ Drama ‧ 2h 23m)",
     "logo": "https://mellowplex.s3.amazonaws.com/uploads/item/asset/28696/maha.jpg",
     "group": "VT 🎬| Tamil Movies",
     "link": "https://bq32.short.gy/665457dab96fd97485be22f4.mkv",
-    "status": "online"
+    "status": "offline"
   },
   {
     "name": "Vizhithelu (2023 ‧ Crime/Thriller ‧ 2h 10m Director A. Tamilselvan| Stars Ashok Kumar Balakrishnan ‧ Gayatri Rema ‧ Chaplin Balu)",
     "logo": "https://m.media-amazon.com/images/M/MV5BMDE2ZmNiZTgtZGY0OC00YjhmLWJkNmMtOTE5NWFmZDAyYWIzXkEyXkFqcGdeQXVyMTA4MzQ4NzMw._V1_FMjpg_UX1000_.jpg",
     "group": "VT 🎬| Tamil Movies",
     "link": "https://bq32.short.gy/665457dab96fd97485be22f1.mkv",
-    "status": "offline"
+    "status": "online"
   },
   {
     "name": "Wolf (2021 ‧ Thriller ‧ 1h 53m Director Shaji Azeez| Writer G.R. Indugopan| Stars Arjun Ashokan ‧ Samyuktha Menon ‧ Irshad)",
     "logo": "https://m.media-amazon.com/images/M/MV5BYzMzYjZkY2EtZDgxZS00MDhiLWE2MDktNjUxZjAyNThmYmI1XkEyXkFqcGdeQXVyMjkxNzQ1NDI@._V1_FMjpg_UX1000_.jpg",
     "group": "VT 🎬| Tamil Movies",
     "link": "https://bq32.short.gy/665457dab96fd97485be22ef.mkv",
-    "status": "offline"
+    "status": "online"
   },
   {
     "name": "The Kerala Story (2023 ‧ Drama ‧ 2h 18m Directors Sudipto Sen ‧ Vipul Amrutlal Shah| Writers Suryapal Singh ‧ Sudipto Sen ‧ Vipul Amrutlal Shah| Stars Adah Sharma ‧ Yogita Bihani ‧ Sonia Balani)",
@@ -15901,14 +16461,14 @@
     "logo": "https://m.media-amazon.com/images/M/MV5BNzdiNjE4ZjAtMGVmNi00OTQ4LWIyMjktOGUwY2QwOWJmODI4XkEyXkFqcGdeQXVyMTUzNTgzNzM0._V1_FMjpg_UX1000_.jpg",
     "group": "VT 🎬| Tamil Movies",
     "link": "https://bq32.short.gy/66545d6ab96fd97485be2325.mkv",
-    "status": "offline"
+    "status": "online"
   },
   {
     "name": "Guntur Kaaram (2024 ‧ Action\\Drama\\Family ‧ 2h 39m Director Trivikram Srinivas| Writer Trivikram Srinivas| Stars Mahesh Babu ‧ Sreeleela ‧ Meenaakshi Chaudhary)",
     "logo": "https://cdn.gulte.com/wp-content/uploads/2024/02/Guntur-Kaaram.jpg",
     "group": "VT 🎬| Tamil Movies",
     "link": "https://bq32.short.gy/66545d6ab96fd97485be2322.mkv",
-    "status": "online"
+    "status": "offline"
   },
   {
     "name": "Captain Miller (2024 ‧ Action\\Adventure\\Drama ‧ 2h 37m Director Arun Matheswaran| Writers Arunraja Kamaraj ‧ Madhan Karky ‧ Arun Matheswaran| Stars Dhanush ‧ John Kokken ‧ Antony)",
@@ -15943,7 +16503,7 @@
     "logo": "https://m.media-amazon.com/images/M/MV5BOWJmZmI1YjAtMjc1Yi00MmI4LTgzMzctZjdhMTQyYThhMDU0XkEyXkFqcGdeQXVyMTUzNTgzNzM0._V1_.jpg",
     "group": "VT 🎬| Tamil Movies",
     "link": "https://bq32.short.gy/66545d6ab96fd97485be2321.mkv",
-    "status": "online"
+    "status": "offline"
   },
   {
     "name": "Raja Vikramarka (2021 ‧ Action\\Drama ‧ 2h 18m Director Sri Saripalli| Writer Sri Saripalli| Stars Kartikeya Gummakonda ‧ Tanya S Ravichandran ‧ Sudhakar Komakula)",
@@ -15964,14 +16524,14 @@
     "logo": "https://pbs.twimg.com/media/GESVfiTaQAAzUAC.jpg:large",
     "group": "VT 🎬| Tamil Movies",
     "link": "https://bq32.short.gy/66546221b96fd97485be233d.mkv",
-    "status": "online"
+    "status": "offline"
   },
   {
     "name": "q_90",
     "logo": "https://img10.hotstar.com/image/upload/f_auto,q_90,w_1080/sources/r1/cms/prod/2817/1652817-v-55888bd53b45",
     "group": "VT 🎬| Tamil Movies",
     "link": "https://bq32.short.gy/66546221b96fd97485be2343.mkv",
-    "status": "online"
+    "status": "offline"
   },
   {
     "name": "Salaar: Cease Fire - Part 1 (2023 ‧ Action\\Crime\\Drama ‧ 2h 55m Director Prashanth Neel| Writers Sandeep Reddy Bandla ‧ Choudary Hanuman ‧ Prashanth Neel| Stars Prabhas ‧ Prithviraj Sukumaran ‧ Shruti Haasan)",
@@ -15985,7 +16545,7 @@
     "logo": "https://m.media-amazon.com/images/M/MV5BNmZiZjBmN2ItZWE5My00OWYxLWIyNzYtZTZlNzI4NjIxODVlXkEyXkFqcGdeQXVyMTUzNTgzNzM0._V1_.jpg",
     "group": "VT 🎬| Tamil Movies",
     "link": "https://bq32.short.gy/66546221b96fd97485be233c.mkv",
-    "status": "offline"
+    "status": "online"
   },
   {
     "name": "Odavum Mudiyadhu Oliyavum Mudiyadhu (2023 ‧ Comedy\\Horror ‧ 2h 00m Director Ramesh Venkat| Writers Kishore k Kumar ‧ Ramesh Venkat| Stars Yaashika Aanand ‧ Charukesh ‧ Senathipathi Dharma)",
@@ -16041,14 +16601,14 @@
     "logo": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/35/74/ea/3574ea74-aa23-5e51-8c35-83bffa775a8e/8903431963260_cover.jpg/900x900bf-60.jpg",
     "group": "VT 🎬| Tamil Movies",
     "link": "https://bq32.short.gy/665471feb96fd97485be2364.mkv",
-    "status": "offline"
+    "status": "online"
   },
   {
     "name": "Parking (2023 ‧ Drama|Thriller ‧ 2h 7m Director Ramkumar Balakrishnan| Writer Ramkumar Balakrishnan| Stars Harish Kalyan ‧ M.S. Bhaskar ‧ Indhuja Ravichandran)",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Parking_2023_film_theatrical_release_poster.jpg",
     "group": "VT 🎬| Tamil Movies",
     "link": "https://bq32.short.gy/665471feb96fd97485be235e.mkv",
-    "status": "online"
+    "status": "offline"
   },
   {
     "name": "Annapoorani: The Goddess of Food (2023 ‧ Drama|Thriller ‧ 2h 26m Director Nilesh Krishnaa| Writer Nilesh Krishnaa| Stars Nayanthara ‧ Sathyara ‧ jK.S. Ravikumar)",
@@ -16083,7 +16643,7 @@
     "logo": "https://m.media-amazon.com/images/M/MV5BMDQ5MGY5NzEtZDYwMS00MDdhLTk4YTYtZDAwMmUyN2Q0MjkxXkEyXkFqcGdeQXVyMTQ3Mzk2MDg4._V1_FMjpg_UX1000_.jpg",
     "group": "VT 🎬| Tamil Movies",
     "link": "https://bq32.short.gy/665471feb96fd97485be2362.mkv",
-    "status": "online"
+    "status": "offline"
   },
   {
     "name": "Ghost (Action| Thriller 2023 ‧ 2h 12m Director Srini| Writers Prasanna VM ‧ Srini ‧ Maasthi Upparahalli| Stars Shivarajkumar ‧ H.G. Dattatreya ‧ Jayaram)",
@@ -16104,28 +16664,28 @@
     "logo": "https://i.ibb.co/jhjHCNY/sesham-mike-il-fathima-2023-streaming-from-december-15-v0-3nrilsvtwm5c1.jpg",
     "group": "VT 🎬| Tamil Movies",
     "link": "https://bq32.short.gy/66547f4ab96fd97485be23a0.mkv",
-    "status": "online"
+    "status": "offline"
   },
   {
     "name": "Karumegangal Kalaigindrana (Drama | 2023 ‧ 2h 18m Director Thangar Bachan| Writer Thangar Bachan)",
     "logo": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcToPTaLxWhiRiv8XtmNjtsShdeIQ9-OUgx8a5faQzfiMhK20heq",
     "group": "VT 🎬| Tamil Movies",
     "link": "https://bq32.short.gy/66547f49b96fd97485be2392.mkv",
-    "status": "online"
+    "status": "offline"
   },
   {
     "name": "Mast Mein Rehne Ka (Drama| 2023 ‧ 2h 6m Directors Vijay Maurya| Stars Jackie Shroff ‧ Neena Gupta ‧ Monika Panwar)",
     "logo": "https://pbs.twimg.com/media/GAw2hAYbcAA7w5B?format=jpg&name=small",
     "group": "VT 🎬| Tamil Movies",
     "link": "https://bq32.short.gy/66547f49b96fd97485be2391.mkv",
-    "status": "offline"
+    "status": "online"
   },
   {
     "name": "Jigarthanda Double X (Drama| Comedy | Action| 2023 ‧ 2h 52m Director Karthik Subbaraj| Writer Karthik Subbaraj| Stars Raghava Lawrence ‧ S.J. Suryah ‧ Shine Tom Chacko)",
     "logo": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/thumbnail/xxlarge/jigarthanda-double-x-et00359702-1699446701.jpg",
     "group": "VT 🎬| Tamil Movies",
     "link": "https://bq32.short.gy/66547f49b96fd97485be238d.mkv",
-    "status": "offline"
+    "status": "online"
   },
   {
     "name": "Japan (Drama| Thriller | Action| 2023 ‧ 2h 36m Director Raju Murugan| Writers C. Murugesh Babu ‧ Raju Murugan| Stars Karthi ‧ Sunil ‧ K.S. Ravikumar)",
@@ -16181,14 +16741,14 @@
     "logo": "https://images.slivcdn.com/videoasset_images/sathiya_sothanai_set2_tamil_21nov_new_movie_portrait_thumb.jpg?w=3840&q=high&fr=webp",
     "group": "VT 🎬| Tamil Movies",
     "link": "https://bq32.short.gy/66547f49b96fd97485be238a.mkv",
-    "status": "offline"
+    "status": "online"
   },
   {
     "name": "Chaaver (2023 ‧ 2h 8m Director Tinu Pappachan| Writer Joy Mathew| Stars Sangeetha ‧ Antony Varghese ‧ Kunchacko Boban)",
     "logo": "https://images.slivcdn.com/videoasset_images/chaveer_tamil_portrait_thumb_newmovie.jpg?w=3840&q=high&fr=webp",
     "group": "VT 🎬| Tamil Movies",
     "link": "https://bq32.short.gy/66547f49b96fd97485be2389.mkv",
-    "status": "online"
+    "status": "offline"
   },
   {
     "name": "Love Today (2022 ‧ 2h 34m Director Pradeep Ranganathan| Writer Pradeep Ranganathan| Stars Pradeep Ranganathan ‧ Ivana ‧ Yogi Babu)",
@@ -16223,7 +16783,7 @@
     "logo": "https://m.media-amazon.com/images/M/MV5BNTMxZTQ1ZmEtOWM3Ny00MGQzLTgyMjgtZGMzNDM0YjVhZjMzXkEyXkFqcGdeQXVyMjkxNzQ1NDI@._V1_.jpg?ssl=1",
     "group": "VT 🎬| Tamil Movies",
     "link": "https://bq32.short.gy/66547f49b96fd97485be2387.mkv",
-    "status": "online"
+    "status": "offline"
   },
   {
     "name": "Tiger Nageswara Rao (2023 ‧ 2h 52m Director Vamsee| Writers VamseeSrikanth Vissa| Stars Ravi Tej ‧ aAnupam Kher ‧ Gayatri Bhardwaj)",
@@ -16251,21 +16811,21 @@
     "logo": "https://i.postimg.cc/7hL91ghb/maxresdefault.jpg",
     "group": "VT 🎬| Tamil Movies",
     "link": "https://bq32.short.gy/66547f4ab96fd97485be23a4.mkv",
-    "status": "online"
+    "status": "offline"
   },
   {
     "name": "Bhairavagramam 2012 (2023 ‧ Action\\Comedy\\Drama ‧ 2h 26m)",
     "logo": "https://picsxtra.com/images/2023/09/22/MV5BYjU0ZmIwMTEtZmU1NS00ZDk0LWIyNTUtOTYwYjM4NDcwNzlkXkEyXkFqcGdeQXVyNjgxNzE1MDk._V1_.md.jpg",
     "group": "VT 🎬| Tamil Movies",
     "link": "https://bq32.short.gy/66547f49b96fd97485be2393.mkv",
-    "status": "offline"
+    "status": "online"
   },
   {
     "name": "The Road  (2023 ‧ 2h 23m DirectorArun Vaseegaran| Writer Arun Vaseegaran| Stars Trisha Krishnan ‧ Shabeer Kallarakkal ‧ Miya George)",
     "logo": "https://m.media-amazon.com/images/M/MV5BYzQwOWQ4MmYtNTIxZS00ZTlkLWE1NTUtYTk2Yzk5MGRmZWE2XkEyXkFqcGdeQXVyMTY0MDk0NjE3._V1_.jpg",
     "group": "VT 🎬| Tamil Movies",
     "link": "https://bq32.short.gy/66547f49b96fd97485be2388.mkv",
-    "status": "offline"
+    "status": "online"
   },
   {
     "name": "Irugapatru (2023 ‧ Drama\\Comedy ‧ 2h 33m Director Yuvaraj Dhayalan| Writer Yuvaraj Dhayalan| StarsShraddha Srinath ‧ Saniya Iyappan ‧ Vikram Prabhu)",
@@ -16321,14 +16881,14 @@
     "logo": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSx6Uw7zzleGAtK-heQSKs4oAX-4iPYAkdtSrEMecRFpjeIOcry",
     "group": "VT 🎬| Tamil Movies",
     "link": "https://bq32.short.gy/66547f4ab96fd97485be239c.mkv",
-    "status": "offline"
+    "status": "online"
   },
   {
     "name": "Are You Ok Baby? (2023 ‧ Crime\\Drama\\Family ‧ 1h 53m Director Lakshmy Ramakrishnan| Writer Lakshmy Ramakrishnan| Stars Samuthirakani ‧ Abhirami ‧ Mullai Arasi)",
     "logo": "https://static.toiimg.com/photo/103833065.cms",
     "group": "VT 🎬| Tamil Movies",
     "link": "https://bq32.short.gy/66547f4ab96fd97485be23a5.mkv",
-    "status": "online"
+    "status": "offline"
   },
   {
     "name": "Chandramukhi 2 (2023 ‧ Comedy\\Drama\\Horror ‧ 2h 52m Directors P. Vasu ‧ Mahendran| Writer P. Vasu| Stars Raghava Lawrence ‧ Kangana Ranaut ‧ Aathmika)",
@@ -16363,7 +16923,7 @@
     "logo": "https://pbs.twimg.com/media/F-5Kjj3WEAAtgqM.jpg:large",
     "group": "VT 🎬| Tamil Movies",
     "link": "https://bq32.short.gy/66547f4ab96fd97485be23a2.mkv",
-    "status": "online"
+    "status": "offline"
   },
   {
     "name": "h-3840/et00375740-gujagnnuaw-portrait.jpg?ssl=1\"",
@@ -16384,28 +16944,28 @@
     "logo": "https://m.media-amazon.com/images/M/MV5BMTAxOGVhZmUtMzAzZi00MjRjLWIzMzMtODU1NzgxN2FiNjFlXkEyXkFqcGdeQXVyMTY1MzAyNjU4._V1_FMjpg_UX1000_.jpg",
     "group": "VT 🎬| Tamil Movies",
     "link": "https://bq32.short.gy/66547f4ab96fd97485be23ab.mkv",
-    "status": "online"
+    "status": "offline"
   },
   {
     "name": "Jailer (2023 ‧ Action\\Comedy\\Crime ‧ 2h 48m Director Nelson Dilipkumar| Writer Nelson Dilipkumar| Stars Rajinikanth ‧ Mohanlal ‧ Shivarajkumar)",
     "logo": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRqK3_nPn_8UHFtyOFgDtrx1d_DfmngcZ3qbTLHZq7vbIrrllSx",
     "group": "VT 🎬| Tamil Movies",
     "link": "https://bq32.short.gy/66547f49b96fd97485be238f.mkv",
-    "status": "online"
+    "status": "offline"
   },
   {
     "name": "DD Returns (2023 ‧ Comedy\\Horror ‧ 2h 4m Director S. Prem Anand| Writer S. Prem Anand| Stars Santhanam Neelamegam ‧ Surbhi ‧ Fefsi Vijayan)",
     "logo": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRlokbABPaVFEDm_2mDx3nbODx0ilHsLtpomtiDQrQw5OOKLPPu",
     "group": "VT 🎬| Tamil Movies",
     "link": "https://bq32.short.gy/66547f49b96fd97485be2398.mkv",
-    "status": "offline"
+    "status": "online"
   },
   {
     "name": "Por Thozhil (2023 ‧ Action\\Crime\\Thriller ‧ 2h 27m Directors Vignesh Raja ‧ T. Senthil Paramasivam| Writers Alfred Prakash ‧ Vignesh Raja| Stars R. Sarathkumar ‧ Ashok Selvan ‧ Nikhila Vimal)",
     "logo": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSrwo_z9wpi8KkEqcCr6cnHgjkUmZ2pjaQhFM2VuoVVewqsq-WV",
     "group": "VT 🎬| Tamil Movies",
     "link": "https://bq32.short.gy/66547f49b96fd97485be2399.mkv",
-    "status": "offline"
+    "status": "online"
   },
   {
     "name": "Maaveeran (2023 ‧ Action\\Comedy\\Drama ‧ 2h 43m Director Madonne Ashwin| Writer Madonne Ashwin| Stars Sivakarthikeyan ‧ Aditi Shankar ‧ Mysskin)",
@@ -18127,7 +18687,7 @@
     "logo": "https://m.media-amazon.com/images/M/MV5BNGE0MmY0OGEtZDNmZC00OWE1LWIwYzctNGFhMDRmNTY0OTFkXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
     "group": "VT 🎬| Tamil Movies",
     "link": "https://bq32.short.gy/movie/681df75f60ff7a0c440e20a4.mkv",
-    "status": "online"
+    "status": "offline"
   },
   {
     "name": "Jack (𝗜𝗠𝗗𝗯 5.0 2025 ‧ Martial Arts\\Action ‧ 2h 13m Director Bommarillu Baskar| Writers Bommarillu Baskar ‧ Bala Ganesh K| Stars Brahmaji ‧ Vaishnavi Chaitanya ‧ Sidhu Jonnalagadda)",
@@ -18204,14 +18764,14 @@
     "logo": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/thumbnail/xxlarge/trauma-et00438008-1742198256.jpg",
     "group": "VT 🎬| Tamil Movies",
     "link": "https://bq32.short.gy/movie/6812d2e0f5f877f8e79ca517.mkv",
-    "status": "online"
+    "status": "offline"
   },
   {
     "name": "Tuk Tuk (𝗜𝗠𝗗𝗯 5.2 2025 ‧ Adventure ‧ 2h 18m Director C. Supreeth Krishna| Writer C. Supreeth Krishna| Stars Nihal Kodhaty ‧ Saanve Megghana ‧ Harsh Roshan)",
     "logo": "https://m.media-amazon.com/images/M/MV5BZjg0YzQ0ZjItZjRjYi00YTMyLWE1MTQtN2FjMjQ0MTIwNjJjXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
     "group": "VT 🎬| Tamil Movies",
     "link": "https://bq32.short.gy/movie/6812d263f5f877f8e79ca516.mkv",
-    "status": "online"
+    "status": "offline"
   },
   {
     "name": "Shivangi Lioness (𝗜𝗠𝗗𝗯 8.1 2025 ‧ Drama\\Thriller ‧ 2h 20m Director Devaraj Bharani Dharan| Writer Devaraj Bharani Dharan| Stars Anandhi ‧ Varalaxmi Sarathkumar ‧ John Vijay)",
@@ -18267,7 +18827,7 @@
     "logo": "https://m.media-amazon.com/images/M/MV5BMTBjYzMwNGUtZmRmZC00MTc0LTlhZmItNWQ5NGIwMTdlMWEzXkEyXkFqcGc@._V1_.jpg",
     "group": "VT 🎬| Tamil Movies",
     "link": "https://bq32.short.gy/movie/6811f9a9f5f877f8e79ca2a2.mkv",
-    "status": "online"
+    "status": "offline"
   },
   {
     "name": "Court - State Vs. A Nobody (𝗜𝗠𝗗𝗯 7.9 2025 ‧ Legal Drama ‧ 2h 35m Director Ram Jagadeesh| Writers Ram Jagadeesh ‧ Vamsidhar Sirigiri ‧ Karthikeya Sreenivass| Stars Priyadarshi Pulikonda ‧ Harsh Roshan ‧ Sri Devi)",
@@ -18491,7 +19051,7 @@
     "logo": "https://m.media-amazon.com/images/M/MV5BY2ZiZTU3YjAtY2MyZC00MzZhLThkNjItODA5MTc5ZDM5NjM3XkEyXkFqcGc@._V1.jpg",
     "group": "VT 🎬| Tamil Movies",
     "link": "https://bq32.short.gy/67d40ebc5ae30f478b65dcf9.mkv",
-    "status": "online"
+    "status": "offline"
   },
   {
     "name": "Baapu (𝗜𝗠𝗗𝗯 7.1 2025 ‧ Drama ‧ 2h Director Dayakar Reddy| Writer Dayakar Reddy| Stars Aamani ‧ Mani Aegurla ‧ Srinivas Avasarala)",
@@ -18547,7 +19107,7 @@
     "logo": "https://m.media-amazon.com/images/M/MV5BYzE1OTUyYzctMDNlNi00NDYzLWJlYWYtMDRkMTkwNzFjMTQwXkEyXkFqcGc@._V1_.jpg",
     "group": "VT 🎬| Tamil Movies",
     "link": "https://bq32.short.gy/67d406b45ae30f478b65dcda.mkv",
-    "status": "online"
+    "status": "offline"
   },
   {
     "name": "Kalan (𝗜𝗠𝗗𝗯 4.4 2025 ‧ Drama ‧ 1h 39m Director Veera Murugan| Writer Veera Murugan| Stars Appukutty ‧ Cheran Raj ‧ Sampath Ram)",
@@ -18764,7 +19324,7 @@
     "logo": "https://m.media-amazon.com/images/M/MV5BZGVkOTZmOWQtMWI0NC00M2RkLWIzNWItNDkyNjUxOGUyODc0XkEyXkFqcGc@._V1_.jpg",
     "group": "VT 🎬| Tamil Movies",
     "link": "https://bq32.short.gy/6781d957c80899b4e03b0c60.mkv",
-    "status": "online"
+    "status": "offline"
   },
   {
     "name": "Thirumbipaar (𝗜𝗠𝗗𝗯 8.0 2024 ‧ Crime ‧ 1h 41m Director E. Ibrahim| Writer E. Ibrahim| Stars Priya Ashmitha ‧ Giri Babu ‧ Dev Guru)",
@@ -18960,7 +19520,7 @@
     "logo": "https://m.media-amazon.com/images/M/MV5BYjdiN2MwODItZTc4MC00ZDRiLTllMmItZDNkYjFjNjQ5ZWFjXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
     "group": "VT 🎬| Tamil Movies",
     "link": "https://bq32.short.gy/673b32e9b27043d163e6ec46.mkv",
-    "status": "offline"
+    "status": "online"
   },
   {
     "name": "Park (𝗜𝗠𝗗𝗯 8.3 2024 ‧ Horror\\Thriller ‧ 1h 57m Director E.K.Murugan| Writer E.K.Murugan| Stars Thaman Kumar ‧ Swetha Dorathi ‧ Vijay Ganesh)",
@@ -19387,7 +19947,7 @@
     "logo": "https://m.media-amazon.com/images/M/MV5BOGIxNTc5MjItZmY2OC00ZjMxLWE4YTYtZTU0MTZlN2JiYzMzXkEyXkFqcGdeQXVyNjY0OTkzMjk@._V1_.jpg",
     "group": "VT 🎬| Tamil Movies",
     "link": "https://bq32.short.gy/66e2e3d274cb57e6512c41d1.mkv",
-    "status": "online"
+    "status": "offline"
   },
   {
     "name": "Mr. Bachchan (𝗜𝗠𝗗𝗯 4.5 2024 ‧ Action\\Drama\\Crime ‧ 2h 30m Director Harish Shankar| Writer Harish Shankar| Stars Ravi Teja ‧ Bhagyashri Borse ‧ Jagapathi Babu)",
@@ -19471,7 +20031,7 @@
     "logo": "https://m.media-amazon.com/images/M/MV5BOTE3MmZiNDgtNmQ1ZS00YzA1LWFmNzMtMzMxMDFhOTAwYzExXkEyXkFqcGc@._V1_.jpg",
     "group": "VT 🎬| Tamil Movies",
     "link": "https://bq32.short.gy/66dacb9948f9e46b1e8c1f96.mkv",
-    "status": "online"
+    "status": "offline"
   },
   {
     "name": "Boat (𝗜𝗠𝗗𝗯 5.5 2024 ‧ History ‧ 2h 6m Director Chimbudeven| Writer Chimbudeven| Stars Jesse Fox Allen ‧ Yogi Babu ‧ M.S. Bhaskar)",
@@ -19485,7 +20045,7 @@
     "logo": "https://m.media-amazon.com/images/M/MV5BM2RjNTYwOTgtNzkxMy00ZGYwLWE5NmQtYTVkNjk5MWZhMWJkXkEyXkFqcGc@._V1_.jpg",
     "group": "VT 🎬| Tamil Movies",
     "link": "https://bq32.short.gy/66cc8032a93b296a1462cc7d.mkv",
-    "status": "online"
+    "status": "offline"
   },
   {
     "name": "Acid (𝗜𝗠𝗗𝗯 5.5 2023 ‧ Thriller ‧ 1h 37m Director Gokul.K| Writer Gokul.K| Stars  Madhav Chandran ‧ Nithin Chandran ‧ Amal Harris)",
@@ -19527,7 +20087,7 @@
     "logo": "https://m.media-amazon.com/images/M/MV5BODRmZTM5OGYtMWRlNi00M2FlLTg3ZWMtYmI4MDFkM2VkODI5XkEyXkFqcGdeQXVyMTUwNzQzNzUz._V1_.jpg",
     "group": "VT 🎬| Tamil Movies",
     "link": "https://bq32.short.gy/66bf1f451c91d11459ec8cf3.mkv",
-    "status": "online"
+    "status": "offline"
   },
   {
     "name": "Arimapatti Sakthivel (𝗜𝗠𝗗𝗯 8.9 2024 ‧ Drama ‧ 2h 11m Director Ramesh Kandhasamy| Stars Imman Annachi ‧ Charlie ‧ Meghana Ellen)",
@@ -19597,7 +20157,7 @@
     "logo": "https://m.media-amazon.com/images/S/pv-target-images/1f9f6465c82ccd751b297dd853b143bddbd44781152e9daab1123f8dab635611.jpg",
     "group": "VT 🎬| Tamil Movies",
     "link": "https://bq32.short.gy/66acb2747353e1b38a5cae29.mkv",
-    "status": "online"
+    "status": "offline"
   },
   {
     "name": "Rooban (𝗜𝗠𝗗𝗯 8.6 2024 ‧ Action ‧ 2h 5m Director Ayyappan. S| Writer Ayyappan. S| Stars Vijay Prasad ‧ Gayatri Rema ‧ Arumugam)",
@@ -19667,7 +20227,7 @@
     "logo": "https://m.media-amazon.com/images/M/MV5BNzU3NDI2NzAtMzFjYS00ZjEyLTkyMzItYmVmYzA1OTI4ZDk1XkEyXkFqcGdeQXVyMTUyNjIwMDEw._V1_.jpg",
     "group": "VT 🎬| Tamil Movies",
     "link": "https://bq32.short.gy/66a5d823c1a0f6d316ff10ca.mkv",
-    "status": "online"
+    "status": "offline"
   },
   {
     "name": "Love Me If You Dare (𝗜𝗠𝗗𝗯 4.5 2024 ‧ Romance ‧ 2h 8m Director Arun Bhimavarapu| Writer Arun Bhimavarapu| Stars Sai Bellamkonda ‧ Bhanuteja ‧ Vaishnavi Chaitanya)",
@@ -19681,14 +20241,14 @@
     "logo": "https://m.media-amazon.com/images/M/MV5BZTNjNmZhZDItODlmOS00OGI2LWIzNGUtZjg4MjQ2MTc3MDQxXkEyXkFqcGdeQXVyNTI3NDQyMTY@._V1_.jpg",
     "group": "VT 🎬| Tamil Movies",
     "link": "https://bq32.short.gy/66a108d1cb71fd20b98e5e2b.mkv",
-    "status": "offline"
+    "status": "online"
   },
   {
     "name": "Chamak (𝗜𝗠𝗗𝗯 6.7 2017 ‧ Comedy ‧ 2h 35m Director Suni| Writer Suni| Stars Ganesh ‧ Rashmika Mandanna ‧ Sanjana Shetty)",
     "logo": "https://m.media-amazon.com/images/M/MV5BYzRlYTRkOTktMzdjYi00ZGRmLWIwZjItMTQzZjU4ZTA1NmVjXkEyXkFqcGdeQXVyMjIzMDE5MzQ@._V1_.jpg",
     "group": "VT 🎬| Tamil Movies",
     "link": "https://bq32.short.gy/66a107e1cb71fd20b98e5e29.mkv",
-    "status": "online"
+    "status": "offline"
   },
   {
     "name": "Sarakku (𝗜𝗠𝗗𝗯 7.0 2023 ‧ Drama\\Comedy ‧ 2h 30m Director Jayakumar J| Writer Ezhisur Aravindhan| Stars Yogi Babu ‧ Bhagyaraj ‧ Devendran Dave)",
@@ -19730,28 +20290,28 @@
     "logo": "https://m.media-amazon.com/images/M/MV5BNzZlNzE1MjEtMDgyNy00ODgyLTkzYmEtMzE5N2U5NjZhYTFmXkEyXkFqcGc@._V1_.jpg",
     "group": "VT 🎬| Tamil Movies",
     "link": "https://bq32.short.gy/669a74923e5f7721b57171d7.mkv",
-    "status": "offline"
+    "status": "online"
   },
   {
     "name": "Krishnamma (𝗜𝗠𝗗𝗯 6.4 2024 ‧ Drama\\Action ‧ 2h 18m Director V.V. Gopala Krishna| Writer Ramesh Eligeti| Stars Krishna Burugula ‧ Nanda Gopal ‧ Haribabu)",
     "logo": "https://m.media-amazon.com/images/M/MV5BYjU4ZmE2NWYtNWI3Zi00OGJiLTg1Y2QtMjc5YWZlYzZiOWNmXkEyXkFqcGdeQXVyMjA1MTA3MjY@._V1_.jpg",
     "group": "VT 🎬| Tamil Movies",
     "link": "https://bq32.short.gy/66927701c3754b6d15d4e14d.mkv",
-    "status": "online"
+    "status": "offline"
   },
   {
     "name": "Artist (𝗜𝗠𝗗𝗯 7.1 2013 ‧ Drama ‧ 1h 45m Director Shyamaprasad| Writers Shyamaprasad ‧ Paritosh Uttam| Stars Ann Augustine ‧ Fahadh Faasil ‧ Krishnachandran)",
     "logo": "https://m.media-amazon.com/images/M/MV5BMWE0YjZiY2MtY2I5Ni00NTZiLWJkOGQtODQ0OTk2OTRiZDBlXkEyXkFqcGdeQXVyODE0NjUxNzY@._V1_.jpg",
     "group": "VT 🎬| Tamil Movies",
     "link": "https://bq32.short.gy/6695030f21f8092def50ff45.mkv",
-    "status": "online"
+    "status": "offline"
   },
   {
     "name": "Marichi (𝗜𝗠𝗗𝗯 6.5 2023 ‧ Mystery ‧ 2h 9m Director Siddhruv Siddu| Writer Siddhruv Siddu| Stars Aaryan ‧ Aruna Balraj ‧ Abhishek Das)",
     "logo": "https://i.postimg.cc/NjjdJm6n/marichi-et00371259-1696060895.avif",
     "group": "VT 🎬| Tamil Movies",
     "link": "https://bq32.short.gy/6695019421f8092def50ff43.mkv",
-    "status": "online"
+    "status": "offline"
   },
   {
     "name": "Lanke (𝗜𝗠𝗗𝗯 4.4 2021 ‧ Drama ‧ 2h 12m Director M.D. Ram Prasad| Stars Gayatri Jayaraman ‧ Sharath Lohitashwa ‧ Ester Noronha)",
@@ -19779,7 +20339,7 @@
     "logo": "https://m.media-amazon.com/images/M/MV5BNzUwNjM2OTItOWU3ZS00ZTI3LTk5NzctY2QwNWRjNGE5ZjBhXkEyXkFqcGdeQXVyMjkxNzQ1NDI@._V1_QL75_UY1080_CR1,0,720,1080_.jpg",
     "group": "VT 🎬| Tamil Movies",
     "link": "https://bq32.short.gy/66908915006974c1c7872bda.mkv",
-    "status": "offline"
+    "status": "online"
   },
   {
     "name": "Election (𝗜𝗠𝗗𝗯 6.9 2024 ‧ Action\\Romance\\Thriller ‧ 2h Director Thamizh|Writers Vijay Kumar ‧ Azhagiyae Periyavan ‧ Thamizh|Stars Vijay Kumar ‧ Preethi Asrani ‧ Pavel)",
@@ -19807,7 +20367,7 @@
     "logo": "https://m.media-amazon.com/images/M/MV5BOWQ0M2YxYWUtODQ3NC00MTJkLThhZjEtZDgyNDMwY2ZlYjExXkEyXkFqcGdeQXVyMTUwNzQzNzUz._V1_FMjpg_UX1000_.jpg",
     "group": "VT 🎬| Tamil Movies",
     "link": "https://bq32.short.gy/668e55713deff77cb1e1ece2.mkv",
-    "status": "online"
+    "status": "offline"
   },
   {
     "name": "Hit List (𝗜𝗠𝗗𝗯 6.2 2024 ‧ Action/Drama ‧ 2h 5m Directors Soorya Kathir Kakkallar ‧ K Karthikeyan| Writers S. Devaraj ‧ Soorya Kathir Kakkallar|Stars Ramachandran Durairaj ‧ Aishwarya Dutta ‧ Vijay Kanishka)",
@@ -19821,14 +20381,14 @@
     "logo": "https://m.media-amazon.com/images/M/MV5BNmYyZDc0NzYtM2I5ZS00YzVlLWEwMGQtOTg5ODMyMGQyNjlkXkEyXkFqcGdeQXVyODY1NDkzNTU@._V1_.jpg",
     "group": "VT 🎬| Tamil Movies",
     "link": "https://bq32.short.gy/668b502d026a1604c1005801.mkv",
-    "status": "offline"
+    "status": "online"
   },
   {
     "name": "RAM: Rapid Action Mission (𝗜𝗠𝗗𝗯 6.2 2024 ‧ Drama ‧ 2h 32m Director Mihiraam Vynateyaa|Writer Mihiraam Vynateyaa|Stars Surya Ayyalasomyajula ‧ Dhanya Balakrishna ‧ Mahaboob Basha)",
     "logo": "https://m.media-amazon.com/images/M/MV5BNjgzZjBiMDQtNDVhMC00ODJhLWEwODEtZTQxYjA0YTBmZGI2XkEyXkFqcGdeQXVyMTQ3Mzk2MDg4._V1_.jpg",
     "group": "VT 🎬| Tamil Movies",
     "link": "https://bq32.short.gy/668b4f31026a1604c1005800.mkv",
-    "status": "online"
+    "status": "offline"
   },
   {
     "name": "Richie Gadi Pelli (𝗜𝗠𝗗𝗯 7.7 2023 ‧ Action\\Drama\\Musical ‧ 1h 54m Directors K.S. Hemraj ‧ M.Summanth| Writers Nagaraju Maduri ‧ Rajendra Vaitla| Stars Kishore Maarisetty ‧ Naveen Neni ‧ Praneeta Patnaik)",
@@ -20045,7 +20605,7 @@
     "logo": "https://m.media-amazon.com/images/M/MV5BODE1NTU5OWUtNDdmOC00MGFlLWFiNTItNzBiMGFiMDc0OWFiXkEyXkFqcGdeQXVyMTEwOTUyOTg5._V1_.jpg",
     "group": "VT 🎬| Tamil Movies",
     "link": "https://bq32.short.gy/6674e2bde70dc94458919cdf.mkv",
-    "status": "offline"
+    "status": "online"
   },
   {
     "name": "Ini Oru Kadhal Seivom (𝗜𝗠𝗗𝗯 0.0 2024 ‧ Romance ‧ 1h 49m Director S. Hariharan| Writer S. Hariharan| Stars Ajay Balakrishna ‧ Suveta Shrimpton ‧ Manu Parthepan)",
@@ -20059,7 +20619,7 @@
     "logo": "https://m.media-amazon.com/images/M/MV5BMDBlYzkwNDAtZDY2NC00NDQ4LTg1YjctNTA5ZjBlM2MzMmU5XkEyXkFqcGdeQXVyMTUzNTgzNzM0._V1_.jpg",
     "group": "VT 🎬| Tamil Movies",
     "link": "https://bq32.short.gy/66711108629edc4ad25b3d09.mkv",
-    "status": "offline"
+    "status": "online"
   },
   {
     "name": "Lady Tiger (𝗜𝗠𝗗𝗯 5.2 2010  ‧ Drama\\Thriller  ‧ 2h 11m Director Shyamaprasad| Writers Kiran Prabhakar  ‧ Shyamaprasad| Stars Manisha Koirala  ‧ Nayanthara ‧ Prakash Raj)",
@@ -20101,14 +20661,14 @@
     "logo": "https://m.media-amazon.com/images/M/MV5BOTAzNjQ5ODEtZTg5MS00NTdiLWFmZjAtNzdhNTBkMGFiMDM0XkEyXkFqcGdeQXVyMTM2MDk0Njk3._V1_.jpg",
     "group": "VT 🎬| Tamil Movies",
     "link": "https://bq32.short.gy/666c1cad38c1e84f976e9249.mkv",
-    "status": "offline"
+    "status": "online"
   },
   {
     "name": "Udumb (𝗜𝗠𝗗𝗯 3.9 2021 ‧ Thriller ‧ 1h 46m Director Kannan Thamarakkulam| Writers Aneesh Sahadevan ‧ Sreejith Sasidharan| Stars Hareesh Peradi ‧ Alencier Ley Lopez ‧ Senthil Krishna)",
     "logo": "https://m.media-amazon.com/images/M/MV5BMWRmNGEyOGQtMDRlNC00Yjk4LTg0ZDMtNzVlMDg1N2M1ODlmXkEyXkFqcGdeQXVyMjkxNzQ1NDI@._V1_.jpg",
     "group": "VT 🎬| Tamil Movies",
     "link": "https://bq32.short.gy/666c1b7138c1e84f976e9246.mkv",
-    "status": "online"
+    "status": "offline"
   },
   {
     "name": "Black Coffee (𝗜𝗠𝗗𝗯 3.7 2021 ‧ Comedy ‧ 2h 22m Director Baburaj| Writers Baburaj ‧ Orma Bose| Stars Ponnamma Babu ‧ Baburaj ‧ Orma Bose)",
@@ -20150,28 +20710,28 @@
     "logo": "https://m.media-amazon.com/images/M/MV5BNWQzZDAyMTEtMzgwNC00MzM0LTljZjItZDMxNzYzMzVhZjZlXkEyXkFqcGdeQXVyMTU1OTA0MTg0._V1_.jpg",
     "group": "VT 🎬| Tamil Movies",
     "link": "https://bq32.short.gy/66684111c95d2714f0fd104c.mkv",
-    "status": "offline"
+    "status": "online"
   },
   {
     "name": "Star (2024 ‧ Drama ‧ 2h 38m Director Elan|Writers Elan ‧ Thava Guru| Stars Preity Mukhundhan ‧ Lollu Sabha Maaran ‧ Aarti Desai)",
     "logo": "https://m.media-amazon.com/images/M/MV5BYjc4OTc5M2ItMjhhOC00OTExLTk0MzktNDYwMzBhNzc1NDJhXkEyXkFqcGdeQXVyMTUwMDg3OTQy._V1_.jpg",
     "group": "VT 🎬| Tamil Movies",
     "link": "https://bq32.short.gy/6663cc09c1cd1d679fb61a3f.mkv",
-    "status": "online"
+    "status": "offline"
   },
   {
     "name": "Boomer Uncle (2024 ‧ Drama ‧ 1h 57m Director Swadees M.S.|Writer Karthik K. Thillai| Stars Kpy Bala ‧ Yogi Babu ‧ Sona Heiden)",
     "logo": "https://m.media-amazon.com/images/M/MV5BYjljZDJlMjQtOWFhYS00NDdhLTg2ZjgtNzQzYTQyZDlmMjdhXkEyXkFqcGdeQXVyMTUzNTgzNzM0._V1_FMjpg_UX1000_.jpg",
     "group": "VT 🎬| Tamil Movies",
     "link": "https://bq32.short.gy/6663caeec1cd1d679fb61a3c.mkv",
-    "status": "online"
+    "status": "offline"
   },
   {
     "name": "Siragan (2024 ‧ Crime\\Thriller ‧ 2h 10m Director Venkateshwaraj|Writer Venkateshwaraj|Stars Venkatraman Balaji ‧ Gajaraj ‧ Vinoth Gd)",
     "logo": "https://m.media-amazon.com/images/M/MV5BM2UyMWMyYTMtNTExMy00N2ZjLTk2NTctYzA1MjZlNmM2NDBiXkEyXkFqcGdeQXVyMTA4MzQ4NzMw._V1_FMjpg_UX1000_.jpg",
     "group": "VT 🎬| Tamil Movies",
     "link": "https://bq32.short.gy/6663c999c1cd1d679fb61a3b.mkv",
-    "status": "online"
+    "status": "offline"
   },
   {
     "name": "Blackout (2024 ‧ Comedy\\Thriller ‧ 2h 2m Director Devang Bhavsar|Writers Devang Bhavsar ‧ Abbas Dalal ‧ Hussain Dalal| Stars Vikrant Massey ‧ Sunil Grover ‧ Mouni Roy)",
@@ -20192,14 +20752,14 @@
     "logo": "https://m.media-amazon.com/images/M/MV5BNjJjMmM1MGMtMzdlMi00MjYyLWFmYmEtMzYyZWQ3YjE0YWFlXkEyXkFqcGdeQXVyMTQ3Mzk2MDg4._V1_FMjpg_UX1000_.jpg",
     "group": "VT 🎬| Tamil Movies",
     "link": "https://bq32.short.gy/666112ee844b6f2c02823315.mkv",
-    "status": "online"
+    "status": "offline"
   },
   {
     "name": "Boomi Enna Suthuthey (2022 ‧ Comedy\\Fantasy ‧ 2h 15m Director Hemanth Kumar L| Writer Hemanth Kumar L| Stars Zahoor Ahmed ‧ Aruna Balraj ‧ Bhoopal)",
     "logo": "https://streamblasters.pm/wp-content/uploads/2024/05/images-1-360x540.jpg",
     "group": "VT 🎬| Tamil Movies",
     "link": "https://bq32.short.gy/665c4285e1ba41d74b46f3d3.mkv",
-    "status": "offline"
+    "status": "online"
   },
   {
     "name": "Maya Kannadi (2020 ‧ Drama ‧ 1h 58m Director Vinod Poojary| Writers Vinod Poojary ‧ Mandy Manju| Stars Kaajal Kunder ‧ Prabhu Mundkur ‧ Ashwin Rao Pallaki)",
@@ -20227,7 +20787,7 @@
     "logo": "https://m.media-amazon.com/images/M/MV5BMzM0NmVjNzItMzJhMi00ZGIxLWJhYjEtMTNkZmRiYzZkYjYyXkEyXkFqcGdeQXVyMTM0MTM3MjQy._V1_.jpg",
     "group": "VT 🎬| Tamil Movies",
     "link": "https://bq32.short.gy/66553b802f2da74d33c9350e.mkv",
-    "status": "online"
+    "status": "offline"
   },
   {
     "name": "White Rose (2024 ‧ Thriller ‧ 1h 57m Director K.Rajashekar| Writer K.Rajashekar| Stars Anandhi ‧ R.K. Suresh ‧ Rajasimman)",
@@ -20241,28 +20801,28 @@
     "logo": "https://sund-images.sunnxt.com/163351/1000x1500_Veeram_163351_eba2ad63-1062-4206-90f9-968397b7fbdf.jpg",
     "group": "VT 🎬| Tamil Movies",
     "link": "https://bq32.short.gy/66553b802f2da74d33c9350d.mkv",
-    "status": "offline"
+    "status": "online"
   },
   {
     "name": "Murudan (2024 ‧ Thriller\\horror ‧ 1h 47m)",
     "logo": "https://m.media-amazon.com/images/M/MV5BYmU3ZGU3MTgtNmZiOS00ZWRiLWIyMGMtZWU4OGVkZDhhN2RjXkEyXkFqcGdeQXVyMTA0MDMwNDEy._V1_FMjpg_UX903_.jpg",
     "group": "VT 🎬| Tamil Movies",
     "link": "https://bq32.short.gy/66553b802f2da74d33c9350a.mkv",
-    "status": "online"
+    "status": "offline"
   },
   {
     "name": "Ouija Kshanam (2021 ‧ Thriller\\horror ‧ 2h 24m Director Suresh Unnithan| Writer Sreekumar Arookutty| Stars Sneha Ajith ‧ Ajmal Ameer ‧ Devan)",
     "logo": "https://m.media-amazon.com/images/M/MV5BMzU4OTdlODMtMzE2Yi00OTkyLThiMmYtZjQyNjBjYmFhNzEwXkEyXkFqcGdeQXVyMTU2NTIyNjQy._V1_FMjpg_UX1000_.jpg",
     "group": "VT 🎬| Tamil Movies",
     "link": "https://bq32.short.gy/66553b802f2da74d33c9350b.mkv",
-    "status": "online"
+    "status": "offline"
   },
   {
     "name": "Watch (2022 ‧ Action\\Thriller ‧ 2h)",
     "logo": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/thumbnail/xxlarge/watch-et00331571-1656571171.jpg",
     "group": "VT 🎬| Tamil Movies",
     "link": "https://bq32.short.gy/66553b802f2da74d33c9350f.mkv",
-    "status": "online"
+    "status": "offline"
   },
   {
     "name": "Once Upon a Time in Jamaligudda (2022 ‧ Drama\\Adventure ‧ 2h Director Kushal Gowda| Writer Kushal Gowda| Stars Prakash Belawadi ‧ Bhavana ‧ Dhananjaya)",
@@ -20290,7 +20850,7 @@
     "logo": "https://m.media-amazon.com/images/M/MV5BOTkxODU0NDQtZDYxYS00NGZiLTgzYzEtODg3MDhiMzM1MjdiXkEyXkFqcGdeQXVyMTQ3Mzk2MDg4._V1_FMjpg_UX1000_.jpg",
     "group": "VT 🎬| Tamil Movies",
     "link": "https://bq32.short.gy/6653e83eb96fd97485be20c0.mkv",
-    "status": "online"
+    "status": "offline"
   },
   {
     "name": "Zara Hatke Zara Bachke (2023 ‧ Comedy\\Drama\\Family ‧ 2h 12m Director Laxman Utekar| Writers Maitrey Bajpai ‧ Ramiz Ilham Khan| Stars Vicky Kaushal ‧ Sara Ali Khan ‧ Inaamulhaq)",
@@ -20437,7 +20997,7 @@
     "logo": "https://m.media-amazon.com/images/M/MV5BOTdiOGZiMGYtM2NhZS00ZjViLWI5MzItMDIzZWNhOTFkZGQ3XkEyXkFqcGdeQXVyMTUzNTgzNzM0._V1_.jpg",
     "group": "VT 🎬| Tamil Movies",
     "link": "https://bq32.short.gy/6653f605b96fd97485be20d8.mkv",
-    "status": "offline"
+    "status": "online"
   },
   {
     "name": "Siren (2024 ‧ Action\\Crime\\Thriller ‧ 2h 34m Director Anthony Bhagyaraj| Writer Anthony Bhagyaraj| Stars Anupama Parameswaran ‧ Yogi Babu ‧ Keerthy Suresh)",
@@ -20563,7 +21123,7 @@
     "logo": "https://m.media-amazon.com/images/M/MV5BODI1MTgzODAtYzNlMi00NzI3LThlOTgtNGIwMGJlNTRiNzIxXkEyXkFqcGdeQXVyMTUyNjIwMDEw._V1_FMjpg_UX1000_.jpg",
     "group": "VT 🎬| Tamil Movies",
     "link": "https://bq32.short.gy/66541519b96fd97485be218a.mkv",
-    "status": "online"
+    "status": "offline"
   },
   {
     "name": "Rebel (2024 ‧ Reality-TV ‧ 2h 30m Director Nikesh| Writer Nikesh| Stars Athira ‧ Mamitha Baiju ‧ Adithya Bhaskar)",
@@ -20598,14 +21158,14 @@
     "logo": "https://m.media-amazon.com/images/M/MV5BYWJkNzg4NTgtZjZkNy00MzkwLWE1ZmEtN2VlYmU5YTYyN2M2XkEyXkFqcGdeQXVyMTUyNjIwMDEw._V1_.jpg",
     "group": "VT 🎬| Tamil Movies",
     "link": "https://bq32.short.gy/66541519b96fd97485be2184.mkv",
-    "status": "offline"
+    "status": "online"
   },
   {
     "name": "Powder (2022 ‧ Thriller ‧ 2h 00m Director Vijay Sri G.| Writer Vijay Sri G.| Stars Nikhil Murugan ‧ Vidya Pradeep ‧ Motta Rajendran)",
     "logo": "https://m.media-amazon.com/images/M/MV5BOTE1YTY4MTEtMjhmMS00ZTEyLTg5ZGYtYmM1MDRiZDQxMzc0XkEyXkFqcGdeQXVyMTEzNzg0Mjkx._V1_.jpg",
     "group": "VT 🎬| Tamil Movies",
     "link": "https://bq32.short.gy/66541519b96fd97485be2189.mkv",
-    "status": "offline"
+    "status": "online"
   },
   {
     "name": "HIT: The 2nd Case (2022 ‧ Action\\Crime\\Drama ‧ 2h 30m Director Sailesh Kolanu| Writer Sailesh Kolanu| Stars Adivi Sesh ‧ Meenaakshi Chaudhary ‧ Rao Ramesh)",
@@ -20619,7 +21179,7 @@
     "logo": "https://m.media-amazon.com/images/M/MV5BMjFmNTc1NDctMjk1NS00MjlhLWEyZGUtMzQyNTFhMzE4MWYzXkEyXkFqcGdeQXVyMTA4MzQ4NzMw._V1_.jpg",
     "group": "VT 🎬| Tamil Movies",
     "link": "https://bq32.short.gy/66541519b96fd97485be2186.mkv",
-    "status": "offline"
+    "status": "online"
   },
   {
     "name": "Lover (2024 ‧ Drama ‧ 2h 25m Director Prabhu Ram Vyas| Writer Prabhu Ram Vyas| Stars Harini Sundararajan ‧ Manikandan K. ‧ Nikhila Sankar)",
@@ -20661,21 +21221,21 @@
     "logo": "https://m.media-amazon.com/images/M/MV5BNWYxMWFmNmUtYzgzNy00NWYzLThlZDktN2I1ODAyMDhkMWI4XkEyXkFqcGdeQXVyODE5NzE3OTE@._V1_UY1080_CR13,0,720,1080_AL_.jpg",
     "group": "VT 🎬| Tamil Movies",
     "link": "https://bq32.short.gy/66541d41b96fd97485be21cc.mkv",
-    "status": "offline"
+    "status": "online"
   },
   {
     "name": "Vithaikkaran (2024 ‧ Drama\\Comedy ‧ 2h 8m Director Venki| Writer Venki| Stars John Vijay ‧ Sathish ‧ Anandraj)",
     "logo": "https://m.media-amazon.com/images/M/MV5BYWExMWQ0N2EtZDUwYS00N2Q1LTk4MTAtZjk0YWU5M2FiMWIzXkEyXkFqcGdeQXVyMjA1MTA3MjY@._V1_FMjpg_UX1000_.jpg",
     "group": "VT 🎬| Tamil Movies",
     "link": "https://bq32.short.gy/66541d41b96fd97485be21ca.mkv",
-    "status": "offline"
+    "status": "online"
   },
   {
     "name": "Abraham Ozler (2024 ‧ Crime/Drama/Mystery ‧ 2h 23m Director Midhun Manuel Thomas| Writer Randheer Krishnan| Stars Jayaram ‧ Jagadish ‧ Senthil Krishna)",
     "logo": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/thumbnail/xxlarge/abraham-ozler-et00382570-1704373027.jpg",
     "group": "VT 🎬| Tamil Movies",
     "link": "https://bq32.short.gy/66541d41b96fd97485be21c7.mkv",
-    "status": "online"
+    "status": "offline"
   },
   {
     "name": "Parivarthanai (2023 ‧ Drama ‧ 1h 47m Directed by  S. Manibharathi |Starring Smeha ‧ Surjith ‧ Divya Sridhar)",
@@ -20689,7 +21249,7 @@
     "logo": "https://m.media-amazon.com/images/M/MV5BNTNiZDUwYmYtNTY5ZC00ZTRlLWJhODAtOThmMjM2MTUwNWVhXkEyXkFqcGdeQXVyMTUzNTgzNzM0._V1_QL10_UY1080_CR18,0,720,1080_.jpg",
     "group": "VT 🎬| Tamil Movies",
     "link": "https://bq32.short.gy/66541d41b96fd97485be21cd.mkv",
-    "status": "online"
+    "status": "offline"
   },
   {
     "name": "Bramayugam (2024 ‧ Horror/Thriller ‧ 2h 19m Director Rahul Sadasivan| Writers Rahul Sadasivan ‧ T.D. Ramakrishnan| Stars Mammootty ‧ Arjun Ashokan ‧ Sidharth Bharathan)",
@@ -20703,14 +21263,14 @@
     "logo": "https://i.postimg.cc/C1yX6Rps/thundu-malayalam.jpg",
     "group": "VT 🎬| Tamil Movies",
     "link": "https://bq32.short.gy/66542917b96fd97485be220c.mkv",
-    "status": "online"
+    "status": "offline"
   },
   {
     "name": "Mission: Chapter 1 (2024 ‧ Action\\Thriller ‧ 2h 24m Director A.L. Vijay| Writer A. Mahadev| Stars Arun Vijay ‧ Amy Jackson ‧ Nimisha Sajayan)",
     "logo": "https://assets-in.bmscdn.com/iedb/movies/images/extra/vertical_logo/mobile/thumbnail/xxlarge/mission-chapter-1-et00382276-1710326350.jpg",
     "group": "VT 🎬| Tamil Movies",
     "link": "https://bq32.short.gy/66542917b96fd97485be2214.mkv",
-    "status": "offline"
+    "status": "online"
   },
   {
     "name": "To Kill a Tiger (2022 ‧ Documentary ‧ 2h 8m Director Nisha Pahuja| Writer Nisha Pahuja)",
@@ -20731,35 +21291,35 @@
     "logo": "https://m.media-amazon.com/images/M/MV5BNTEzOTVjMmYtYjMxYy00MTQ0LWIwMWYtN2E2ZGYwNTQwZTA2XkEyXkFqcGdeQXVyMTIxMTQ3MDAx._V1_FMjpg_UX1000_.jpg",
     "group": "VT 🎬| Tamil Movies",
     "link": "https://bq32.short.gy/66542917b96fd97485be2211.mkv",
-    "status": "online"
+    "status": "offline"
   },
   {
     "name": "Merry Christmas (2024Drama\\Thriller\\Mystery2h 24m Director Sriram Raghavan| Writers Frédéric Dard ‧ Sriram Raghavan ‧ Arijit Biswas| Stars Katrina Kaif ‧ Vijay Sethupathi ‧ Tinnu Anand)",
     "logo": "https://m.media-amazon.com/images/M/MV5BMmJjOTZhZjAtZmRiNC00ZWZlLWI2MDUtYjkyOTRkNDcxZjkwXkEyXkFqcGdeQXVyMTQ3Mzk2MDg4._V1_FMjpg_UX1000_.jpg",
     "group": "VT 🎬| Tamil Movies",
     "link": "https://bq32.short.gy/66542917b96fd97485be2213.mkv",
-    "status": "offline"
+    "status": "online"
   },
   {
     "name": "Anweshippin Kandethum (2024 ‧ Crime\\Drama\\Thriller ‧ 2h 22m Director Darwin Kuriakose| Writer Jinu Abraham| Stars Tovino Thomas ‧ Siddique ‧ Arthana Binu)",
     "logo": "https://m.media-amazon.com/images/M/MV5BYTFlYmMyZDYtNzhkOS00Njk3LWFmMTAtN2U0NTZmYzAwNTA3XkEyXkFqcGdeQXVyMjkxNzQ1NDI@._V1_FMjpg_UX1000_.jpg",
     "group": "VT 🎬| Tamil Movies",
     "link": "https://bq32.short.gy/66542917b96fd97485be220e.mkv",
-    "status": "offline"
+    "status": "online"
   },
   {
     "name": "Devil (2024 ‧ Horror ‧ 1h 58m Director G.R. Adithya| Writer G.R. Adithya| Stars Shubasree Rayaguru ‧ Vidharth ‧ Adith Arun)",
     "logo": "https://m.media-amazon.com/images/M/MV5BOTVlNmRmODUtNTJiMS00YWViLTk4ODAtZDMzZmE1MTM2Y2FlXkEyXkFqcGdeQXVyMTUzNTgzNzM0._V1_.jpg",
     "group": "VT 🎬| Tamil Movies",
     "link": "https://bq32.short.gy/66542917b96fd97485be220b.mkv",
-    "status": "online"
+    "status": "offline"
   },
   {
     "name": "Thookudurai (2024 ‧ Comedy\\Family ‧ 2h 5m Director Dennis Manjunath| Writer Dennis Manjunath| Stars Kumki Ashwin ‧ Yogi Babu ‧ Iniya)",
     "logo": "https://m.media-amazon.com/images/M/MV5BZDA4NTExZTEtMWRmZC00YTM3LTgwZmQtMjRhODkwNzE3MWE1XkEyXkFqcGdeQXVyMTA4MzQ4NzMw._V1_.jpg",
     "group": "VT 🎬| Tamil Movies",
     "link": "https://bq32.short.gy/66542917b96fd97485be220f.mkv",
-    "status": "offline"
+    "status": "online"
   },
   {
     "name": "Game On (2024 ‧ Action\\Drama\\Romance ‧ 2h 20m Director Dayanandh Gaddam| Writer Dayanandh Gaddam| Stars Geethanandh ‧ Yogi Khatri ‧ Kireeti)",
@@ -20787,7 +21347,7 @@
     "logo": "https://i.postimg.cc/cLMP3Vkp/maxresdefault.jpg",
     "group": "VT 🎬| Tamil Movies",
     "link": "https://bq32.short.gy/66544145b96fd97485be2255.mkv",
-    "status": "online"
+    "status": "offline"
   },
   {
     "name": "Crazy Fellow (2022 ‧ Thriller ‧ 2h 25m Director Phani Krishna| Writer Phani Krishna| Stars Digangana Suryavanshi ‧ Aadi ‧ Alex)",
@@ -20801,7 +21361,7 @@
     "logo": "https://m.media-amazon.com/images/M/MV5BNTg3ZGVhODgtMzM5ZS00NDIxLWExNzUtNGFmMjRkNGE0MjVhXkEyXkFqcGdeQXVyMTA4NjE0NjEy._V1_.jpg",
     "group": "VT 🎬| Tamil Movies",
     "link": "https://bq32.short.gy/66544146b96fd97485be2258.mkv",
-    "status": "offline"
+    "status": "online"
   },
   {
     "name": "Queen Aamy Neermathalam Poothakaalam (2019 ‧ Romance\\Drama ‧ 2h 25m Director A.R. Amal Kannan| Writers A.R. Amal Kannan ‧ Anaz Nazeer Khan| Stars Dona Maria Anthraper ‧ Arun Chandran ‧ Sphadikam George)",
@@ -20815,7 +21375,7 @@
     "logo": "https://m.media-amazon.com/images/M/MV5BMjk3MjYzNWQtNWQzYi00ZTU2LThkZDItZGM3NzJkOGE2OGQ0XkEyXkFqcGdeQXVyMTA4MzQ4NzMw._V1_FMjpg_UX1000_.jpg",
     "group": "VT 🎬| Tamil Movies",
     "link": "https://bq32.short.gy/66544145b96fd97485be2254.mkv",
-    "status": "online"
+    "status": "offline"
   },
   {
     "name": "Naan Solvathellam Unmai (2024 ‧ Drama ‧ 2h 05m Actors  Ambika ‧ Dhyan Sreenivasan ‧ Johny Antony| Director Sagar Hari)",
@@ -20829,7 +21389,7 @@
     "logo": "https://m.media-amazon.com/images/M/MV5BYjJmYzRjOTktNTljYy00MjRiLWI2NmUtN2Y1YzkyNjdjZDBjXkEyXkFqcGdeQXVyMTU0ODI1NTA2._V1_FMjpg_UX1000_.jpg",
     "group": "VT 🎬| Tamil Movies",
     "link": "https://bq32.short.gy/66544145b96fd97485be2252.mkv",
-    "status": "online"
+    "status": "offline"
   },
   {
     "name": "Hitler (2021 ‧ Action\\Crime ‧ 1h 48m Director Kinnal Raj| Writer Kinnal Raj| Stars Balarajwadi ‧ Vijay Chendoor ‧ Arjun Itagi)",
@@ -20843,42 +21403,42 @@
     "logo": "https://m.media-amazon.com/images/M/MV5BNDUyMzQxMDktNjM0Ni00ZWU3LWFmN2QtZTQ0YTBmZjc2ZjNkXkEyXkFqcGdeQXVyNDc4NDU5OTg@._V1_.jpg",
     "group": "VT 🎬| Tamil Movies",
     "link": "https://bq32.short.gy/665452dab96fd97485be22bc.mkv",
-    "status": "online"
+    "status": "offline"
   },
   {
     "name": "Therkathi Veeran (2022Action2h 29m Director Saarath| Writer Saarath| Stars Saarath ‧ Anagha Sajeev ‧ Ashok Kumar)",
     "logo": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/thumbnail/xxlarge/therkathi-veeran-et00345846-1669954448.jpg",
     "group": "VT 🎬| Tamil Movies",
     "link": "https://bq32.short.gy/665452dab96fd97485be22c0.mkv",
-    "status": "offline"
+    "status": "online"
   },
   {
     "name": "Local Sarakku (2024 ‧ Comedy ‧ 2h 13m Director S.P. Rajkumar| Writer S.P. Rajkumar| Stars Imman Annachi ‧ Yogi Babu ‧ Charms)",
     "logo": "https://pbs.twimg.com/media/GHBWd0QWwAEh6NI.jpg:large",
     "group": "VT 🎬| Tamil Movies",
     "link": "https://bq32.short.gy/665452dab96fd97485be22bf.mkv",
-    "status": "online"
+    "status": "offline"
   },
   {
     "name": "Aval Peyar Rajni (2023 ‧ Crime\\Thriller ‧ 2h 1m Director Vinil Scariah Varghese| Writers David K. Rajan ‧ Vincent Vadakkan ‧ Vinil Scariah Varghese| Stars Lakshmi Gopalaswamy ‧ Kalidas Jayaram ‧ Reba Monica John)",
     "logo": "https://m.media-amazon.com/images/M/MV5BMWNjZWQ2ZDEtNjkyMS00MzE2LWI0MmItZGMyMzFmZTMxZWY5XkEyXkFqcGdeQXVyMjkxNzQ1NDI@._V1_.jpg",
     "group": "VT 🎬| Tamil Movies",
     "link": "https://bq32.short.gy/665452dbb96fd97485be22c2.mkv",
-    "status": "offline"
+    "status": "online"
   },
   {
     "name": "Little Miss Rawther (2023 ‧ Comedy\\Drama\\Musical ‧ 2h 2m Director Vishnu Dev| Writers Vishnu Dev ‧ Shersha Sherief| Stars Gouri Kishan ‧ Shersha Sherief ‧ Jishnu Sreekumar)",
     "logo": "https://m.media-amazon.com/images/M/MV5BMTIyNGQ2YWMtYzBiZS00ZWM2LTk0YmItMjIwZDA3NmQwNGMwXkEyXkFqcGdeQXVyMTUzNTgzNzM0._V1_FMjpg_UX1000_.jpg",
     "group": "VT 🎬| Tamil Movies",
     "link": "https://bq32.short.gy/665452dab96fd97485be22bd.mkv",
-    "status": "online"
+    "status": "offline"
   },
   {
     "name": "Malaikottai Vaaliban (2024 ‧ Action\\Drama\\Fantasy ‧ 2h 36m Director Lijo Jose Pellissery| Writers P.S. Rafeeque ‧ Lijo Jose Pellissery| Stars Mohanlal ‧ Sonalee Kulkarni ‧ Hareesh Peradi)",
     "logo": "https://m.media-amazon.com/images/M/MV5BZjU1ODRhYmYtNzYzYi00Y2UyLWJhYWQtMzQ3ODlhMzUwMDljXkEyXkFqcGdeQXVyNTA2MzMwMjA@._V1_FMjpg_UX1000_.jpg",
     "group": "VT 🎬| Tamil Movies",
     "link": "https://bq32.short.gy/665452dab96fd97485be22bb.mkv",
-    "status": "offline"
+    "status": "online"
   },
   {
     "name": "Singapore Saloon (2024 ‧ Comedy\\Family ‧ 2h 17m Director Gokul| Writer Gokul| Stars Meenaakshi Chaudhary ‧ Lokesh Kanagaraj ‧ Lal)",
@@ -20892,14 +21452,14 @@
     "logo": "https://m.media-amazon.com/images/M/MV5BZDU0NDRkOWUtYmM3Ny00Y2FmLTgyZjAtNzEyZmU3OWUzN2QyXkEyXkFqcGdeQXVyMTY2ODM5NzIx._V1_.jpg",
     "group": "VT 🎬| Tamil Movies",
     "link": "https://bq32.short.gy/665452dab96fd97485be22c1.mkv",
-    "status": "online"
+    "status": "offline"
   },
   {
     "name": "Two Souls (2023 ‧ Fantasy\\Romance ‧ 2h 14m Director Shravan| Writer Shravan| Stars Trinadh Varma Kalidindi ‧ Bhavana Sagi ‧ Mounika Reddy)",
     "logo": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTSP0Ffn7QViwqPHcWEyQJpM4HeGGhJn0ZOgbSB9JbUFIn18MU5",
     "group": "VT 🎬| Tamil Movies",
     "link": "https://bq32.short.gy/665452dab96fd97485be22ba.mkv",
-    "status": "offline"
+    "status": "online"
   },
   {
     "name": "q_90",
@@ -20927,7 +21487,7 @@
     "logo": "https://m.media-amazon.com/images/M/MV5BYzMzYjZkY2EtZDgxZS00MDhiLWE2MDktNjUxZjAyNThmYmI1XkEyXkFqcGdeQXVyMjkxNzQ1NDI@._V1_FMjpg_UX1000_.jpg",
     "group": "VT 🎬| Tamil Movies",
     "link": "https://bq32.short.gy/665457dab96fd97485be22ef.mkv",
-    "status": "online"
+    "status": "offline"
   },
   {
     "name": "The Kerala Story (2023 ‧ Drama ‧ 2h 18m Directors Sudipto Sen ‧ Vipul Amrutlal Shah| Writers Suryapal Singh ‧ Sudipto Sen ‧ Vipul Amrutlal Shah| Stars Adah Sharma ‧ Yogita Bihani ‧ Sonia Balani)",
@@ -20941,7 +21501,7 @@
     "logo": "https://m.media-amazon.com/images/M/MV5BZjVhMjVjZDctYTk2Yy00MDUyLTg2OGUtNWExMGE4MmYyNjRlXkEyXkFqcGdeQXVyODE5NzE3OTE@._V1_QL75_UY1080_CR18,0,720,1080_.jpg",
     "group": "VT 🎬| Tamil Movies",
     "link": "https://bq32.short.gy/665457dab96fd97485be22f5.mkv",
-    "status": "offline"
+    "status": "online"
   },
   {
     "name": "Irumban (2023 ‧ Drama ‧ 2h 12m Director Keera| Writer Keera| Stars Junior MGR ‧ Aishwarya Dutta ‧ Yogi Babu)",
@@ -20955,7 +21515,7 @@
     "logo": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/thumbnail/xxlarge/aayiram-porkaasukal-et00380496-1703079788.jpg",
     "group": "VT 🎬| Tamil Movies",
     "link": "https://bq32.short.gy/665457dab96fd97485be22f6.mkv",
-    "status": "online"
+    "status": "offline"
   },
   {
     "name": "Queen Elizabeth (2023 ‧ Comedy\\Drama\\Family ‧ 1h 59m Director M. Padmakumar| Writer Arjun T. Sathyan| Stars Shweta Menon ‧ V.K. Prakash ‧ Jude Anthany Joseph)",
@@ -20969,7 +21529,7 @@
     "logo": "https://m.media-amazon.com/images/M/MV5BZmFkNDRlNTEtNzU3Yy00OGE4LTk3OGQtZTkxMTAwNDExZjM5XkEyXkFqcGdeQXVyNjkwOTg4MTA@._V1_.jpg",
     "group": "VT 🎬| Tamil Movies",
     "link": "https://bq32.short.gy/665457d9b96fd97485be22ee.mkv",
-    "status": "online"
+    "status": "offline"
   },
   {
     "name": "Atharva (2023 ‧ Crime\\Drama\\Thriller ‧ 1h 56m Director Mahesh Reddy| Writer Mahesh Reddy| Stars Karthik Raju ‧ Simran Choudhary ‧ Arvind Krishna)",
@@ -20983,7 +21543,7 @@
     "logo": "https://m.media-amazon.com/images/M/MV5BNzdiNjE4ZjAtMGVmNi00OTQ4LWIyMjktOGUwY2QwOWJmODI4XkEyXkFqcGdeQXVyMTUzNTgzNzM0._V1_FMjpg_UX1000_.jpg",
     "group": "VT 🎬| Tamil Movies",
     "link": "https://bq32.short.gy/66545d6ab96fd97485be2325.mkv",
-    "status": "online"
+    "status": "offline"
   },
   {
     "name": "Guntur Kaaram (2024 ‧ Action\\Drama\\Family ‧ 2h 39m Director Trivikram Srinivas| Writer Trivikram Srinivas| Stars Mahesh Babu ‧ Sreeleela ‧ Meenaakshi Chaudhary)",
@@ -20997,7 +21557,7 @@
     "logo": "https://pbs.twimg.com/media/GCvYopGXUAAttXU?format=jpg&name=large",
     "group": "VT 🎬| Tamil Movies",
     "link": "https://bq32.short.gy/66545d6ab96fd97485be2327.mkv",
-    "status": "online"
+    "status": "offline"
   },
   {
     "name": "Saba Nayagan (2023 ‧ Comedy\\Romance ‧ 2h 35m Director C.S. Karthikeyan| Writer C.S. Karthikeyan| Stars Ashok Selvan ‧ Karthika Muraleedharan ‧ Megha Akash)",
@@ -21018,7 +21578,7 @@
     "logo": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/thumbnail/xxlarge/ulagammai-et00370196-1695289293.jpg",
     "group": "VT 🎬| Tamil Movies",
     "link": "https://bq32.short.gy/66545d6ab96fd97485be231e.mkv",
-    "status": "offline"
+    "status": "online"
   },
   {
     "name": "Ayalaan (2024 ‧ Action\\Adventure\\Sci-Fi ‧ 2h 35m Director R. Ravikumar| Writer R. Ravikumar| Stars Sivakarthikeyan ‧ Rakul Preet Singh ‧ Karunakaran)",
@@ -21039,7 +21599,7 @@
     "logo": "https://img1.hotstarext.com/image/upload/f_auto,q_90,w_1080/sources/r1/cms/prod/4325/1654325-v-461b24d8b21e",
     "group": "VT 🎬| Tamil Movies",
     "link": "https://bq32.short.gy/66546221b96fd97485be2341.mkv",
-    "status": "offline"
+    "status": "online"
   },
   {
     "name": "Animal (2023 ‧ Action\\Drama\\Crime ‧ 3h 24m Director Sandeep Reddy Vanga| Writers Suresh Bandaru ‧ Saurabh Gupta ‧ Pranay Reddy Vanga| Stars Ranbir Kapoor ‧ Anil Kapoor ‧ Bobby Deol)",
@@ -21067,7 +21627,7 @@
     "logo": "https://m.media-amazon.com/images/M/MV5BNmZiZjBmN2ItZWE5My00OWYxLWIyNzYtZTZlNzI4NjIxODVlXkEyXkFqcGdeQXVyMTUzNTgzNzM0._V1_.jpg",
     "group": "VT 🎬| Tamil Movies",
     "link": "https://bq32.short.gy/66546221b96fd97485be233c.mkv",
-    "status": "online"
+    "status": "offline"
   },
   {
     "name": "Odavum Mudiyadhu Oliyavum Mudiyadhu (2023 ‧ Comedy\\Horror ‧ 2h 00m Director Ramesh Venkat| Writers Kishore k Kumar ‧ Ramesh Venkat| Stars Yaashika Aanand ‧ Charukesh ‧ Senathipathi Dharma)",
@@ -21081,7 +21641,7 @@
     "logo": "https://images.moviebuff.com/e9964a95-e3e2-48f4-ad31-d75ecdaaf8af?w=1000",
     "group": "VT 🎬| Tamil Movies",
     "link": "https://bq32.short.gy/66546220b96fd97485be233a.mkv",
-    "status": "offline"
+    "status": "online"
   },
   {
     "name": "Joe (2023 ‧ Drama\\Action ‧ 2h 27m Director Hariharan Ram| Writer Hariharan Ram| Stars Malavika Manoj ‧ Praveena ‧ Bhavya Trikha)",
@@ -21109,7 +21669,7 @@
     "logo": "https://static.moviecrow.com/gallery/20240101/223789-Conjuring20Kannappan20Sathish20OTT20Netflix.jpg",
     "group": "VT 🎬| Tamil Movies",
     "link": "https://bq32.short.gy/665471feb96fd97485be2367.mkv",
-    "status": "offline"
+    "status": "online"
   },
   {
     "name": "Kaathal - The Core (2023 ‧ Crime\\Drama ‧ 1h 54m Director Jeo Baby| Writers Paulson Skaria ‧ Adarsh Sukumaran| Stars Mammootty ‧ Jyotika ‧ Anagha Akku)",
@@ -21123,42 +21683,42 @@
     "logo": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/35/74/ea/3574ea74-aa23-5e51-8c35-83bffa775a8e/8903431963260_cover.jpg/900x900bf-60.jpg",
     "group": "VT 🎬| Tamil Movies",
     "link": "https://bq32.short.gy/665471feb96fd97485be2364.mkv",
-    "status": "online"
+    "status": "offline"
   },
   {
     "name": "Parking (2023 ‧ Drama|Thriller ‧ 2h 7m Director Ramkumar Balakrishnan| Writer Ramkumar Balakrishnan| Stars Harish Kalyan ‧ M.S. Bhaskar ‧ Indhuja Ravichandran)",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Parking_2023_film_theatrical_release_poster.jpg",
     "group": "VT 🎬| Tamil Movies",
     "link": "https://bq32.short.gy/665471feb96fd97485be235e.mkv",
-    "status": "offline"
+    "status": "online"
   },
   {
     "name": "Annapoorani: The Goddess of Food (2023 ‧ Drama|Thriller ‧ 2h 26m Director Nilesh Krishnaa| Writer Nilesh Krishnaa| Stars Nayanthara ‧ Sathyara ‧ jK.S. Ravikumar)",
     "logo": "https://static.moviecrow.com/gallery/20231225/223621-Annapoorani20Nayanthara20Jai20Sathyaraj20OTT20Netflix.jpg",
     "group": "VT 🎬| Tamil Movies",
     "link": "https://bq32.short.gy/665471feb96fd97485be2365.mkv",
-    "status": "online"
+    "status": "offline"
   },
   {
     "name": "Mangalavaaram (2023 ‧ Thriller|Mystery ‧ 2h 25m Director Ajay Bhupathi| Writers Ajay Bhupathi ‧ Kalyan Raghav Pasapula ‧ Tajuddin Syed| Stars Payal Rajput ‧ Nandita Shwetha ‧ Divya Pillai)",
     "logo": "https://assets.voxcinemas.com/posters/P_HO00010688.jpg",
     "group": "VT 🎬| Tamil Movies",
     "link": "https://bq32.short.gy/665471feb96fd97485be235f.mkv",
-    "status": "offline"
+    "status": "online"
   },
   {
     "name": "Kuiko (2023 ‧ 1h 54m Director T.Arulchezhian| Writer T.Arulchezhian| Stars Yogi Babu ‧ Ilavarasu ‧ Vinodhini Vaidynathan)",
     "logo": "https://thirdeyecinemas.com/wp-content/uploads/2023/11/Kuiko.jpg",
     "group": "VT 🎬| Tamil Movies",
     "link": "https://bq32.short.gy/665471feb96fd97485be2360.mkv",
-    "status": "online"
+    "status": "offline"
   },
   {
     "name": "Aadikeshava (Action | Drame 2023 ‧ 2h 5m Director Srikanth N Reddy| Writer Srikanth N Reddy| Stars Panja Vaisshnav Tej ‧ Joju George ‧ Sreeleela)",
     "logo": "https://indiaglitz-media.s3.amazonaws.com/telugu/home/aadikesava-review-2.jpg",
     "group": "VT 🎬| Tamil Movies",
     "link": "https://bq32.short.gy/665471feb96fd97485be2366.mkv",
-    "status": "offline"
+    "status": "online"
   },
   {
     "name": "80s Buildup (Comedy 2023 ‧ 2h 2m Director Kalyaan| Writer Kalyaan| Stars Anandraj ‧ Arjai ‧ Arunachalam)",
@@ -21172,14 +21732,14 @@
     "logo": "https://m.media-amazon.com/images/M/MV5BNTlmYTU1YjktN2Y3MS00OGU2LWE2NzUtNWE4MzdmNWI3OGFhXkEyXkFqcGdeQXVyMTU1MjYxNTc4._V1_.jpg",
     "group": "VT 🎬| Tamil Movies",
     "link": "https://bq32.short.gy/665471feb96fd97485be2363.mkv",
-    "status": "online"
+    "status": "offline"
   },
   {
     "name": "q_100",
     "logo": "https://img10.hotstar.com/image/upload/f_auto,q_100,w_1080/sources/r1/cms/prod/7739/1637739-v-10ce41cd129e",
     "group": "VT 🎬| Tamil Movies",
     "link": "https://bq32.short.gy/66547f49b96fd97485be2383.mkv",
-    "status": "offline"
+    "status": "online"
   },
   {
     "name": "Sesham  Mikeil Fathima (Comedy | 2023 ‧ 2h 16m Director Manu C. Kumar| Writers Suhail Koya ‧ Manu C. Kumar| Stars Kalyani Priyadarshan ‧ Femina George ‧ Maala Parvathi)",
@@ -21207,7 +21767,7 @@
     "logo": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/thumbnail/xxlarge/jigarthanda-double-x-et00359702-1699446701.jpg",
     "group": "VT 🎬| Tamil Movies",
     "link": "https://bq32.short.gy/66547f49b96fd97485be238d.mkv",
-    "status": "online"
+    "status": "offline"
   },
   {
     "name": "Japan (Drama| Thriller | Action| 2023 ‧ 2h 36m Director Raju Murugan| Writers C. Murugesh Babu ‧ Raju Murugan| Stars Karthi ‧ Sunil ‧ K.S. Ravikumar)",
@@ -21221,7 +21781,7 @@
     "logo": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/thumbnail/xxlarge/noodles-et00368967-1693982041.jpg?ssl=1",
     "group": "VT 🎬| Tamil Movies",
     "link": "https://bq32.short.gy/66547f4ab96fd97485be239d.mkv",
-    "status": "offline"
+    "status": "online"
   },
   {
     "name": "h-1080/et00000834-jmbhrphyvh-portrait.jpg\"",
@@ -21263,7 +21823,7 @@
     "logo": "https://images.slivcdn.com/videoasset_images/sathiya_sothanai_set2_tamil_21nov_new_movie_portrait_thumb.jpg?w=3840&q=high&fr=webp",
     "group": "VT 🎬| Tamil Movies",
     "link": "https://bq32.short.gy/66547f49b96fd97485be238a.mkv",
-    "status": "online"
+    "status": "offline"
   },
   {
     "name": "Chaaver (2023 ‧ 2h 8m Director Tinu Pappachan| Writer Joy Mathew| Stars Sangeetha ‧ Antony Varghese ‧ Kunchacko Boban)",
@@ -21277,7 +21837,7 @@
     "logo": "https://assets.gadgets360cdn.com/pricee/assets/product/202210/Love-Today_1667220306.jpg?ssl=1",
     "group": "VT 🎬| Tamil Movies",
     "link": "https://bq32.short.gy/66547f4ab96fd97485be23a1.mkv",
-    "status": "online"
+    "status": "offline"
   },
   {
     "name": "Vikram (2022 ‧ 2h 55m Director Lokesh Kanagaraj| Writers Lokesh KanagarajRathna Kumar| Stars Kamal Haasan ‧ Vijay Sethupathi ‧ Fahadh Faasil)",
@@ -21291,14 +21851,14 @@
     "logo": "https://pbs.twimg.com/media/F9rl9E2asAA0jZ3.jpg:large",
     "group": "VT 🎬| Tamil Movies",
     "link": "https://bq32.short.gy/66547f49b96fd97485be238b.mkv",
-    "status": "online"
+    "status": "offline"
   },
   {
     "name": "Samara (2023 ‧ 1h 58m Director Charles Joseph| Writer Charles Joseph| Stars Rahman ‧ Bharath Srinivasan ‧ Binoj Villya)",
     "logo": "https://m.media-amazon.com/images/M/MV5BZTgzNTFjMjYtNmI2NC00Y2IyLWI2ODAtM2UzZGRhMDE3MDk2XkEyXkFqcGdeQXVyMTUzNTgzNzM0._V1_FMjpg_UX1000_.jpg?ssl=1",
     "group": "VT 🎬| Tamil Movies",
     "link": "https://bq32.short.gy/66547f4ab96fd97485be239f.mkv",
-    "status": "offline"
+    "status": "online"
   },
   {
     "name": "Kannur Squad  (2023 ‧ 2h 41m Director Roby Varghese Raj| Writers Rony David ‧ Muhammed Shafi| Stars Mammootty ‧ Kishore Kumar G. ‧ Vijayaraghavan)",
@@ -21312,14 +21872,14 @@
     "logo": "https://i0.wp.com/moviegalleri.net/wp-content/uploads/2023/05/Ravi-Teja-Tiger-Nageswara-Rao-Movie-First-Look-Poster-HD.jpg?ssl=1",
     "group": "VT 🎬| Tamil Movies",
     "link": "https://bq32.short.gy/66547f49b96fd97485be2381.mkv",
-    "status": "online"
+    "status": "offline"
   },
   {
     "name": "Naan Kadavul Illai (2023 ‧ 2h 18m Director S.A. Chandrashekhar| Writer S.A. Chandrashekhar| Stars Sakshi Agarwal ‧ Imman Annachi ‧ Iniya)",
     "logo": "https://media.spicyonion.com/images/profile/title/naan-kadavul-illai/naan-kadavul-illai-1.jpg",
     "group": "VT 🎬| Tamil Movies",
     "link": "https://bq32.short.gy/66547f4ab96fd97485be23a3.mkv",
-    "status": "offline"
+    "status": "online"
   },
   {
     "name": "Makal (2023 ‧ 2h 22m Director Sathyan Anthikad| Writer Iqbal Kuttippuram| Stars Jayaram ‧ Meera Jasmine ‧ Devika Sanjay)",
@@ -21340,28 +21900,28 @@
     "logo": "https://picsxtra.com/images/2023/09/22/MV5BYjU0ZmIwMTEtZmU1NS00ZDk0LWIyNTUtOTYwYjM4NDcwNzlkXkEyXkFqcGdeQXVyNjgxNzE1MDk._V1_.md.jpg",
     "group": "VT 🎬| Tamil Movies",
     "link": "https://bq32.short.gy/66547f49b96fd97485be2393.mkv",
-    "status": "offline"
+    "status": "online"
   },
   {
     "name": "The Road  (2023 ‧ 2h 23m DirectorArun Vaseegaran| Writer Arun Vaseegaran| Stars Trisha Krishnan ‧ Shabeer Kallarakkal ‧ Miya George)",
     "logo": "https://m.media-amazon.com/images/M/MV5BYzQwOWQ4MmYtNTIxZS00ZTlkLWE1NTUtYTk2Yzk5MGRmZWE2XkEyXkFqcGdeQXVyMTY0MDk0NjE3._V1_.jpg",
     "group": "VT 🎬| Tamil Movies",
     "link": "https://bq32.short.gy/66547f49b96fd97485be2388.mkv",
-    "status": "online"
+    "status": "offline"
   },
   {
     "name": "Irugapatru (2023 ‧ Drama\\Comedy ‧ 2h 33m Director Yuvaraj Dhayalan| Writer Yuvaraj Dhayalan| StarsShraddha Srinath ‧ Saniya Iyappan ‧ Vikram Prabhu)",
     "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT7uDJMv6n-7fPMNmBeOpDQ45fBqUnVR7-_7V8KEmmA103FXXFT",
     "group": "VT 🎬| Tamil Movies",
     "link": "https://bq32.short.gy/66547f49b96fd97485be2386.mkv",
-    "status": "offline"
+    "status": "online"
   },
   {
     "name": "Mr. Pregnant (2023 ‧ Action\\Comedy\\Drama ‧ 2h 15m Director Srinivas Vinjanampati| Writers Chalamaji ‧ Srinivas Vinjanampati| Stars Aadish ‧ Ali ‧ Mohammad Ali)",
     "logo": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTmbBOnpU5l1y1yVy3iZBtxWyRYsXPYNTMML7MpCQU_WzZ_yQBZ",
     "group": "VT 🎬| Tamil Movies",
     "link": "https://bq32.short.gy/66547f49b96fd97485be2394.mkv",
-    "status": "offline"
+    "status": "online"
   },
   {
     "name": "Jawan (2023 ‧ Action\\Thriller ‧ 2h 49m Director Atlee| Writers Sumit Arora ‧ Atlee ‧ Ramanagirivasan| Stars Shah Rukh Khan ‧ Nayanthara ‧ Vijay Sethupathi)",
@@ -21403,14 +21963,14 @@
     "logo": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSx6Uw7zzleGAtK-heQSKs4oAX-4iPYAkdtSrEMecRFpjeIOcry",
     "group": "VT 🎬| Tamil Movies",
     "link": "https://bq32.short.gy/66547f4ab96fd97485be239c.mkv",
-    "status": "online"
+    "status": "offline"
   },
   {
     "name": "Are You Ok Baby? (2023 ‧ Crime\\Drama\\Family ‧ 1h 53m Director Lakshmy Ramakrishnan| Writer Lakshmy Ramakrishnan| Stars Samuthirakani ‧ Abhirami ‧ Mullai Arasi)",
     "logo": "https://static.toiimg.com/photo/103833065.cms",
     "group": "VT 🎬| Tamil Movies",
     "link": "https://bq32.short.gy/66547f4ab96fd97485be23a5.mkv",
-    "status": "offline"
+    "status": "online"
   },
   {
     "name": "Chandramukhi 2 (2023 ‧ Comedy\\Drama\\Horror ‧ 2h 52m Directors P. Vasu ‧ Mahendran| Writer P. Vasu| Stars Raghava Lawrence ‧ Kangana Ranaut ‧ Aathmika)",
@@ -21431,14 +21991,14 @@
     "logo": "https://d1vzdswwroofzl.cloudfront.net/wp-content/uploads/2023/08/King-Of-Kotha-Telugu-Movie-Review-and-Rating.jpg",
     "group": "VT 🎬| Tamil Movies",
     "link": "https://bq32.short.gy/66547f4ab96fd97485be23a7.mkv",
-    "status": "online"
+    "status": "offline"
   },
   {
     "name": "Lucky Man (2023 ‧ Drama\\Comedy ‧ 2h 14m Director Balaji| Writers Balaji ‧ Madhan Karky| Stars Yogi Babu ‧ Veera Bahu ‧ Amit Bhargav)",
     "logo": "https://m.media-amazon.com/images/M/MV5BOGFiNDVkODEtNjBhMi00YTY0LThiZWItZTNkNGI4M2RlMTllXkEyXkFqcGdeQXVyMTUyNjIwMDEw._V1_FMjpg_UX1000_.jpg",
     "group": "VT 🎬| Tamil Movies",
     "link": "https://bq32.short.gy/66547f4ab96fd97485be239b.mkv",
-    "status": "offline"
+    "status": "online"
   },
   {
     "name": "Ezhu Kadal Thaandi - Side A (Drama| Romance 2023 ‧ 2h 28m Director Hemanth M. Rao| Writers Hemanth M. Rao ‧ Gundu Shetty| StarsRakshit Shetty ‧ Rukmini Vasanth ‧ Chaithra J. Achar)",
@@ -21459,7 +22019,7 @@
     "logo": "https://m.media-amazon.com/images/M/MV5BNzE3NThhNDEtMzllNi00MjIxLWFiYzAtMzYzZjYzNWFiZmZjXkEyXkFqcGdeQXVyMTY3ODkyNDkz._V1_.jpg",
     "group": "VT 🎬| Tamil Movies",
     "link": "https://bq32.short.gy/66547f4ab96fd97485be23ad.mkv",
-    "status": "offline"
+    "status": "online"
   },
   {
     "name": "LGM: Let's Get Married (2023 ‧ Comedy\\Family\\Romance ‧ 2h 32m Director Ramesh Tamilmani| Writers Sakshi Dhoni ‧ Ramesh Tamilmani| Stars Harish Kalyan ‧ Ivana ‧ Yogi Babu)",
@@ -21480,7 +22040,7 @@
     "logo": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRlokbABPaVFEDm_2mDx3nbODx0ilHsLtpomtiDQrQw5OOKLPPu",
     "group": "VT 🎬| Tamil Movies",
     "link": "https://bq32.short.gy/66547f49b96fd97485be2398.mkv",
-    "status": "offline"
+    "status": "online"
   },
   {
     "name": "Por Thozhil (2023 ‧ Action\\Crime\\Thriller ‧ 2h 27m Directors Vignesh Raja ‧ T. Senthil Paramasivam| Writers Alfred Prakash ‧ Vignesh Raja| Stars R. Sarathkumar ‧ Ashok Selvan ‧ Nikhila Vimal)",
@@ -21648,7 +22208,7 @@
     "logo": "https://m.media-amazon.com/images/M/MV5BYTQ1NDRlOTgtZTFlMS00YWQyLWJiOTYtNzE4ZmVkYTU5OWJkXkEyXkFqcGc@._V1_.jpg",
     "group": "Web series 🍿 | Kerala Crime Files",
     "link": "https://bq32.short.gy/685955be9dd0ec70f10b232c.mkv",
-    "status": "offline"
+    "status": "online"
   },
   {
     "name": "S02 EP04 • Kerala Crime Files (𝗜𝗠𝗗𝗯 7.2  2025 ‧ Drama\\Thriller\\Crime ‧ Stars Rooth P John ‧ Devaki Rajendran ‧ Sreejith Mahadevan)",
@@ -21662,7 +22222,7 @@
     "logo": "https://m.media-amazon.com/images/M/MV5BYTQ1NDRlOTgtZTFlMS00YWQyLWJiOTYtNzE4ZmVkYTU5OWJkXkEyXkFqcGc@._V1_.jpg",
     "group": "Web series 🍿 | Kerala Crime Files",
     "link": "https://bq32.short.gy/685955be9dd0ec70f10b2327.mkv",
-    "status": "offline"
+    "status": "online"
   },
   {
     "name": "S02 EP06 • Kerala Crime Files (𝗜𝗠𝗗𝗯 7.2  2025 ‧ Drama\\Thriller\\Crime ‧ Stars Rooth P John ‧ Devaki Rajendran ‧ Sreejith Mahadevan)",
@@ -21690,7 +22250,7 @@
     "logo": "https://m.media-amazon.com/images/M/MV5BOGRjMmQzMjQtMzViYi00YjIxLTkwYWMtOTJjNDFhMzA3NzNmXkEyXkFqcGc@._V1_.jpg",
     "group": "Web series 🍿 | Rana Naidu",
     "link": "https://bq32.short.gy/series/68517cd8da68b73b2dc43e87.mkv",
-    "status": "offline"
+    "status": "online"
   },
   {
     "name": "S02 EP04 • Rana Naidu (𝗜𝗠𝗗𝗯 7.0  2025 ‧ Drama\\Action\\Crime ‧ Creator Karan Anshuman| Stars Venkatesh Daggubati ‧ Rana Daggubati ‧ Surveen Chawla)",
@@ -21823,7 +22383,7 @@
     "logo": "https://m.media-amazon.com/images/M/MV5BYzJlN2JkZjktOWE2OS00Mjk3LWE4MTAtMTcyMjMxNTdmMWFiXkEyXkFqcGc@._V1_.jpg",
     "group": "Web series 🍿 | Suzhal - The Vortex2",
     "link": "https://bq32.short.gy/series/67d563bbfa61d8d3f72ccb17.mkv",
-    "status": "online"
+    "status": "offline"
   },
   {
     "name": "Suzhal - The Vortex2 • EP04",
@@ -21942,7 +22502,7 @@
     "logo": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS6vfENujWCBa6DfcmOXJ8dTt5nVOWHoK-rM4IoUc-S3EUyOe0z",
     "group": "Web series 🍿 | Poacher",
     "link": "https://bq32.short.gy/series/665534382f2da74d33c934f1.mkv",
-    "status": "offline"
+    "status": "online"
   },
   {
     "name": "Indian Police Force • S01 EP1-7 (2024 ‧ Action\\Crime ‧ 4h 30m Creator Rohit Shetty| Stars Sidharth Malhotra ‧ Vivek Oberoi ‧ Shilpa Shetty Kundra)",
@@ -21963,14 +22523,14 @@
     "logo": "https://img10.hotstar.com/image/upload/f_auto,q_90,w_1080/sources/r1/cms/prod/5407/1645407-v-7b84525a75fa",
     "group": "Web series 🍿 | Perilloor Premier League",
     "link": "https://bq32.short.gy/series/665534382f2da74d33c934f2.mkv",
-    "status": "online"
+    "status": "offline"
   },
   {
     "name": "Koose Munisamy Veerappan • S01 EP1-6 (Documentary |Crime | Biography | Thriller| EP01-06 ‧ 2023 ‧ 4h 24m)",
     "logo": "https://picsxtra.com/images/2023/12/14/1920x770a605f1d9fd53484dab233243849b246f059b1a6d4dd3467281f8f5ea96a142fb.md.jpg",
     "group": "Web series 🍿 | Koose Munisamy Veerappan",
     "link": "https://bq32.short.gy/series/665534382f2da74d33c934f3.mkv",
-    "status": "offline"
+    "status": "online"
   },
   {
     "name": "q_100",
@@ -21984,7 +22544,7 @@
     "logo": "https://m.media-amazon.com/images/M/MV5BM2Y2ZGRlYjgtMWEzNS00YzhhLWJiY2ItMTAxY2VjYTQzYmMzXkEyXkFqcGdeQXVyMTQ3Mzk2MDg4._V1_FMjpg_UX1000_.jpg?ssl=1",
     "group": "Web series 🍿 | Dhootha",
     "link": "https://bq32.short.gy/series/665534382f2da74d33c934f5.mkv",
-    "status": "offline"
+    "status": "online"
   },
   {
     "name": "The Railway Men • S01 EP 01-04 (2023 ‧ Drama\\History\\Thriller ‧ 3h 58m Creator Shiv Rawail| Stars Madhavan ‧ Kay Kay Menon ‧ Divyendu Sharma)",
@@ -21998,7 +22558,7 @@
     "logo": "https://m.media-amazon.com/images/M/MV5BZjMwNGQ0MDctZDBmZi00ODQzLWJmODMtZjU4ODM5NTQ4MTM1XkEyXkFqcGdeQXVyMTUyNjIwMDEw._V1_.jpg?ssl=1",
     "group": "Web series 🍿 | The Village",
     "link": "https://bq32.short.gy/series/665534382f2da74d33c934f0.mkv",
-    "status": "offline"
+    "status": "online"
   },
   {
     "name": "Brinda • S01 EP8 (𝗜𝗠𝗗𝗯 7.6  2024 ‧ Drama\\Crime ‧ 2h 5m Stars Trisha Krishnan ‧ Ravindra Vijay ‧ Indrajith Sukumaran)",
@@ -22012,14 +22572,14 @@
     "logo": "https://m.media-amazon.com/images/M/MV5BZWM3MTZiZTAtYjhjYy00MWQxLTk1NjItMGQ3YzIzMjZlOTdiXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
     "group": "Web series 🍿 | Brinda",
     "link": "https://bq32.short.gy/series/66ace51406927e46c4216704.mkv",
-    "status": "online"
+    "status": "offline"
   },
   {
     "name": "Brinda • S01 EP6 (𝗜𝗠𝗗𝗯 7.6  2024 ‧ Drama\\Crime ‧ 2h 5m Stars Trisha Krishnan ‧ Ravindra Vijay ‧ Indrajith Sukumaran)",
     "logo": "https://m.media-amazon.com/images/M/MV5BZWM3MTZiZTAtYjhjYy00MWQxLTk1NjItMGQ3YzIzMjZlOTdiXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
     "group": "Web series 🍿 | Brinda",
     "link": "https://bq32.short.gy/series/66ace51606927e46c4216706.mkv",
-    "status": "offline"
+    "status": "online"
   },
   {
     "name": "Brinda • S01 EP5 (𝗜𝗠𝗗𝗯 7.6  2024 ‧ Drama\\Crime ‧ 2h 5m Stars Trisha Krishnan ‧ Ravindra Vijay ‧ Indrajith Sukumaran)",
@@ -22061,35 +22621,35 @@
     "logo": "https://m.media-amazon.com/images/M/MV5BNzRjMjJhYmYtZjI2Yi00NTNjLWE5ZDgtN2M2ODgzMWY4MTA5XkEyXkFqcGdeQXVyMTAyMTE1MDA1._V1_FMjpg_UX1000_.jpg",
     "group": "Web series 🍿 | Scam 2003",
     "link": "https://bq32.short.gy/series/665abcd28c755ad0d55669aa.mkv",
-    "status": "offline"
+    "status": "online"
   },
   {
     "name": "Scam 2003 - The Telgi Story • S01 EP6-10 (2024 ‧ Drama\\Crime\\biography ‧ 1h 37m Stars Gagandev Riar ‧ Kiran Karmarkar ‧ Iravati Harshe)",
     "logo": "https://m.media-amazon.com/images/M/MV5BNzRjMjJhYmYtZjI2Yi00NTNjLWE5ZDgtN2M2ODgzMWY4MTA5XkEyXkFqcGdeQXVyMTAyMTE1MDA1._V1_FMjpg_UX1000_.jpg",
     "group": "Web series 🍿 | Scam 2003",
     "link": "https://bq32.short.gy/series/6649d8729add476d85ff4909.mkv",
-    "status": "offline"
+    "status": "online"
   },
   {
     "name": "Scam 1992: The Harshad Mehta Story • S01 EP1-5 (2024 ‧ Drama\\Crime\\biography ‧ 4h 18m Stars Pratik Gandhi ‧ Shreya Dhanwanthary ‧ Hemant Kher)",
     "logo": "https://m.media-amazon.com/images/M/MV5BNjgxZTMxNmQtZGFkZS00NDUyLTllMzYtOTE0ZjdlMjM1ZWU0XkEyXkFqcGdeQXVyMTAyMTE1MDA1._V1_.jpg",
     "group": "Web series 🍿 | Scam 1992: The Harshad Mehta Story",
     "link": "https://bq32.short.gy/series/665ac0368c755ad0d55669b6.mkv",
-    "status": "online"
+    "status": "offline"
   },
   {
     "name": "Scam 1992: The Harshad Mehta Story • S01 EP6-10 (2024 ‧ Drama\\Crime\\biography ‧ 4h 27m Stars Pratik Gandhi ‧ Shreya Dhanwanthary ‧ Hemant Kher)",
     "logo": "https://m.media-amazon.com/images/M/MV5BNjgxZTMxNmQtZGFkZS00NDUyLTllMzYtOTE0ZjdlMjM1ZWU0XkEyXkFqcGdeQXVyMTAyMTE1MDA1._V1_.jpg",
     "group": "Web series 🍿 | Scam 1992: The Harshad Mehta Story",
     "link": "https://bq32.short.gy/series/665abff58c755ad0d55669b5.mkv",
-    "status": "offline"
+    "status": "online"
   },
   {
     "name": "Thalaimai Seyalagam • S01 EP1-8 (2024 ‧ Thriller| Stars  Kavitha Bharathi ‧ Santhana Bharathi ‧ Kishore Kumar G.)",
     "logo": "https://m.media-amazon.com/images/M/MV5BZmVhYTI4NWYtYTAyNy00MjZlLWJhMzgtY2NmMmMwMWM2ZjUzXkEyXkFqcGdeQXVyMTUzNTgzNzM0._V1_FMjpg_UX1000_.jpg",
     "group": "Web series 🍿 | Thalaimai Seyalagam",
     "link": "https://bq32.short.gy/series/66592cbcf00d50d228a2b65c.mkv",
-    "status": "online"
+    "status": "offline"
   },
   {
     "name": "Inspector Rishi • S01 EP 1to10 (2024 ‧ Horror\\Mystery ‧ 7h 33m  Stars Nveen Chandra ‧ Srikrishna Dayal ‧ Kanna Ravi)",
@@ -22103,7 +22663,7 @@
     "logo": "https://m.media-amazon.com/images/M/MV5BMmE1N2RiZWItOWZjNC00YWFmLTg2NDEtMDljNmE2NjZjZDM0XkEyXkFqcGdeQXVyMTY1MzAyNjU4._V1_.jpg?ssl=1",
     "group": "Web series 🍿 | Label",
     "link": "https://bq32.short.gy/series/665534382f2da74d33c934f7.mkv",
-    "status": "online"
+    "status": "offline"
   },
   {
     "name": "(EP9)Mathagam 2023",
@@ -24896,7 +25456,7 @@
     "logo": "",
     "group": "ᯤ 𝖨𝖯𝖳𝖵 𝖲𝖬𝖠𝖱𝖳 |KIDS",
     "link": "https://proxy.lrl45.workers.dev/?url=https%3A%2F%2Fvt-ip.vodep39240327.workers.dev%2F1611.m3u8",
-    "status": "offline"
+    "status": "online"
   },
   {
     "name": "NURSERY RHYMES 4K",
@@ -24994,7 +25554,7 @@
     "logo": "",
     "group": "ᯤ 𝖨𝖯𝖳𝖵 𝖲𝖬𝖠𝖱𝖳 |KIDS",
     "link": "https://proxy.lrl45.workers.dev/?url=https%3A%2F%2Fvt-ip.vodep39240327.workers.dev%2F226.m3u8",
-    "status": "offline"
+    "status": "online"
   },
   {
     "name": "NICK JR UK 4K",
@@ -25078,7 +25638,7 @@
     "logo": "",
     "group": "ᯤ 𝖨𝖯𝖳𝖵 𝖲𝖬𝖠𝖱𝖳 |KIDS",
     "link": "https://proxy.lrl45.workers.dev/?url=https%3A%2F%2Fvt-ip.vodep39240327.workers.dev%2F238.m3u8",
-    "status": "offline"
+    "status": "online"
   },
   {
     "name": "NICKELODEON UK",
@@ -25239,7 +25799,7 @@
     "logo": "",
     "group": "ᯤ 𝖨𝖯𝖳𝖵 𝖲𝖬𝖠𝖱𝖳 |SPORTS",
     "link": "https://proxy.lrl45.workers.dev/?url=https%3A%2F%2Fvt-ip.vodep39240327.workers.dev%2F257.m3u8",
-    "status": "online"
+    "status": "offline"
   },
   {
     "name": "ESPNU 4K",
@@ -25302,7 +25862,7 @@
     "logo": "",
     "group": "ᯤ 𝖨𝖯𝖳𝖵 𝖲𝖬𝖠𝖱𝖳 |SPORTS",
     "link": "https://proxy.lrl45.workers.dev/?url=https%3A%2F%2Fvt-ip.vodep39240327.workers.dev%2F265.m3u8",
-    "status": "offline"
+    "status": "online"
   },
   {
     "name": "SN 360 4K",
@@ -25386,7 +25946,7 @@
     "logo": "",
     "group": "ᯤ 𝖨𝖯𝖳𝖵 𝖲𝖬𝖠𝖱𝖳 |SPORTS",
     "link": "https://proxy.lrl45.workers.dev/?url=https%3A%2F%2Fvt-ip.vodep39240327.workers.dev%2F276.m3u8",
-    "status": "offline"
+    "status": "online"
   },
   {
     "name": "TENNIS CHANNEL 4K",
@@ -25400,7 +25960,7 @@
     "logo": "",
     "group": "ᯤ 𝖨𝖯𝖳𝖵 𝖲𝖬𝖠𝖱𝖳 |SPORTS",
     "link": "https://proxy.lrl45.workers.dev/?url=https%3A%2F%2Fvt-ip.vodep39240327.workers.dev%2F277.m3u8",
-    "status": "online"
+    "status": "offline"
   },
   {
     "name": "NBC GOLF 4K",
@@ -25554,7 +26114,7 @@
     "logo": "",
     "group": "ᯤ 𝖨𝖯𝖳𝖵 𝖲𝖬𝖠𝖱𝖳 |SPORTS",
     "link": "https://proxy.lrl45.workers.dev/?url=https%3A%2F%2Fvt-ip.vodep39240327.workers.dev%2F1959.m3u8",
-    "status": "online"
+    "status": "offline"
   },
   {
     "name": "SKY SPORTS CRICKET 4K",
@@ -25701,7 +26261,7 @@
     "logo": "",
     "group": "ᯤ 𝖨𝖯𝖳𝖵 𝖲𝖬𝖠𝖱𝖳 |ENGLISH",
     "link": "https://proxy.lrl45.workers.dev/?url=https%3A%2F%2Fvt-ip.vodep39240327.workers.dev%2F2745.m3u8",
-    "status": "offline"
+    "status": "online"
   },
   {
     "name": "STAR SPORTS 3",
@@ -25729,7 +26289,7 @@
     "logo": "",
     "group": "ᯤ 𝖨𝖯𝖳𝖵 𝖲𝖬𝖠𝖱𝖳 |SPORTS",
     "link": "https://proxy.lrl45.workers.dev/?url=https%3A%2F%2Fvt-ip.vodep39240327.workers.dev%2F326.m3u8",
-    "status": "online"
+    "status": "offline"
   },
   {
     "name": "BEIN SPORT 2 4K",
@@ -25792,7 +26352,7 @@
     "logo": "",
     "group": "ᯤ 𝖨𝖯𝖳𝖵 𝖲𝖬𝖠𝖱𝖳 |SPORTS",
     "link": "https://proxy.lrl45.workers.dev/?url=https%3A%2F%2Fvt-ip.vodep39240327.workers.dev%2F2209.m3u8",
-    "status": "offline"
+    "status": "online"
   },
   {
     "name": "BEIN SPORT 2 EN 4K",
@@ -26065,7 +26625,7 @@
     "logo": "",
     "group": "ᯤ 𝖨𝖯𝖳𝖵 𝖲𝖬𝖠𝖱𝖳 |SPORTS",
     "link": "https://proxy.lrl45.workers.dev/?url=https%3A%2F%2Fvt-ip.vodep39240327.workers.dev%2F2688.m3u8",
-    "status": "offline"
+    "status": "online"
   },
   {
     "name": "MSGSN 4K",
@@ -26310,7 +26870,7 @@
     "logo": "",
     "group": "ᯤ 𝖨𝖯𝖳𝖵 𝖲𝖬𝖠𝖱𝖳 |HINDI",
     "link": "https://proxy.lrl45.workers.dev/?url=https%3A%2F%2Fvt-ip.vodep39240327.workers.dev%2F395.m3u8",
-    "status": "online"
+    "status": "offline"
   },
   {
     "name": "SONY MAX 4K APAC",
@@ -26429,7 +26989,7 @@
     "logo": "",
     "group": "ᯤ 𝖨𝖯𝖳𝖵 𝖲𝖬𝖠𝖱𝖳 |HINDI",
     "link": "https://proxy.lrl45.workers.dev/?url=https%3A%2F%2Fvt-ip.vodep39240327.workers.dev%2F1699.m3u8",
-    "status": "online"
+    "status": "offline"
   },
   {
     "name": "AND TV 4K USA",
@@ -26541,7 +27101,7 @@
     "logo": "",
     "group": "ᯤ 𝖨𝖯𝖳𝖵 𝖲𝖬𝖠𝖱𝖳 |HINDI",
     "link": "https://proxy.lrl45.workers.dev/?url=https%3A%2F%2Fvt-ip.vodep39240327.workers.dev%2F1770.m3u8",
-    "status": "online"
+    "status": "offline"
   },
   {
     "name": "COLORS RISHTEY UK",
@@ -26688,7 +27248,7 @@
     "logo": "",
     "group": "ᯤ 𝖨𝖯𝖳𝖵 𝖲𝖬𝖠𝖱𝖳 |HINDI",
     "link": "https://proxy.lrl45.workers.dev/?url=https%3A%2F%2Fvt-ip.vodep39240327.workers.dev%2F2259.m3u8",
-    "status": "offline"
+    "status": "online"
   },
   {
     "name": "STAR UTSAV MOVIES",
@@ -26737,7 +27297,7 @@
     "logo": "",
     "group": "ᯤ 𝖨𝖯𝖳𝖵 𝖲𝖬𝖠𝖱𝖳 |HINDI",
     "link": "https://proxy.lrl45.workers.dev/?url=https%3A%2F%2Fvt-ip.vodep39240327.workers.dev%2F455.m3u8",
-    "status": "online"
+    "status": "offline"
   },
   {
     "name": "B4U MOVIES USA",
@@ -26954,7 +27514,7 @@
     "logo": "",
     "group": "ᯤ 𝖨𝖯𝖳𝖵 𝖲𝖬𝖠𝖱𝖳 |HINDI",
     "link": "https://proxy.lrl45.workers.dev/?url=https%3A%2F%2Fvt-ip.vodep39240327.workers.dev%2F1839.m3u8",
-    "status": "online"
+    "status": "offline"
   },
   {
     "name": "GNT TV HD",
@@ -27073,7 +27633,7 @@
     "logo": "",
     "group": "ᯤ 𝖨𝖯𝖳𝖵 𝖲𝖬𝖠𝖱𝖳 |HINDI",
     "link": "https://proxy.lrl45.workers.dev/?url=https%3A%2F%2Fvt-ip.vodep39240327.workers.dev%2F1837.m3u8",
-    "status": "online"
+    "status": "offline"
   },
   {
     "name": "NEWS NATION",
@@ -27094,7 +27654,7 @@
     "logo": "",
     "group": "ᯤ 𝖨𝖯𝖳𝖵 𝖲𝖬𝖠𝖱𝖳 |HINDI",
     "link": "https://proxy.lrl45.workers.dev/?url=https%3A%2F%2Fvt-ip.vodep39240327.workers.dev%2F496.m3u8",
-    "status": "offline"
+    "status": "online"
   },
   {
     "name": "ZOOM INDIA",
@@ -27486,7 +28046,7 @@
     "logo": "",
     "group": "ᯤ 𝖨𝖯𝖳𝖵 𝖲𝖬𝖠𝖱𝖳 |PUNJABI",
     "link": "https://proxy.lrl45.workers.dev/?url=https%3A%2F%2Fvt-ip.vodep39240327.workers.dev%2F545.m3u8",
-    "status": "online"
+    "status": "offline"
   },
   {
     "name": "PUNJABI PPV MOVIES 2 HD",
@@ -27703,7 +28263,7 @@
     "logo": "",
     "group": "ᯤ 𝖨𝖯𝖳𝖵 𝖲𝖬𝖠𝖱𝖳 |PUNJABI",
     "link": "https://proxy.lrl45.workers.dev/?url=https%3A%2F%2Fvt-ip.vodep39240327.workers.dev%2F2843.m3u8",
-    "status": "online"
+    "status": "offline"
   },
   {
     "name": "PTC PUNJABI CANADA",
@@ -27801,7 +28361,7 @@
     "logo": "",
     "group": "ᯤ 𝖨𝖯𝖳𝖵 𝖲𝖬𝖠𝖱𝖳 |PUNJABI",
     "link": "https://proxy.lrl45.workers.dev/?url=https%3A%2F%2Fvt-ip.vodep39240327.workers.dev%2F1931.m3u8",
-    "status": "online"
+    "status": "offline"
   },
   {
     "name": "PTN24 HD",
@@ -28109,7 +28669,7 @@
     "logo": "",
     "group": "ᯤ 𝖨𝖯𝖳𝖵 𝖲𝖬𝖠𝖱𝖳 |PUNJABI",
     "link": "https://proxy.lrl45.workers.dev/?url=https%3A%2F%2Fvt-ip.vodep39240327.workers.dev%2F1750.m3u8",
-    "status": "online"
+    "status": "offline"
   },
   {
     "name": "GURDWARA DUKH NIWARAN LUDHIANA HD",
@@ -28382,7 +28942,7 @@
     "logo": "",
     "group": "ᯤ 𝖨𝖯𝖳𝖵 𝖲𝖬𝖠𝖱𝖳 |PUNJABI",
     "link": "https://proxy.lrl45.workers.dev/?url=https%3A%2F%2Fvt-ip.vodep39240327.workers.dev%2F1717.m3u8",
-    "status": "online"
+    "status": "offline"
   },
   {
     "name": "PTC DHOL HD",
@@ -28711,7 +29271,7 @@
     "logo": "",
     "group": "ᯤ 𝖨𝖯𝖳𝖵 𝖲𝖬𝖠𝖱𝖳 |URDU",
     "link": "https://proxy.lrl45.workers.dev/?url=https%3A%2F%2Fvt-ip.vodep39240327.workers.dev%2F1435.m3u8",
-    "status": "online"
+    "status": "offline"
   },
   {
     "name": "BOL ENTERTAINMENT HD",
@@ -29691,7 +30251,7 @@
     "logo": "",
     "group": "ᯤ 𝖨𝖯𝖳𝖵 𝖲𝖬𝖠𝖱𝖳 |TAMIL",
     "link": "https://proxy.lrl45.workers.dev/?url=https%3A%2F%2Fvt-ip.vodep39240327.workers.dev%2F781.m3u8",
-    "status": "offline"
+    "status": "online"
   },
   {
     "name": "KTV",
@@ -29915,7 +30475,7 @@
     "logo": "",
     "group": "ᯤ 𝖨𝖯𝖳𝖵 𝖲𝖬𝖠𝖱𝖳 |TAMIL",
     "link": "https://proxy.lrl45.workers.dev/?url=https%3A%2F%2Fvt-ip.vodep39240327.workers.dev%2F814.m3u8",
-    "status": "offline"
+    "status": "online"
   },
   {
     "name": "CAPTAIN TV",
@@ -30069,7 +30629,7 @@
     "logo": "",
     "group": "ᯤ 𝖨𝖯𝖳𝖵 𝖲𝖬𝖠𝖱𝖳 |TELUGU",
     "link": "https://proxy.lrl45.workers.dev/?url=https%3A%2F%2Fvt-ip.vodep39240327.workers.dev%2F838.m3u8",
-    "status": "online"
+    "status": "offline"
   },
   {
     "name": "10TV",
@@ -30566,7 +31126,7 @@
     "logo": "",
     "group": "ᯤ 𝖨𝖯𝖳𝖵 𝖲𝖬𝖠𝖱𝖳 |MARATHI",
     "link": "https://proxy.lrl45.workers.dev/?url=https%3A%2F%2Fvt-ip.vodep39240327.workers.dev%2F912.m3u8",
-    "status": "online"
+    "status": "offline"
   },
   {
     "name": "COLORS MARATHI USA",
@@ -30615,7 +31175,7 @@
     "logo": "",
     "group": "ᯤ 𝖨𝖯𝖳𝖵 𝖲𝖬𝖠𝖱𝖳 |MARATHI",
     "link": "https://proxy.lrl45.workers.dev/?url=https%3A%2F%2Fvt-ip.vodep39240327.workers.dev%2F917.m3u8",
-    "status": "offline"
+    "status": "online"
   },
   {
     "name": "ABP MAJHA",
@@ -30678,7 +31238,7 @@
     "logo": "",
     "group": "ᯤ 𝖨𝖯𝖳𝖵 𝖲𝖬𝖠𝖱𝖳 |GUJARATI",
     "link": "https://proxy.lrl45.workers.dev/?url=https%3A%2F%2Fvt-ip.vodep39240327.workers.dev%2F922.m3u8",
-    "status": "offline"
+    "status": "online"
   },
   {
     "name": "TV9 GUJARATI",
@@ -30867,7 +31427,7 @@
     "logo": "",
     "group": "ᯤ 𝖨𝖯𝖳𝖵 𝖲𝖬𝖠𝖱𝖳 |SPORTS | CRICKET",
     "link": "https://proxy.lrl45.workers.dev/?url=https%3A%2F%2Fvt-ip.vodep39240327.workers.dev%2F2026.m3u8",
-    "status": "offline"
+    "status": "online"
   },
   {
     "name": "STAR SPORTS 1 ENGLISH 4K*",
@@ -30993,7 +31553,7 @@
     "logo": "",
     "group": "ᯤ 𝖨𝖯𝖳𝖵 𝖲𝖬𝖠𝖱𝖳 |SPORTS | CRICKET",
     "link": "https://proxy.lrl45.workers.dev/?url=https%3A%2F%2Fvt-ip.vodep39240327.workers.dev%2F1451.m3u8",
-    "status": "online"
+    "status": "offline"
   },
   {
     "name": "STAR SPORTS SELECT 2 4K*",
@@ -31007,7 +31567,7 @@
     "logo": "",
     "group": "ᯤ 𝖨𝖯𝖳𝖵 𝖲𝖬𝖠𝖱𝖳 |SPORTS | CRICKET",
     "link": "https://proxy.lrl45.workers.dev/?url=https%3A%2F%2Fvt-ip.vodep39240327.workers.dev%2F1098.m3u8",
-    "status": "offline"
+    "status": "online"
   },
   {
     "name": "PTV SPORTS*",
@@ -31133,7 +31693,7 @@
     "logo": "",
     "group": "ᯤ 𝖨𝖯𝖳𝖵 𝖲𝖬𝖠𝖱𝖳 |POLISH",
     "link": "https://proxy.lrl45.workers.dev/?url=https%3A%2F%2Fvt-ip.vodep39240327.workers.dev%2F1311.m3u8",
-    "status": "offline"
+    "status": "online"
   },
   {
     "name": "TVN TURBO",
@@ -31847,7 +32407,7 @@
     "logo": "https://tulnit.com/wp-content/uploads/2026/02/ChatGPT-Image-Feb-13-2026-08_56_39-PM-1-185x278.png",
     "group": "VT 📺 | Local Channel Tamil",
     "link": "https://proxy.lrl45.workers.dev/?url=https%3A%2F%2Fipcloud.live%2Fctn%2Farasu%2Findex.m3u8",
-    "status": "offline"
+    "status": "online"
   },
   {
     "name": "Vidiyal TV",
@@ -32134,7 +32694,7 @@
     "logo": "https://tulnit.com/wp-content/uploads/2026/01/ChatGPT-Image-Jan-17-2026-01_55_36-PM-1-185x278.png",
     "group": "VT 📺 | Local Channel Tamil",
     "link": "https://proxy.lrl45.workers.dev/?url=https%3A%2F%2Fstream.onecloudlive.in%2Forange%2FME24TAMIL%2Findex.m3u8",
-    "status": "offline"
+    "status": "online"
   },
   {
     "name": "PCN",
@@ -32358,7 +32918,7 @@
     "logo": "https://tulnit.com/wp-content/uploads/2025/11/ChatGPT-Image-Nov-19-2025-10_16_14-PM-1-185x278.png",
     "group": "VT 📺 | Local Channel Tamil",
     "link": "https://proxy.lrl45.workers.dev/?url=https%3A%2F%2Fview.rcserver.in%2Ftmp_hls12%2Fkcntv%2Findex.m3u8",
-    "status": "online"
+    "status": "offline"
   },
   {
     "name": "Garudan TV",
@@ -32400,7 +32960,7 @@
     "logo": "https://tulnit.com/wp-content/uploads/2025/11/ChatGPT-Image-Nov-11-2025-03_56_21-PM-1-185x278.png",
     "group": "VT 📺 | Local Channel Tamil",
     "link": "https://proxy.lrl45.workers.dev/?url=https%3A%2F%2Fview.rcserver.in%2Ftmp_hls9%2Fsuriyantv%2Findex.m3u8",
-    "status": "online"
+    "status": "offline"
   },
   {
     "name": "Kaalai TV",
@@ -32428,7 +32988,7 @@
     "logo": "https://tulnit.com/wp-content/uploads/2025/11/ChatGPT-Image-Nov-10-2025-10_26_07-PM-1-185x278.png",
     "group": "VT 📺 | Local Channel Tamil",
     "link": "https://proxy.lrl45.workers.dev/?url=https%3A%2F%2Fstream.onecloudlive.in%2Fbschd%2Flive%2Findex.m3u8",
-    "status": "offline"
+    "status": "online"
   },
   {
     "name": "Yatra TV",
@@ -32463,7 +33023,7 @@
     "logo": "https://tulnit.com/wp-content/uploads/2025/11/ChatGPT-Image-Nov-10-2025-10_12_59-PM-1-185x278.png",
     "group": "VT 📺 | Local Channel Tamil",
     "link": "https://proxy.lrl45.workers.dev/?url=https%3A%2F%2Fview.rcserver.in%2Ftmp_hls8%2Fudhayamtv%2Findex.m3u8",
-    "status": "online"
+    "status": "offline"
   },
   {
     "name": "Like TV",
@@ -32561,7 +33121,7 @@
     "logo": "https://tulnit.com/wp-content/uploads/2025/11/ChatGPT-Image-Nov-10-2025-09_32_32-PM-1-185x278.png",
     "group": "VT 📺 | Local Channel Tamil",
     "link": "https://proxy.lrl45.workers.dev/?url=https%3A%2F%2Fview.rcserver.in%2Ftmp_hls19%2Fammavision%2Findex.m3u8",
-    "status": "online"
+    "status": "offline"
   },
   {
     "name": "Thirai Isai",
@@ -32792,7 +33352,7 @@
     "logo": "https://tulnit.com/wp-content/uploads/2025/10/ChatGPT-Image-Oct-13-2025-07_24_27-AM-2-185x278.png",
     "group": "VT 📺 | Local Channel Tamil",
     "link": "https://proxy.lrl45.workers.dev/?url=https%3A%2F%2Frtmp.bmlive.net%2Fctn%2Fctntn%2Fstream.m3u8",
-    "status": "online"
+    "status": "offline"
   },
   {
     "name": "Bharathi TV",
@@ -32869,7 +33429,7 @@
     "logo": "https://tulnit.com/wp-content/uploads/2021/04/ChatGPT-Image-Sep-23-2025-08_02_37-AM-1-185x278.png",
     "group": "VT 📺 | Local Channel Tamil",
     "link": "https://proxy.lrl45.workers.dev/?url=https%3A%2F%2Fmntv.livebox.co.in%2Fmusichls%2Flive.m3u8",
-    "status": "offline"
+    "status": "online"
   },
   {
     "name": "BTV HD",
@@ -32918,7 +33478,7 @@
     "logo": "https://tulnit.com/wp-content/uploads/2025/09/oli-1-185x278.png",
     "group": "VT 📺 | Local Channel Tamil",
     "link": "https://proxy.lrl45.workers.dev/?url=https%3A%2F%2Fview.rcserver.in%2Ftmp_hls7%2Ftamilolitv%2Findex.m3u8",
-    "status": "online"
+    "status": "offline"
   },
   {
     "name": "Tamil TV HD",
@@ -32932,14 +33492,14 @@
     "logo": "https://tulnit.com/wp-content/uploads/2025/10/ChatGPT-Image-Oct-10-2025-04_40_29-PM-1-185x278.png",
     "group": "VT 📺 | Local Channel Tamil",
     "link": "https://proxy.lrl45.workers.dev/?url=https%3A%2F%2Frtmp.bmlive.net%2Fbms%2Fkctv%2Fstream.m3u8",
-    "status": "offline"
+    "status": "online"
   },
   {
     "name": "Jith TV",
     "logo": "https://tulnit.com/wp-content/uploads/2025/10/ChatGPT-Image-Oct-10-2025-07_52_39-AM-1-185x278.png",
     "group": "VT 📺 | Local Channel Tamil",
     "link": "https://proxy.lrl45.workers.dev/?url=https%3A%2F%2Fsscloud7.com%2Flive%2Fjithtv%2Findex.m3u8",
-    "status": "online"
+    "status": "offline"
   },
   {
     "name": "JR Malar TV",
@@ -33492,7 +34052,7 @@
     "logo": "https://tulnit.com/wp-content/uploads/2025/08/ChatGPT-Image-Aug-21-2025-09_59_49-AM-1-185x278.png",
     "group": "VT 📺 | Local Channel Tamil",
     "link": "https://proxy.lrl45.workers.dev/?url=https%3A%2F%2Fstream.onecloudlive.in%2Fthreestartv%2Fthreestarhd%2Findex.m3u8",
-    "status": "offline"
+    "status": "online"
   },
   {
     "name": "Shalini TV",
@@ -33688,7 +34248,7 @@
     "logo": "https://tulnit.com/wp-content/uploads/2025/08/ChatGPT-Image-Aug-27-2025-06_45_44-PM-1-185x278.png",
     "group": "VT 📺 | Local Channel Tamil",
     "link": "https://proxy.lrl45.workers.dev/?url=https%3A%2F%2Fipcloud.live%2Fveerali%2Fveeralitv%2Findex.m3u8",
-    "status": "online"
+    "status": "offline"
   },
   {
     "name": "7 Green 4K",
@@ -34262,7 +34822,7 @@
     "logo": "https://tulnit.com/wp-content/uploads/2026/02/ChatGPT-Image-Feb-4-2026-08_23_06-AM-1-185x278.png",
     "group": "VT 📺 | Local Channel Telugu",
     "link": "https://proxy.lrl45.workers.dev/?url=https%3A%2F%2Fvvsolutions-server11.in%2Faksharabanjara_50%2Fvideo.m3u8",
-    "status": "offline"
+    "status": "online"
   },
   {
     "name": "R5 TV",
@@ -34948,7 +35508,7 @@
     "logo": "https://tulnit.com/wp-content/uploads/2025/01/ChatGPT-Image-Feb-4-2026-08_27_33-AM-1-185x278.png",
     "group": "VT 📺 | Local Channel Telugu",
     "link": "https://proxy.lrl45.workers.dev/?url=https%3A%2F%2F5dd3981940faa.streamlock.net%3A443%2Fsnewsnpt%2Fsnewsnpt%2Fplaylist.m3u8",
-    "status": "online"
+    "status": "offline"
   },
   {
     "name": "DD Yadagiri Telangana",
@@ -35389,14 +35949,14 @@
     "logo": "https://tulnit.com/wp-content/uploads/2025/09/ChatGPT-Image-Jan-7-2026-07_39_18-AM-1-185x278.png",
     "group": "VT 📺 | Local Channel Malayalam",
     "link": "https://proxy.lrl45.workers.dev/?url=https%3A%2F%2F96vd9q4kyxq7-hls-live.5centscdn.com%2Flivestream%2Ff25aeb3e9210967d546a077de6e105e4.sdp%2Fplaylist.m3u8",
-    "status": "offline"
+    "status": "online"
   },
   {
     "name": "N Media Channel",
     "logo": "https://tulnit.com/wp-content/uploads/2025/09/ChatGPT-Image-Jan-7-2026-07_55_31-AM-1-185x278.png",
     "group": "VT 📺 | Local Channel Malayalam",
     "link": "https://proxy.lrl45.workers.dev/?url=https%3A%2F%2Flive.skystream.in%2Flive%2Fnewmedia2924%2Findex.m3u8%3Fhls_ctx%3D4483yu96",
-    "status": "offline"
+    "status": "online"
   },
   {
     "name": "South Vision",
@@ -35529,7 +36089,7 @@
     "logo": "https://tulnit.com/wp-content/uploads/2023/02/ChatGPT-Image-Apr-10-2025-10_11_50-AM-185x278.png",
     "group": "VT 📺 | Local Channel Malayalam",
     "link": "https://proxy.lrl45.workers.dev/?url=https%3A%2F%2Fkcltv.livebox.co.in%2Fkclhls%2Flive.m3u8",
-    "status": "offline"
+    "status": "online"
   },
   {
     "name": "Janasruthi Media",
@@ -35564,7 +36124,7 @@
     "logo": "https://tulnit.com/wp-content/uploads/2020/01/ChatGPT-Image-Apr-10-2025-09_56_38-AM-185x278.png",
     "group": "VT 📺 | Local Channel Malayalam",
     "link": "https://proxy.lrl45.workers.dev/?url=https%3A%2F%2F7mbd4ogkr3gx-hls-live.wmncdn.net%2Fharvestusa%2Fd57ffba6564caea2fee3f4085f19a098.sdp%2Fplaylist.m3u8",
-    "status": "online"
+    "status": "offline"
   },
   {
     "name": "Pulari TV",
